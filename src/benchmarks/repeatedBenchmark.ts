@@ -4,13 +4,18 @@ import {
   type BenchmarkResult,
   type BenchmarkSequences,
 } from "./benchmarkRunner";
-import { median } from "./statistics";
+import { summarize, type StatisticsSummary } from "./statistics";
 
 export const DEFAULT_REPETITIONS = 10;
 export const DEFAULT_WARMUP_RUNS = 1;
 
+export type BenchmarkStatistics = {
+  [Operation in keyof BenchmarkResult]: StatisticsSummary;
+};
+
 export interface RepeatedBenchmarkResult {
   median: BenchmarkResult;
+  statistics: BenchmarkStatistics;
   runs: BenchmarkResult[];
 }
 
@@ -20,8 +25,10 @@ export function runRepeatedBenchmark(
   repetitions = DEFAULT_REPETITIONS,
   warmupRuns = DEFAULT_WARMUP_RUNS,
 ): RepeatedBenchmarkResult {
-  if (!Number.isSafeInteger(repetitions) || repetitions <= 0) {
-    throw new RangeError("Repetitions must be a positive integer");
+  if (!Number.isSafeInteger(repetitions) || repetitions < 2) {
+    throw new RangeError(
+      "Repetitions must be an integer greater than or equal to 2",
+    );
   }
 
   if (!Number.isSafeInteger(warmupRuns) || warmupRuns < 0) {
@@ -35,20 +42,30 @@ export function runRepeatedBenchmark(
 
   const runs: BenchmarkResult[] = [];
 
-  // Each measured run uses a fresh data structure.
+  // Each measured run uses fresh data structures.
   for (let i = 0; i < repetitions; i++) {
     runs.push(runBenchmark(createStructure, sequences));
   }
 
+  const statistics: BenchmarkStatistics = {
+    insertionTime: summarize(runs.map((run) => run.insertionTime)),
+    successfulSearchTime: summarize(
+      runs.map((run) => run.successfulSearchTime),
+    ),
+    unsuccessfulSearchTime: summarize(
+      runs.map((run) => run.unsuccessfulSearchTime),
+    ),
+    deletionTime: summarize(runs.map((run) => run.deletionTime)),
+  };
+
   return {
     median: {
-      insertionTime: median(runs.map((run) => run.insertionTime)),
-      successfulSearchTime: median(runs.map((run) => run.successfulSearchTime)),
-      unsuccessfulSearchTime: median(
-        runs.map((run) => run.unsuccessfulSearchTime),
-      ),
-      deletionTime: median(runs.map((run) => run.deletionTime)),
+      insertionTime: statistics.insertionTime.median,
+      successfulSearchTime: statistics.successfulSearchTime.median,
+      unsuccessfulSearchTime: statistics.unsuccessfulSearchTime.median,
+      deletionTime: statistics.deletionTime.median,
     },
+    statistics,
     runs,
   };
 }

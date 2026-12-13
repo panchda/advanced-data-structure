@@ -5,6 +5,7 @@ import {
   runRepeatedBenchmark,
 } from "../benchmarks/repeatedBenchmark";
 import type { BenchmarkSequences } from "../benchmarks/benchmarkRunner";
+import { summarize } from "../benchmarks/statistics";
 
 describe("Repeated benchmark", () => {
   const sequences: BenchmarkSequences = {
@@ -114,6 +115,68 @@ describe("Repeated benchmark", () => {
       expect(() =>
         runRepeatedBenchmark(() => new AVLTree(), sequences, 3, warmupRuns),
       ).toThrow(RangeError);
+    }
+  });
+
+  it("should calculate statistics for every operation", () => {
+    const result = runRepeatedBenchmark(() => new AVLTree(), sequences, 5);
+
+    const operations = [
+      "insertionTime",
+      "successfulSearchTime",
+      "unsuccessfulSearchTime",
+      "deletionTime",
+    ] as const;
+
+    for (const operation of operations) {
+      const values = result.runs.map((run) => run[operation]);
+
+      expect(result.statistics[operation]).toEqual(summarize(values));
+    }
+  });
+
+  it("should preserve the existing median result format", () => {
+    const result = runRepeatedBenchmark(() => new AVLTree(), sequences, 5);
+
+    const operations = [
+      "insertionTime",
+      "successfulSearchTime",
+      "unsuccessfulSearchTime",
+      "deletionTime",
+    ] as const;
+
+    for (const operation of operations) {
+      expect(result.median[operation]).toBe(
+        result.statistics[operation].median,
+      );
+    }
+  });
+
+  it("should exclude warm-up runs from statistics", () => {
+    const result = runRepeatedBenchmark(() => new AVLTree(), sequences, 3, 2);
+
+    expect(result.runs).toHaveLength(3);
+
+    for (const statistics of Object.values(result.statistics)) {
+      expect(statistics.count).toBe(3);
+    }
+  });
+
+  it("should reject a single repetition", () => {
+    expect(() =>
+      runRepeatedBenchmark(() => new AVLTree(), sequences, 1),
+    ).toThrow(RangeError);
+  });
+
+  it("should support the minimum of two repetitions", () => {
+    const result = runRepeatedBenchmark(() => new AVLTree(), sequences, 2, 0);
+
+    expect(result.runs).toHaveLength(2);
+
+    for (const statistics of Object.values(result.statistics)) {
+      expect(statistics.count).toBe(2);
+      expect(statistics.standardDeviation).toBeGreaterThanOrEqual(0);
+      expect(statistics.iqr).toBeGreaterThanOrEqual(0);
     }
   });
 });

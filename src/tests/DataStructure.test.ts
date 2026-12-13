@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import type { DataStructure } from "../structures/DataStructure";
 import { AVLTree } from "../structures/avl/AVLTree";
 import { SplayTree } from "../structures/splay/SplayTree";
+import { HashTable } from "../structures/hash/HashTable";
 
 const structures: {
   name: string;
@@ -9,6 +10,7 @@ const structures: {
 }[] = [
   { name: "AVL Tree", create: () => new AVLTree() },
   { name: "Splay Tree", create: () => new SplayTree() },
+  { name: "Hash Table", create: () => new HashTable() },
 ];
 
 describe("DataStructure interface", () => {

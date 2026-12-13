@@ -1,0 +1,6002 @@
+[
+  {
+    "size": 1000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "belowMin",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "AVL Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 0.4259685000000104,
+      "successfulSearchTime": 0.10876100000001543,
+      "unsuccessfulSearchTime": 0.05956300000002557,
+      "deletionTime": 0.4857250000000022
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 0.4802605999999969,
+        "median": 0.4259685000000104,
+        "standardDeviation": 0.15572129078239394,
+        "min": 0.3263600000000224,
+        "max": 0.7497559999999908,
+        "q1": 0.3566067499999974,
+        "q3": 0.5670979999999872,
+        "iqr": 0.2104912499999898
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 0.11887459999999805,
+        "median": 0.10876100000001543,
+        "standardDeviation": 0.039273293046436994,
+        "min": 0.08120600000000877,
+        "max": 0.19301400000000513,
+        "q1": 0.08741924999996797,
+        "q3": 0.13939099999998916,
+        "iqr": 0.05197175000002119
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.06200990000000388,
+        "median": 0.05956300000002557,
+        "standardDeviation": 0.031465946070303036,
+        "min": 0.03175599999997303,
+        "max": 0.11621499999995422,
+        "q1": 0.03277050000001225,
+        "q3": 0.07903425000003494,
+        "iqr": 0.046263750000022696
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 0.5321179000000029,
+        "median": 0.4857250000000022,
+        "standardDeviation": 0.15747345048994876,
+        "min": 0.39790299999998524,
+        "max": 0.9324619999999868,
+        "q1": 0.45052100000000905,
+        "q3": 0.5275765000000092,
+        "iqr": 0.07705550000000017
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 0.4038400000000024,
+        "successfulSearchTime": 0.10471799999999121,
+        "unsuccessfulSearchTime": 0.05904400000002852,
+        "deletionTime": 0.6527570000000082
+      },
+      {
+        "insertionTime": 0.3263600000000224,
+        "successfulSearchTime": 0.11280400000003965,
+        "unsuccessfulSearchTime": 0.06008200000002262,
+        "deletionTime": 0.4429489999999987
+      },
+      {
+        "insertionTime": 0.33849799999995867,
+        "successfulSearchTime": 0.11438900000001695,
+        "unsuccessfulSearchTime": 0.10682299999996303,
+        "deletionTime": 0.39790299999998524
+      },
+      {
+        "insertionTime": 0.4480970000000184,
+        "successfulSearchTime": 0.1477249999999799,
+        "unsuccessfulSearchTime": 0.08445900000003803,
+        "deletionTime": 0.4917599999999993
+      },
+      {
+        "insertionTime": 0.5969719999999938,
+        "successfulSearchTime": 0.19301400000000513,
+        "unsuccessfulSearchTime": 0.11621499999995422,
+        "deletionTime": 0.9324619999999868
+      },
+      {
+        "insertionTime": 0.7170040000000313,
+        "successfulSearchTime": 0.0934469999999692,
+        "unsuccessfulSearchTime": 0.03484200000002602,
+        "deletionTime": 0.47969000000000506
+      },
+      {
+        "insertionTime": 0.47747599999996737,
+        "successfulSearchTime": 0.08540999999996757,
+        "unsuccessfulSearchTime": 0.03208000000000766,
+        "deletionTime": 0.5390370000000075
+      },
+      {
+        "insertionTime": 0.7497559999999908,
+        "successfulSearchTime": 0.17241599999999835,
+        "unsuccessfulSearchTime": 0.03175599999997303,
+        "deletionTime": 0.4732370000000401
+      },
+      {
+        "insertionTime": 0.4036909999999807,
+        "successfulSearchTime": 0.08361700000000383,
+        "unsuccessfulSearchTime": 0.03203800000000001,
+        "deletionTime": 0.49319500000001426
+      },
+      {
+        "insertionTime": 0.340912000000003,
+        "successfulSearchTime": 0.08120600000000877,
+        "unsuccessfulSearchTime": 0.06276000000002568,
+        "deletionTime": 0.41818899999998393
+      }
+    ]
+  },
+  {
+    "size": 1000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "belowMin",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Splay Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 0.4365205000000003,
+      "successfulSearchTime": 0.4185344999999927,
+      "unsuccessfulSearchTime": 0.06789349999999672,
+      "deletionTime": 0.432730499999991
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 0.6123407999999984,
+        "median": 0.4365205000000003,
+        "standardDeviation": 0.5554119406762345,
+        "min": 0.31434200000001056,
+        "max": 2.146698000000015,
+        "q1": 0.33690599999998483,
+        "q3": 0.5048824999999937,
+        "iqr": 0.16797650000000885
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 0.8182300999999882,
+        "median": 0.4185344999999927,
+        "standardDeviation": 0.9568151317760648,
+        "min": 0.34649000000001706,
+        "max": 3.3292109999999866,
+        "q1": 0.3566312499999924,
+        "q3": 0.5499872500000009,
+        "iqr": 0.19335600000000852
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.17300760000000537,
+        "median": 0.06789349999999672,
+        "standardDeviation": 0.3537990262813052,
+        "min": 0.018289999999979045,
+        "max": 1.1675930000000108,
+        "q1": 0.020205500000031407,
+        "q3": 0.07318024999997874,
+        "iqr": 0.052974749999947335
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 0.6326199999999915,
+        "median": 0.432730499999991,
+        "standardDeviation": 0.35571587464530535,
+        "min": 0.35016799999993964,
+        "max": 1.4306119999999964,
+        "q1": 0.4043017500000019,
+        "q3": 0.7623592500000171,
+        "iqr": 0.35805750000001524
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 2.146698000000015,
+        "successfulSearchTime": 3.3292109999999866,
+        "unsuccessfulSearchTime": 0.07410499999997455,
+        "deletionTime": 1.4306119999999964
+      },
+      {
+        "insertionTime": 0.4087949999999978,
+        "successfulSearchTime": 0.43721199999998817,
+        "unsuccessfulSearchTime": 0.07040599999999131,
+        "deletionTime": 0.7641770000000179
+      },
+      {
+        "insertionTime": 0.7605760000000146,
+        "successfulSearchTime": 0.43238499999995383,
+        "unsuccessfulSearchTime": 0.06730599999997366,
+        "deletionTime": 0.756906000000015
+      },
+      {
+        "insertionTime": 0.5047399999999698,
+        "successfulSearchTime": 0.38332299999996167,
+        "unsuccessfulSearchTime": 0.06848100000001978,
+        "deletionTime": 0.40946700000000646
+      },
+      {
+        "insertionTime": 0.3744960000000219,
+        "successfulSearchTime": 1.5670399999999631,
+        "unsuccessfulSearchTime": 0.20342499999998154,
+        "deletionTime": 0.4414019999999823
+      },
+      {
+        "insertionTime": 0.5049300000000017,
+        "successfulSearchTime": 0.5875790000000052,
+        "unsuccessfulSearchTime": 1.1675930000000108,
+        "deletionTime": 0.4025800000000004
+      },
+      {
+        "insertionTime": 0.4642460000000028,
+        "successfulSearchTime": 0.4046840000000316,
+        "unsuccessfulSearchTime": 0.021577999999976782,
+        "deletionTime": 0.9922980000000052
+      },
+      {
+        "insertionTime": 0.3202089999999771,
+        "successfulSearchTime": 0.34773400000000265,
+        "unsuccessfulSearchTime": 0.018289999999979045,
+        "deletionTime": 0.42405899999999974
+      },
+      {
+        "insertionTime": 0.32437599999997246,
+        "successfulSearchTime": 0.34664299999997183,
+        "unsuccessfulSearchTime": 0.019748000000049615,
+        "deletionTime": 0.35453099999995175
+      },
+      {
+        "insertionTime": 0.31434200000001056,
+        "successfulSearchTime": 0.34649000000001706,
+        "unsuccessfulSearchTime": 0.01914400000009664,
+        "deletionTime": 0.35016799999993964
+      }
+    ]
+  },
+  {
+    "size": 1000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "belowMin",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Hash Table",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 0.11887749999999642,
+      "successfulSearchTime": 0.06906349999997019,
+      "unsuccessfulSearchTime": 0.07415299999996705,
+      "deletionTime": 0.07841000000001941
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 0.15673329999999625,
+        "median": 0.11887749999999642,
+        "standardDeviation": 0.10916706653671192,
+        "min": 0.07222400000000562,
+        "max": 0.3808199999999715,
+        "q1": 0.07879975000000172,
+        "q3": 0.16833699999995133,
+        "iqr": 0.08953724999994961
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 0.08218180000000075,
+        "median": 0.06906349999997019,
+        "standardDeviation": 0.024513269852173787,
+        "min": 0.06561299999998482,
+        "max": 0.12889700000005178,
+        "q1": 0.067221749999959,
+        "q3": 0.08923225000006596,
+        "iqr": 0.02201050000010696
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.08673989999997503,
+        "median": 0.07415299999996705,
+        "standardDeviation": 0.01813383494065255,
+        "min": 0.07226800000000821,
+        "max": 0.1190599999999904,
+        "q1": 0.0731017500000064,
+        "q3": 0.10039399999993748,
+        "iqr": 0.027292249999931073
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 0.10635690000000295,
+        "median": 0.07841000000001941,
+        "standardDeviation": 0.07772740517910848,
+        "min": 0.022708999999963453,
+        "max": 0.217583999999988,
+        "q1": 0.03465775000003646,
+        "q3": 0.18141800000000785,
+        "iqr": 0.1467602499999714
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 0.32285000000001673,
+        "successfulSearchTime": 0.0679930000000013,
+        "unsuccessfulSearchTime": 0.074312999999961,
+        "deletionTime": 0.217583999999988
+      },
+      {
+        "insertionTime": 0.12257399999998597,
+        "successfulSearchTime": 0.06706899999994675,
+        "unsuccessfulSearchTime": 0.07293400000003203,
+        "deletionTime": 0.19030899999995654
+      },
+      {
+        "insertionTime": 0.3808199999999715,
+        "successfulSearchTime": 0.06767999999999574,
+        "unsuccessfulSearchTime": 0.1190599999999904,
+        "deletionTime": 0.17911400000002686
+      },
+      {
+        "insertionTime": 0.14537799999993695,
+        "successfulSearchTime": 0.07013399999993908,
+        "unsuccessfulSearchTime": 0.07332299999995939,
+        "deletionTime": 0.1821860000000015
+      },
+      {
+        "insertionTime": 0.11518100000000686,
+        "successfulSearchTime": 0.12216799999998784,
+        "unsuccessfulSearchTime": 0.10869199999990542,
+        "deletionTime": 0.0694700000000239
+      },
+      {
+        "insertionTime": 0.17598999999995613,
+        "successfulSearchTime": 0.06636900000000878,
+        "unsuccessfulSearchTime": 0.07302800000002208,
+        "deletionTime": 0.06760300000007646
+      },
+      {
+        "insertionTime": 0.07222400000000562,
+        "successfulSearchTime": 0.09551700000008623,
+        "unsuccessfulSearchTime": 0.09889399999997295,
+        "deletionTime": 0.023567999999954736
+      },
+      {
+        "insertionTime": 0.07762800000000425,
+        "successfulSearchTime": 0.07037800000000516,
+        "unsuccessfulSearchTime": 0.07226800000000821,
+        "deletionTime": 0.022708999999963453
+      },
+      {
+        "insertionTime": 0.07237300000008418,
+        "successfulSearchTime": 0.06561299999998482,
+        "unsuccessfulSearchTime": 0.07399299999997311,
+        "deletionTime": 0.08735000000001492
+      },
+      {
+        "insertionTime": 0.08231499999999414,
+        "successfulSearchTime": 0.12889700000005178,
+        "unsuccessfulSearchTime": 0.10089399999992565,
+        "deletionTime": 0.023676000000023123
+      }
+    ]
+  },
+  {
+    "size": 1000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "withinRange",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "AVL Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 0.34787349999993467,
+      "successfulSearchTime": 0.0818779999999606,
+      "unsuccessfulSearchTime": 0.09267049999999699,
+      "deletionTime": 0.3879195000000095
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 0.3567884999999933,
+        "median": 0.34787349999993467,
+        "standardDeviation": 0.019254840997362944,
+        "min": 0.34265800000002855,
+        "max": 0.39798499999994874,
+        "q1": 0.34510525000004577,
+        "q3": 0.3586325000000272,
+        "iqr": 0.01352724999998145
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 0.08137710000000879,
+        "median": 0.0818779999999606,
+        "standardDeviation": 0.002036181581615841,
+        "min": 0.0784240000000409,
+        "max": 0.08464600000002065,
+        "q1": 0.0797267500000487,
+        "q3": 0.08287724999999568,
+        "iqr": 0.0031504999999469874
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.09303169999998318,
+        "median": 0.09267049999999699,
+        "standardDeviation": 0.002186798524988326,
+        "min": 0.09083299999997507,
+        "max": 0.09757400000000871,
+        "q1": 0.09128574999999728,
+        "q3": 0.09391449999995416,
+        "iqr": 0.002628749999956881
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 0.39713319999998475,
+        "median": 0.3879195000000095,
+        "standardDeviation": 0.028290997346227757,
+        "min": 0.37577699999997094,
+        "max": 0.46853199999998196,
+        "q1": 0.3805005000000392,
+        "q3": 0.4042514999999298,
+        "iqr": 0.02375099999989061
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 0.3444960000000492,
+        "successfulSearchTime": 0.08464600000002065,
+        "unsuccessfulSearchTime": 0.09127599999999347,
+        "deletionTime": 0.38024400000006153
+      },
+      {
+        "insertionTime": 0.39798499999994874,
+        "successfulSearchTime": 0.0784240000000409,
+        "unsuccessfulSearchTime": 0.0913150000000087,
+        "deletionTime": 0.4146650000000136
+      },
+      {
+        "insertionTime": 0.35105299999997897,
+        "successfulSearchTime": 0.07971800000007079,
+        "unsuccessfulSearchTime": 0.0917299999999841,
+        "deletionTime": 0.37650699999994686
+      },
+      {
+        "insertionTime": 0.3429809999998952,
+        "successfulSearchTime": 0.07975299999998242,
+        "unsuccessfulSearchTime": 0.09083299999997507,
+        "deletionTime": 0.3885980000000018
+      },
+      {
+        "insertionTime": 0.34705399999995734,
+        "successfulSearchTime": 0.07911400000000413,
+        "unsuccessfulSearchTime": 0.09110599999996793,
+        "deletionTime": 0.37577699999997094
+      },
+      {
+        "insertionTime": 0.34265800000002855,
+        "successfulSearchTime": 0.08199899999999616,
+        "unsuccessfulSearchTime": 0.0939539999999397,
+        "deletionTime": 0.38126999999997224
+      },
+      {
+        "insertionTime": 0.3611590000000433,
+        "successfulSearchTime": 0.08319100000005619,
+        "unsuccessfulSearchTime": 0.09512199999994664,
+        "deletionTime": 0.38724100000001727
+      },
+      {
+        "insertionTime": 0.3848730000000842,
+        "successfulSearchTime": 0.08316999999999553,
+        "unsuccessfulSearchTime": 0.09757400000000871,
+        "deletionTime": 0.46853199999998196
+      },
+      {
+        "insertionTime": 0.348692999999912,
+        "successfulSearchTime": 0.08191399999998339,
+        "unsuccessfulSearchTime": 0.09361100000000988,
+        "deletionTime": 0.40925399999991896
+      },
+      {
+        "insertionTime": 0.34693300000003546,
+        "successfulSearchTime": 0.0818419999999378,
+        "unsuccessfulSearchTime": 0.09379599999999755,
+        "deletionTime": 0.3892439999999624
+      }
+    ]
+  },
+  {
+    "size": 1000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "withinRange",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Splay Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 0.3367460000000051,
+      "successfulSearchTime": 0.34602350000000115,
+      "unsuccessfulSearchTime": 0.34928650000000516,
+      "deletionTime": 0.36383150000006026
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 0.37232810000001565,
+        "median": 0.3367460000000051,
+        "standardDeviation": 0.12298660975571998,
+        "min": 0.31959600000004684,
+        "max": 0.7213349999999537,
+        "q1": 0.325604750000025,
+        "q3": 0.3440190000000314,
+        "iqr": 0.018414250000006405
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 0.39564300000000685,
+        "median": 0.34602350000000115,
+        "standardDeviation": 0.11887232427836031,
+        "min": 0.33429399999999987,
+        "max": 0.6939890000001014,
+        "q1": 0.33818949999994175,
+        "q3": 0.35124550000003296,
+        "iqr": 0.013056000000091217
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.43931740000000447,
+        "median": 0.34928650000000516,
+        "standardDeviation": 0.2048990623427331,
+        "min": 0.3244399999999814,
+        "max": 0.8642240000000356,
+        "q1": 0.32912099999998645,
+        "q3": 0.367034249999989,
+        "iqr": 0.03791325000000256
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 0.47890440000001033,
+        "median": 0.36383150000006026,
+        "standardDeviation": 0.2593051407290074,
+        "min": 0.33224699999993845,
+        "max": 1.028271000000018,
+        "q1": 0.35325750000004064,
+        "q3": 0.3696604999999522,
+        "iqr": 0.01640299999991157
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 0.31959600000004684,
+        "successfulSearchTime": 0.3518450000000257,
+        "unsuccessfulSearchTime": 0.8642240000000356,
+        "deletionTime": 0.3564360000000306
+      },
+      {
+        "insertionTime": 0.3430980000000545,
+        "successfulSearchTime": 0.5201379999999745,
+        "unsuccessfulSearchTime": 0.3675789999999779,
+        "deletionTime": 0.3500500000000102
+      },
+      {
+        "insertionTime": 0.34559200000001056,
+        "successfulSearchTime": 0.3494470000000547,
+        "unsuccessfulSearchTime": 0.3481100000000197,
+        "deletionTime": 1.028271000000018
+      },
+      {
+        "insertionTime": 0.3376970000000483,
+        "successfulSearchTime": 0.3419619999999668,
+        "unsuccessfulSearchTime": 0.32991600000002563,
+        "deletionTime": 0.9066510000000108
+      },
+      {
+        "insertionTime": 0.3246480000000247,
+        "successfulSearchTime": 0.33429399999999987,
+        "unsuccessfulSearchTime": 0.35046299999999064,
+        "deletionTime": 0.36394000000007054
+      },
+      {
+        "insertionTime": 0.7213349999999537,
+        "successfulSearchTime": 0.3486130000000003,
+        "unsuccessfulSearchTime": 0.3654000000000224,
+        "deletionTime": 0.352198000000044
+      },
+      {
+        "insertionTime": 0.34432600000002367,
+        "successfulSearchTime": 0.6939890000001014,
+        "unsuccessfulSearchTime": 0.3275570000000698,
+        "deletionTime": 0.37155699999993885
+      },
+      {
+        "insertionTime": 0.3357949999999619,
+        "successfulSearchTime": 0.343434000000002,
+        "unsuccessfulSearchTime": 0.3288559999999734,
+        "deletionTime": 0.3639709999999923
+      },
+      {
+        "insertionTime": 0.3227190000000064,
+        "successfulSearchTime": 0.3369319999999334,
+        "unsuccessfulSearchTime": 0.7866289999999481,
+        "deletionTime": 0.36372300000005
+      },
+      {
+        "insertionTime": 0.32847500000002583,
+        "successfulSearchTime": 0.33577600000000984,
+        "unsuccessfulSearchTime": 0.3244399999999814,
+        "deletionTime": 0.33224699999993845
+      }
+    ]
+  },
+  {
+    "size": 1000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "withinRange",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Hash Table",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 0.07197200000001658,
+      "successfulSearchTime": 0.015766999999982545,
+      "unsuccessfulSearchTime": 0.016943499999968026,
+      "deletionTime": 0.02244699999999966
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 0.07235019999998257,
+        "median": 0.07197200000001658,
+        "standardDeviation": 0.0020671421926036146,
+        "min": 0.07029199999999491,
+        "max": 0.07682099999999537,
+        "q1": 0.07081600000000776,
+        "q3": 0.07252299999998968,
+        "iqr": 0.0017069999999819174
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 0.016788100000007945,
+        "median": 0.015766999999982545,
+        "standardDeviation": 0.003149900860897088,
+        "min": 0.015468000000055326,
+        "max": 0.025726000000076965,
+        "q1": 0.01571650000002478,
+        "q3": 0.015881999999976415,
+        "iqr": 0.0001654999999516349
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.017639799999983552,
+        "median": 0.016943499999968026,
+        "standardDeviation": 0.0022027535192620474,
+        "min": 0.01656100000002425,
+        "max": 0.02379099999996015,
+        "q1": 0.01658649999998829,
+        "q3": 0.017306499999961034,
+        "iqr": 0.0007199999999727424
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 0.023380099999997128,
+        "median": 0.02244699999999966,
+        "standardDeviation": 0.002516156127034435,
+        "min": 0.021678999999949156,
+        "max": 0.03029300000002877,
+        "q1": 0.022206499999981588,
+        "q3": 0.02348299999997039,
+        "iqr": 0.0012764999999888005
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 0.07233099999996284,
+        "successfulSearchTime": 0.01573000000007596,
+        "unsuccessfulSearchTime": 0.016947999999956664,
+        "deletionTime": 0.023096000000009553
+      },
+      {
+        "insertionTime": 0.07029199999999491,
+        "successfulSearchTime": 0.015833999999927073,
+        "unsuccessfulSearchTime": 0.016582999999968706,
+        "deletionTime": 0.02232400000002599
+      },
+      {
+        "insertionTime": 0.07176699999990888,
+        "successfulSearchTime": 0.015585999999984779,
+        "unsuccessfulSearchTime": 0.01658199999997123,
+        "deletionTime": 0.02213500000004842
+      },
+      {
+        "insertionTime": 0.07040599999993447,
+        "successfulSearchTime": 0.015468000000055326,
+        "unsuccessfulSearchTime": 0.01656100000002425,
+        "deletionTime": 0.0222079999999778
+      },
+      {
+        "insertionTime": 0.07178499999997712,
+        "successfulSearchTime": 0.01579500000002554,
+        "unsuccessfulSearchTime": 0.016597000000047046,
+        "deletionTime": 0.02220599999998285
+      },
+      {
+        "insertionTime": 0.07049900000004072,
+        "successfulSearchTime": 0.01571200000000772,
+        "unsuccessfulSearchTime": 0.01788499999997839,
+        "deletionTime": 0.021678999999949156
+      },
+      {
+        "insertionTime": 0.07485499999995682,
+        "successfulSearchTime": 0.01573899999993955,
+        "unsuccessfulSearchTime": 0.016938999999979387,
+        "deletionTime": 0.023678000000018073
+      },
+      {
+        "insertionTime": 0.07682099999999537,
+        "successfulSearchTime": 0.015897999999992862,
+        "unsuccessfulSearchTime": 0.01735699999994722,
+        "deletionTime": 0.022569999999973334
+      },
+      {
+        "insertionTime": 0.07215900000005604,
+        "successfulSearchTime": 0.016392999999993663,
+        "unsuccessfulSearchTime": 0.017155000000002474,
+        "deletionTime": 0.023611999999957334
+      },
+      {
+        "insertionTime": 0.07258699999999862,
+        "successfulSearchTime": 0.025726000000076965,
+        "unsuccessfulSearchTime": 0.02379099999996015,
+        "deletionTime": 0.03029300000002877
+      }
+    ]
+  },
+  {
+    "size": 1000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "aboveMax",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "AVL Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 0.3539265000000569,
+      "successfulSearchTime": 0.0812289999999507,
+      "unsuccessfulSearchTime": 0.03787550000004103,
+      "deletionTime": 0.38886499999995294
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 0.36014330000001565,
+        "median": 0.3539265000000569,
+        "standardDeviation": 0.018847501278839624,
+        "min": 0.34104100000001836,
+        "max": 0.40156100000001516,
+        "q1": 0.347314249999954,
+        "q3": 0.36606575000007524,
+        "iqr": 0.01875150000012127
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 0.08563289999998461,
+        "median": 0.0812289999999507,
+        "standardDeviation": 0.01098344774296538,
+        "min": 0.07945899999992889,
+        "max": 0.11324600000000373,
+        "q1": 0.0800689999999804,
+        "q3": 0.08232075000000805,
+        "iqr": 0.0022517500000276414
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.03804110000002083,
+        "median": 0.03787550000004103,
+        "standardDeviation": 0.0009436063738930599,
+        "min": 0.036854000000062115,
+        "max": 0.039944999999988795,
+        "q1": 0.03751500000004171,
+        "q3": 0.03853050000000735,
+        "iqr": 0.0010154999999656411
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 0.39278009999998176,
+        "median": 0.38886499999995294,
+        "standardDeviation": 0.017435227796684123,
+        "min": 0.37311299999998937,
+        "max": 0.4220709999999599,
+        "q1": 0.37955725000000484,
+        "q3": 0.40177100000002497,
+        "iqr": 0.022213750000020127
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 0.3549070000000256,
+        "successfulSearchTime": 0.08208000000001903,
+        "unsuccessfulSearchTime": 0.03858500000001186,
+        "deletionTime": 0.3861869999999499
+      },
+      {
+        "insertionTime": 0.35294600000008813,
+        "successfulSearchTime": 0.08146999999996751,
+        "unsuccessfulSearchTime": 0.037836000000083914,
+        "deletionTime": 0.4220709999999599
+      },
+      {
+        "insertionTime": 0.380361999999991,
+        "successfulSearchTime": 0.11324600000000373,
+        "unsuccessfulSearchTime": 0.039944999999988795,
+        "deletionTime": 0.4046120000000428
+      },
+      {
+        "insertionTime": 0.3666810000000851,
+        "successfulSearchTime": 0.08006399999999303,
+        "unsuccessfulSearchTime": 0.037914999999998145,
+        "deletionTime": 0.378278000000023
+      },
+      {
+        "insertionTime": 0.34104100000001836,
+        "successfulSearchTime": 0.07945899999992889,
+        "unsuccessfulSearchTime": 0.03690700000004199,
+        "deletionTime": 0.3932479999999714
+      },
+      {
+        "insertionTime": 0.3466009999999642,
+        "successfulSearchTime": 0.08098799999993389,
+        "unsuccessfulSearchTime": 0.03748000000007323,
+        "deletionTime": 0.37577299999998104
+      },
+      {
+        "insertionTime": 0.3494539999999233,
+        "successfulSearchTime": 0.08008399999994253,
+        "unsuccessfulSearchTime": 0.036854000000062115,
+        "deletionTime": 0.37311299999998937
+      },
+      {
+        "insertionTime": 0.34365999999999985,
+        "successfulSearchTime": 0.07968200000004799,
+        "unsuccessfulSearchTime": 0.03761999999994714,
+        "deletionTime": 0.3833949999999504
+      },
+      {
+        "insertionTime": 0.40156100000001516,
+        "successfulSearchTime": 0.09685500000000502,
+        "unsuccessfulSearchTime": 0.03836699999999382,
+        "deletionTime": 0.41958099999999376
+      },
+      {
+        "insertionTime": 0.36422000000004573,
+        "successfulSearchTime": 0.08240100000000439,
+        "unsuccessfulSearchTime": 0.03890200000000732,
+        "deletionTime": 0.391542999999956
+      }
+    ]
+  },
+  {
+    "size": 1000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "aboveMax",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Splay Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 0.3421225000000163,
+      "successfulSearchTime": 0.35754799999995157,
+      "unsuccessfulSearchTime": 0.019222999999954027,
+      "deletionTime": 0.3868075000000317
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 0.401903399999992,
+        "median": 0.3421225000000163,
+        "standardDeviation": 0.13908383233476476,
+        "min": 0.3156219999999621,
+        "max": 0.6861409999999069,
+        "q1": 0.3251607500000375,
+        "q3": 0.3653005000000178,
+        "iqr": 0.04013974999998027
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 0.42672010000001137,
+        "median": 0.35754799999995157,
+        "standardDeviation": 0.13145220017133194,
+        "min": 0.32532500000002074,
+        "max": 0.6560130000000299,
+        "q1": 0.3360670000000141,
+        "q3": 0.5186692500000163,
+        "iqr": 0.1826022500000022
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.021908800000005613,
+        "median": 0.019222999999954027,
+        "standardDeviation": 0.006895318070172358,
+        "min": 0.01685300000008283,
+        "max": 0.03737300000000232,
+        "q1": 0.017463000000020656,
+        "q3": 0.021772249999941096,
+        "iqr": 0.004309249999920439
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 0.6143241000000217,
+        "median": 0.3868075000000317,
+        "standardDeviation": 0.348756280697689,
+        "min": 0.341321999999991,
+        "max": 1.3502359999999953,
+        "q1": 0.3706415000000902,
+        "q3": 0.8132292499999778,
+        "iqr": 0.4425877499998876
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 0.3328280000000632,
+        "successfulSearchTime": 0.3558739999999716,
+        "unsuccessfulSearchTime": 0.01839099999995142,
+        "deletionTime": 0.793892000000028
+      },
+      {
+        "insertionTime": 0.6861409999999069,
+        "successfulSearchTime": 0.565511000000015,
+        "unsuccessfulSearchTime": 0.031141000000047825,
+        "deletionTime": 1.3502359999999953
+      },
+      {
+        "insertionTime": 0.3171750000000202,
+        "successfulSearchTime": 0.332033000000024,
+        "unsuccessfulSearchTime": 0.017006000000037602,
+        "deletionTime": 0.3599420000000464
+      },
+      {
+        "insertionTime": 0.36922600000002603,
+        "successfulSearchTime": 0.6560130000000299,
+        "unsuccessfulSearchTime": 0.03737300000000232,
+        "deletionTime": 0.8196749999999611
+      },
+      {
+        "insertionTime": 0.6398279999999659,
+        "successfulSearchTime": 0.6182980000000953,
+        "unsuccessfulSearchTime": 0.02109199999995326,
+        "deletionTime": 0.368652000000111
+      },
+      {
+        "insertionTime": 0.3236850000000686,
+        "successfulSearchTime": 0.3481689999999844,
+        "unsuccessfulSearchTime": 0.017336999999997715,
+        "deletionTime": 0.37661000000002787
+      },
+      {
+        "insertionTime": 0.32958799999994426,
+        "successfulSearchTime": 0.37814400000002024,
+        "unsuccessfulSearchTime": 0.020054999999956635,
+        "deletionTime": 0.3812639999999874
+      },
+      {
+        "insertionTime": 0.35141699999996945,
+        "successfulSearchTime": 0.32532500000002074,
+        "unsuccessfulSearchTime": 0.01685300000008283,
+        "deletionTime": 0.341321999999991
+      },
+      {
+        "insertionTime": 0.3156219999999621,
+        "successfulSearchTime": 0.328612000000021,
+        "unsuccessfulSearchTime": 0.01784100000008948,
+        "deletionTime": 0.39235100000007606
+      },
+      {
+        "insertionTime": 0.35352399999999307,
+        "successfulSearchTime": 0.35922199999993154,
+        "unsuccessfulSearchTime": 0.02199899999993704,
+        "deletionTime": 0.9592969999999923
+      }
+    ]
+  },
+  {
+    "size": 1000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "aboveMax",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Hash Table",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 0.07074049999999943,
+      "successfulSearchTime": 0.015453999999976986,
+      "unsuccessfulSearchTime": 0.01721050000003288,
+      "deletionTime": 0.02218249999998534
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 0.0708215999999993,
+        "median": 0.07074049999999943,
+        "standardDeviation": 0.0008893448525019038,
+        "min": 0.06948499999998603,
+        "max": 0.07231200000001081,
+        "q1": 0.07037700000000768,
+        "q3": 0.07147299999999746,
+        "iqr": 0.0010959999999897718
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 0.015462399999978515,
+        "median": 0.015453999999976986,
+        "standardDeviation": 0.00011330117193070577,
+        "min": 0.01529599999992115,
+        "max": 0.01574700000003304,
+        "q1": 0.015417499999983875,
+        "q3": 0.015470750000019962,
+        "iqr": 0.00005325000003608693
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.017207300000018223,
+        "median": 0.01721050000003288,
+        "standardDeviation": 0.00010839849320762799,
+        "min": 0.017055000000027576,
+        "max": 0.017345999999974993,
+        "q1": 0.017103500000075655,
+        "q3": 0.01730000000006271,
+        "iqr": 0.00019649999998705425
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 0.02222199999998793,
+        "median": 0.02218249999998534,
+        "standardDeviation": 0.00016280868117327075,
+        "min": 0.0220400000000609,
+        "max": 0.022560999999996056,
+        "q1": 0.022150750000008657,
+        "q3": 0.022237999999987323,
+        "iqr": 0.00008724999997866689
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 0.07231200000001081,
+        "successfulSearchTime": 0.01574700000003304,
+        "unsuccessfulSearchTime": 0.017302000000086082,
+        "deletionTime": 0.022167999999965105
+      },
+      {
+        "insertionTime": 0.07074399999999059,
+        "successfulSearchTime": 0.015463999999951739,
+        "unsuccessfulSearchTime": 0.017183000000045467,
+        "deletionTime": 0.02243999999996049
+      },
+      {
+        "insertionTime": 0.07073700000000827,
+        "successfulSearchTime": 0.015478999999913867,
+        "unsuccessfulSearchTime": 0.017208000000096035,
+        "deletionTime": 0.02216499999997268
+      },
+      {
+        "insertionTime": 0.07124499999997624,
+        "successfulSearchTime": 0.015453999999976986,
+        "unsuccessfulSearchTime": 0.017212999999969725,
+        "deletionTime": 0.02220199999999295
+      },
+      {
+        "insertionTime": 0.07154900000000453,
+        "successfulSearchTime": 0.01529599999992115,
+        "unsuccessfulSearchTime": 0.017055000000027576,
+        "deletionTime": 0.022197000000005573
+      },
+      {
+        "insertionTime": 0.07038299999999253,
+        "successfulSearchTime": 0.015409999999974389,
+        "unsuccessfulSearchTime": 0.017077000000085718,
+        "deletionTime": 0.022560999999996056
+      },
+      {
+        "insertionTime": 0.07168400000000474,
+        "successfulSearchTime": 0.015406999999981963,
+        "unsuccessfulSearchTime": 0.01707699999997203,
+        "deletionTime": 0.022249999999985448
+      },
+      {
+        "insertionTime": 0.06970200000000659,
+        "successfulSearchTime": 0.015453999999976986,
+        "unsuccessfulSearchTime": 0.017293999999992593,
+        "deletionTime": 0.02205099999991944
+      },
+      {
+        "insertionTime": 0.07037500000001273,
+        "successfulSearchTime": 0.015440000000012333,
+        "unsuccessfulSearchTime": 0.017317999999932,
+        "deletionTime": 0.0220400000000609
+      },
+      {
+        "insertionTime": 0.06948499999998603,
+        "successfulSearchTime": 0.015473000000042703,
+        "unsuccessfulSearchTime": 0.017345999999974993,
+        "deletionTime": 0.02214600000002065
+      }
+    ]
+  },
+  {
+    "size": 1000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "AVL Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 0.3528785000000312,
+      "successfulSearchTime": 0.08103550000004134,
+      "unsuccessfulSearchTime": 0.058051000000091335,
+      "deletionTime": 0.39294600000005175
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 0.3642861000000039,
+        "median": 0.3528785000000312,
+        "standardDeviation": 0.026989516843294137,
+        "min": 0.34252299999991465,
+        "max": 0.42347800000004554,
+        "q1": 0.3441434999999444,
+        "q3": 0.37329575000003956,
+        "iqr": 0.029152250000095137
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 0.08246100000001207,
+        "median": 0.08103550000004134,
+        "standardDeviation": 0.0054198604533390385,
+        "min": 0.07926799999995637,
+        "max": 0.09726700000010169,
+        "q1": 0.07938175000001024,
+        "q3": 0.08242699999999559,
+        "iqr": 0.0030452499999853444
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.06106120000000601,
+        "median": 0.058051000000091335,
+        "standardDeviation": 0.005819842109339555,
+        "min": 0.05709600000000137,
+        "max": 0.07451400000002195,
+        "q1": 0.05730999999994424,
+        "q3": 0.06248999999993998,
+        "iqr": 0.0051799999999957436
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 0.3957593000000088,
+        "median": 0.39294600000005175,
+        "standardDeviation": 0.019321252501682665,
+        "min": 0.3760469999999714,
+        "max": 0.44076400000005833,
+        "q1": 0.38125999999996907,
+        "q3": 0.4032017499999938,
+        "iqr": 0.02194175000002474
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 0.3441409999999223,
+        "successfulSearchTime": 0.07933800000000701,
+        "unsuccessfulSearchTime": 0.057117000000062035,
+        "deletionTime": 0.3760469999999714
+      },
+      {
+        "insertionTime": 0.39432299999998577,
+        "successfulSearchTime": 0.07926799999995637,
+        "unsuccessfulSearchTime": 0.05709600000000137,
+        "deletionTime": 0.3767010000000255
+      },
+      {
+        "insertionTime": 0.34415100000001075,
+        "successfulSearchTime": 0.07929999999998927,
+        "unsuccessfulSearchTime": 0.05731900000000678,
+        "deletionTime": 0.4034159999999929
+      },
+      {
+        "insertionTime": 0.3716030000000501,
+        "successfulSearchTime": 0.0818299999999681,
+        "unsuccessfulSearchTime": 0.05800700000008874,
+        "deletionTime": 0.4057759999999462
+      },
+      {
+        "insertionTime": 0.35092500000007476,
+        "successfulSearchTime": 0.08262600000000475,
+        "unsuccessfulSearchTime": 0.060485999999968953,
+        "deletionTime": 0.39008800000010524
+      },
+      {
+        "insertionTime": 0.37386000000003605,
+        "successfulSearchTime": 0.09726700000010169,
+        "unsuccessfulSearchTime": 0.07451400000002195,
+        "deletionTime": 0.44076400000005833
+      },
+      {
+        "insertionTime": 0.42347800000004554,
+        "successfulSearchTime": 0.08339699999999084,
+        "unsuccessfulSearchTime": 0.06751299999996263,
+        "deletionTime": 0.38713700000005247
+      },
+      {
+        "insertionTime": 0.34252299999991465,
+        "successfulSearchTime": 0.08179700000005141,
+        "unsuccessfulSearchTime": 0.05809500000009393,
+        "deletionTime": 0.40255899999999656
+      },
+      {
+        "insertionTime": 0.3548319999999876,
+        "successfulSearchTime": 0.08027400000003126,
+        "unsuccessfulSearchTime": 0.06315799999993033,
+        "deletionTime": 0.39580399999999827
+      },
+      {
+        "insertionTime": 0.34302500000001146,
+        "successfulSearchTime": 0.07951300000001993,
+        "unsuccessfulSearchTime": 0.05730699999992339,
+        "deletionTime": 0.37930099999994127
+      }
+    ]
+  },
+  {
+    "size": 1000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Splay Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 0.32358399999998255,
+      "successfulSearchTime": 0.33900500000004286,
+      "unsuccessfulSearchTime": 0.1670509999999581,
+      "deletionTime": 0.3444270000000529
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 0.38719630000000504,
+        "median": 0.32358399999998255,
+        "standardDeviation": 0.1480897048083591,
+        "min": 0.3128900000000385,
+        "max": 0.7562189999999873,
+        "q1": 0.31694250000003876,
+        "q3": 0.32931025000002023,
+        "iqr": 0.01236774999998147
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 0.38681990000000044,
+        "median": 0.33900500000004286,
+        "standardDeviation": 0.10111997874520293,
+        "min": 0.3289879999999812,
+        "max": 0.6563509999999724,
+        "q1": 0.33011599999997543,
+        "q3": 0.4049952499999847,
+        "iqr": 0.07487925000000928
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.26754319999997733,
+        "median": 0.1670509999999581,
+        "standardDeviation": 0.311410728452484,
+        "min": 0.15071799999998348,
+        "max": 1.1532090000000608,
+        "q1": 0.16187974999996868,
+        "q3": 0.18373699999995097,
+        "iqr": 0.021857249999982287
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 0.37917920000001004,
+        "median": 0.3444270000000529,
+        "standardDeviation": 0.08900897369466022,
+        "min": 0.3385250000000042,
+        "max": 0.6278839999999946,
+        "q1": 0.3392964999999606,
+        "q3": 0.3733200000000352,
+        "iqr": 0.03402350000007459
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 0.32140099999992344,
+        "successfulSearchTime": 0.6563509999999724,
+        "unsuccessfulSearchTime": 0.18103399999995418,
+        "deletionTime": 0.37967600000001767
+      },
+      {
+        "insertionTime": 0.32576700000004166,
+        "successfulSearchTime": 0.38267900000005284,
+        "unsuccessfulSearchTime": 1.1532090000000608,
+        "deletionTime": 0.3444210000000112
+      },
+      {
+        "insertionTime": 0.3164170000000013,
+        "successfulSearchTime": 0.3331140000000232,
+        "unsuccessfulSearchTime": 0.16250900000000001,
+        "deletionTime": 0.34088499999995747
+      },
+      {
+        "insertionTime": 0.31663400000002184,
+        "successfulSearchTime": 0.3289879999999812,
+        "unsuccessfulSearchTime": 0.16387299999996685,
+        "deletionTime": 0.3385250000000042
+      },
+      {
+        "insertionTime": 0.5479899999999134,
+        "successfulSearchTime": 0.3302449999999908,
+        "unsuccessfulSearchTime": 0.16166999999995824,
+        "deletionTime": 0.3387480000000096
+      },
+      {
+        "insertionTime": 0.3128900000000385,
+        "successfulSearchTime": 0.3299530000000459,
+        "unsuccessfulSearchTime": 0.16079200000001492,
+        "deletionTime": 0.3387669999999616
+      },
+      {
+        "insertionTime": 0.3178680000000895,
+        "successfulSearchTime": 0.3300729999999703,
+        "unsuccessfulSearchTime": 0.15071799999998348,
+        "deletionTime": 0.3842009999999618
+      },
+      {
+        "insertionTime": 0.3302320000000236,
+        "successfulSearchTime": 0.3448960000000625,
+        "unsuccessfulSearchTime": 0.17022899999994934,
+        "deletionTime": 0.3542520000000877
+      },
+      {
+        "insertionTime": 0.3265450000000101,
+        "successfulSearchTime": 0.412433999999962,
+        "unsuccessfulSearchTime": 0.18675999999993564,
+        "deletionTime": 0.6278839999999946
+      },
+      {
+        "insertionTime": 0.7562189999999873,
+        "successfulSearchTime": 0.41946599999994305,
+        "unsuccessfulSearchTime": 0.1846379999999499,
+        "deletionTime": 0.3444330000000946
+      }
+    ]
+  },
+  {
+    "size": 1000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Hash Table",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 0.07132649999999785,
+      "successfulSearchTime": 0.01546300000006795,
+      "unsuccessfulSearchTime": 0.020780999999999494,
+      "deletionTime": 0.022298499999976684
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 0.07153170000000272,
+        "median": 0.07132649999999785,
+        "standardDeviation": 0.0007595561642354381,
+        "min": 0.07092399999999088,
+        "max": 0.07342899999991914,
+        "q1": 0.07101949999997714,
+        "q3": 0.07169724999999971,
+        "iqr": 0.00067775000002257
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 0.015463900000031571,
+        "median": 0.01546300000006795,
+        "standardDeviation": 0.00006554972665690177,
+        "min": 0.01531800000009298,
+        "max": 0.01555000000007567,
+        "q1": 0.015439500000042017,
+        "q3": 0.015503749999965066,
+        "iqr": 0.00006424999992304947
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.020817399999987173,
+        "median": 0.020780999999999494,
+        "standardDeviation": 0.00022046677753724731,
+        "min": 0.02047800000002553,
+        "max": 0.02124299999991308,
+        "q1": 0.020716249999992442,
+        "q3": 0.020955000000043356,
+        "iqr": 0.0002387500000509135
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 0.022300799999993615,
+        "median": 0.022298499999976684,
+        "standardDeviation": 0.0001475208459676652,
+        "min": 0.022141000000033273,
+        "max": 0.02257499999996071,
+        "q1": 0.022168749999991633,
+        "q3": 0.02237499999992565,
+        "iqr": 0.00020624999993401616
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 0.07342899999991914,
+        "successfulSearchTime": 0.01555000000007567,
+        "unsuccessfulSearchTime": 0.02124299999991308,
+        "deletionTime": 0.02218300000004092
+      },
+      {
+        "insertionTime": 0.07178399999997964,
+        "successfulSearchTime": 0.015435000000024957,
+        "unsuccessfulSearchTime": 0.021022000000016305,
+        "deletionTime": 0.022451000000046406
+      },
+      {
+        "insertionTime": 0.07143700000005992,
+        "successfulSearchTime": 0.01553400000000238,
+        "unsuccessfulSearchTime": 0.02100400000006175,
+        "deletionTime": 0.022151000000008025
+      },
+      {
+        "insertionTime": 0.07097799999996823,
+        "successfulSearchTime": 0.01531800000009298,
+        "unsuccessfulSearchTime": 0.02080799999998817,
+        "deletionTime": 0.02223900000001322
+      },
+      {
+        "insertionTime": 0.07132599999999911,
+        "successfulSearchTime": 0.015508999999951811,
+        "unsuccessfulSearchTime": 0.020786000000043714,
+        "deletionTime": 0.022163999999975204
+      },
+      {
+        "insertionTime": 0.07093400000007932,
+        "successfulSearchTime": 0.015453000000093198,
+        "unsuccessfulSearchTime": 0.020775999999955275,
+        "deletionTime": 0.022357999999940148
+      },
+      {
+        "insertionTime": 0.07203400000003057,
+        "successfulSearchTime": 0.015488000000004831,
+        "unsuccessfulSearchTime": 0.020740999999929954,
+        "deletionTime": 0.022376999999892178
+      },
+      {
+        "insertionTime": 0.07114400000000387,
+        "successfulSearchTime": 0.015458000000080574,
+        "unsuccessfulSearchTime": 0.02047800000002553,
+        "deletionTime": 0.022369000000026062
+      },
+      {
+        "insertionTime": 0.07132699999999659,
+        "successfulSearchTime": 0.015425999999933993,
+        "unsuccessfulSearchTime": 0.020607999999924687,
+        "deletionTime": 0.02257499999996071
+      },
+      {
+        "insertionTime": 0.07092399999999088,
+        "successfulSearchTime": 0.015468000000055326,
+        "unsuccessfulSearchTime": 0.02070800000001327,
+        "deletionTime": 0.022141000000033273
+      }
+    ]
+  },
+  {
+    "size": 10000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "belowMin",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "AVL Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 4.247131999999965,
+      "successfulSearchTime": 1.1709465000000137,
+      "unsuccessfulSearchTime": 0.3539029999999457,
+      "deletionTime": 4.495372499999974
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 4.417896300000007,
+        "median": 4.247131999999965,
+        "standardDeviation": 0.6982435907795074,
+        "min": 3.7413290000000643,
+        "max": 5.526716999999962,
+        "q1": 3.7828292500000202,
+        "q3": 5.012249749999995,
+        "iqr": 1.229420499999975
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 1.2254926999999953,
+        "median": 1.1709465000000137,
+        "standardDeviation": 0.1910958280694822,
+        "min": 1.0367610000000695,
+        "max": 1.5783599999999751,
+        "q1": 1.0596607499999493,
+        "q3": 1.373500000000007,
+        "iqr": 0.31383925000005775
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.3732643999999823,
+        "median": 0.3539029999999457,
+        "standardDeviation": 0.047704674760909345,
+        "min": 0.32847900000001573,
+        "max": 0.4344929999999749,
+        "q1": 0.32967199999995955,
+        "q3": 0.42317825000000653,
+        "iqr": 0.09350625000004698
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 4.969113699999991,
+        "median": 4.495372499999974,
+        "standardDeviation": 0.7732577232112138,
+        "min": 4.330190000000016,
+        "max": 6.2623270000000275,
+        "q1": 4.34146100000001,
+        "q3": 5.614574749999946,
+        "iqr": 1.2731137499999363
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 5.034772999999973,
+        "successfulSearchTime": 1.3815379999999777,
+        "unsuccessfulSearchTime": 0.4344929999999749,
+        "deletionTime": 6.2623270000000275
+      },
+      {
+        "insertionTime": 5.526716999999962,
+        "successfulSearchTime": 1.3746700000000374,
+        "unsuccessfulSearchTime": 0.4282499999999345,
+        "deletionTime": 5.925194000000033
+      },
+      {
+        "insertionTime": 5.0940930000000435,
+        "successfulSearchTime": 1.5783599999999751,
+        "unsuccessfulSearchTime": 0.42168500000002496,
+        "deletionTime": 5.651045999999951
+      },
+      {
+        "insertionTime": 4.944680000000062,
+        "successfulSearchTime": 1.369989999999916,
+        "unsuccessfulSearchTime": 0.4236760000000004,
+        "deletionTime": 5.50516099999993
+      },
+      {
+        "insertionTime": 4.639978999999926,
+        "successfulSearchTime": 1.2418900000000122,
+        "unsuccessfulSearchTime": 0.34166099999993094,
+        "deletionTime": 4.549865999999952
+      },
+      {
+        "insertionTime": 3.772819000000027,
+        "successfulSearchTime": 1.1000030000000152,
+        "unsuccessfulSearchTime": 0.3299329999999827,
+        "deletionTime": 4.440878999999995
+      },
+      {
+        "insertionTime": 3.8128600000000006,
+        "successfulSearchTime": 1.0583869999999251,
+        "unsuccessfulSearchTime": 0.32958499999995183,
+        "deletionTime": 4.3545950000000175
+      },
+      {
+        "insertionTime": 3.8542850000000044,
+        "successfulSearchTime": 1.0498460000000023,
+        "unsuccessfulSearchTime": 0.32873700000004646,
+        "deletionTime": 4.337083000000007
+      },
+      {
+        "insertionTime": 3.7413290000000643,
+        "successfulSearchTime": 1.0634820000000218,
+        "unsuccessfulSearchTime": 0.3661449999999604,
+        "deletionTime": 4.334795999999983
+      },
+      {
+        "insertionTime": 3.7574280000000044,
+        "successfulSearchTime": 1.0367610000000695,
+        "unsuccessfulSearchTime": 0.32847900000001573,
+        "deletionTime": 4.330190000000016
+      }
+    ]
+  },
+  {
+    "size": 10000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "belowMin",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Splay Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 5.958843500000171,
+      "successfulSearchTime": 6.311095499999965,
+      "unsuccessfulSearchTime": 0.1590524999999161,
+      "deletionTime": 6.704097500000103
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 6.308608700000013,
+        "median": 5.958843500000171,
+        "standardDeviation": 1.3675402467435271,
+        "min": 5.063611000000037,
+        "max": 9.559068000000025,
+        "q1": 5.4054550000000745,
+        "q3": 6.44207700000004,
+        "iqr": 1.0366219999999657
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 6.432928199999969,
+        "median": 6.311095499999965,
+        "standardDeviation": 1.0766615937515602,
+        "min": 4.99288700000011,
+        "max": 8.636957999999822,
+        "q1": 5.784648249999975,
+        "q3": 6.861368499999912,
+        "iqr": 1.076720249999937
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.22584889999998267,
+        "median": 0.1590524999999161,
+        "standardDeviation": 0.16940262823256638,
+        "min": 0.1478069999998297,
+        "max": 0.6850210000000061,
+        "q1": 0.1536410000000501,
+        "q3": 0.16652299999998377,
+        "iqr": 0.012881999999933669
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 6.628621000000021,
+        "median": 6.704097500000103,
+        "standardDeviation": 1.7143096687231794,
+        "min": 4.899435999999923,
+        "max": 10.330312999999933,
+        "q1": 5.0837677500000495,
+        "q3": 7.354767250000066,
+        "iqr": 2.2709995000000163
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 7.58473099999992,
+        "successfulSearchTime": 8.636957999999822,
+        "unsuccessfulSearchTime": 0.1601109999999153,
+        "deletionTime": 10.330312999999933
+      },
+      {
+        "insertionTime": 5.425830999999789,
+        "successfulSearchTime": 5.756890999999996,
+        "unsuccessfulSearchTime": 0.16751399999998284,
+        "deletionTime": 5.010450999999875
+      },
+      {
+        "insertionTime": 6.454267000000073,
+        "successfulSearchTime": 4.99288700000011,
+        "unsuccessfulSearchTime": 0.14915800000017043,
+        "deletionTime": 7.033159000000069
+      },
+      {
+        "insertionTime": 5.063611000000037,
+        "successfulSearchTime": 5.939990999999964,
+        "unsuccessfulSearchTime": 0.15385700000001634,
+        "deletionTime": 4.899435999999923
+      },
+      {
+        "insertionTime": 9.559068000000025,
+        "successfulSearchTime": 7.39907600000015,
+        "unsuccessfulSearchTime": 0.6850210000000061,
+        "deletionTime": 7.914035000000013
+      },
+      {
+        "insertionTime": 5.39866300000017,
+        "successfulSearchTime": 6.812676999999894,
+        "unsuccessfulSearchTime": 0.31990799999994124,
+        "deletionTime": 5.0532100000000355
+      },
+      {
+        "insertionTime": 6.223550000000159,
+        "successfulSearchTime": 5.3630829999999605,
+        "unsuccessfulSearchTime": 0.1478069999998297,
+        "deletionTime": 6.811764000000039
+      },
+      {
+        "insertionTime": 6.405506999999943,
+        "successfulSearchTime": 6.877598999999918,
+        "unsuccessfulSearchTime": 0.16354999999998654,
+        "deletionTime": 5.175441000000092
+      },
+      {
+        "insertionTime": 5.6941370000001825,
+        "successfulSearchTime": 5.867919999999913,
+        "unsuccessfulSearchTime": 0.15799399999991692,
+        "deletionTime": 7.461970000000065
+      },
+      {
+        "insertionTime": 5.276721999999836,
+        "successfulSearchTime": 6.682199999999966,
+        "unsuccessfulSearchTime": 0.15356900000006135,
+        "deletionTime": 6.596431000000166
+      }
+    ]
+  },
+  {
+    "size": 10000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "belowMin",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Hash Table",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 0.8119265000000269,
+      "successfulSearchTime": 0.21018049999997857,
+      "unsuccessfulSearchTime": 0.277943999999934,
+      "deletionTime": 0.2637405000000399
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 0.9540494999999283,
+        "median": 0.8119265000000269,
+        "standardDeviation": 0.44456712580920715,
+        "min": 0.7911889999998039,
+        "max": 2.217858999999862,
+        "q1": 0.8030977499998357,
+        "q3": 0.8177599999998506,
+        "iqr": 0.014662250000014865
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 0.2205199000000448,
+        "median": 0.21018049999997857,
+        "standardDeviation": 0.022082028587571814,
+        "min": 0.2052120000000741,
+        "max": 0.2743559999998979,
+        "q1": 0.20617400000008956,
+        "q3": 0.22703999999998814,
+        "iqr": 0.020865999999898577
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.29968559999997524,
+        "median": 0.277943999999934,
+        "standardDeviation": 0.04656833484290434,
+        "min": 0.2613730000000487,
+        "max": 0.40645299999982853,
+        "q1": 0.27076749999997674,
+        "q3": 0.3144959999999628,
+        "iqr": 0.04372849999998607
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 0.26502130000005764,
+        "median": 0.2637405000000399,
+        "standardDeviation": 0.009153535832345471,
+        "min": 0.24780699999996614,
+        "max": 0.2796520000001692,
+        "q1": 0.2620582500001092,
+        "q3": 0.2717537500001299,
+        "iqr": 0.00969550000002073
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 0.8119030000000294,
+        "successfulSearchTime": 0.2052120000000741,
+        "unsuccessfulSearchTime": 0.2613730000000487,
+        "deletionTime": 0.24780699999996614
+      },
+      {
+        "insertionTime": 0.8184609999998429,
+        "successfulSearchTime": 0.2743559999998979,
+        "unsuccessfulSearchTime": 0.34945300000003954,
+        "deletionTime": 0.2796520000001692
+      },
+      {
+        "insertionTime": 2.217858999999862,
+        "successfulSearchTime": 0.2118350000000646,
+        "unsuccessfulSearchTime": 0.273298000000068,
+        "deletionTime": 0.261752000000115
+      },
+      {
+        "insertionTime": 0.79357600000003,
+        "successfulSearchTime": 0.20547800000008465,
+        "unsuccessfulSearchTime": 0.2699239999999463,
+        "deletionTime": 0.2556680000000142
+      },
+      {
+        "insertionTime": 0.7911889999998039,
+        "successfulSearchTime": 0.20538900000019567,
+        "unsuccessfulSearchTime": 0.2692250000000058,
+        "deletionTime": 0.2632419999999911
+      },
+      {
+        "insertionTime": 0.8002379999998084,
+        "successfulSearchTime": 0.20852599999989252,
+        "unsuccessfulSearchTime": 0.40645299999982853,
+        "deletionTime": 0.2629770000000917
+      },
+      {
+        "insertionTime": 0.8156569999998737,
+        "successfulSearchTime": 0.23028799999997318,
+        "unsuccessfulSearchTime": 0.3233709999999519,
+        "deletionTime": 0.2724990000001526
+      },
+      {
+        "insertionTime": 0.8116769999999178,
+        "successfulSearchTime": 0.21729600000003302,
+        "unsuccessfulSearchTime": 0.2749709999998231,
+        "deletionTime": 0.2728589999999258
+      },
+      {
+        "insertionTime": 0.8119500000000244,
+        "successfulSearchTime": 0.23855700000012803,
+        "unsuccessfulSearchTime": 0.28787099999999555,
+        "deletionTime": 0.2695180000000619
+      },
+      {
+        "insertionTime": 0.8679850000000897,
+        "successfulSearchTime": 0.2082620000001043,
+        "unsuccessfulSearchTime": 0.28091700000004494,
+        "deletionTime": 0.2642390000000887
+      }
+    ]
+  },
+  {
+    "size": 10000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "withinRange",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "AVL Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 3.921431499999926,
+      "successfulSearchTime": 1.0970139999999446,
+      "unsuccessfulSearchTime": 1.2529595000000882,
+      "deletionTime": 4.426158999999984
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 4.217134400000009,
+        "median": 3.921431499999926,
+        "standardDeviation": 0.5900212268820259,
+        "min": 3.766546999999946,
+        "max": 5.4706780000001345,
+        "q1": 3.783655000000124,
+        "q3": 4.441900999999916,
+        "iqr": 0.6582459999997923
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 1.1571384999999963,
+        "median": 1.0970139999999446,
+        "standardDeviation": 0.13039683552337875,
+        "min": 1.04658900000004,
+        "max": 1.392665000000079,
+        "q1": 1.0528062500000033,
+        "q3": 1.2590465000000677,
+        "iqr": 0.2062402500000644
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 1.3709428000000117,
+        "median": 1.2529595000000882,
+        "standardDeviation": 0.20834746146592148,
+        "min": 1.236752000000024,
+        "max": 1.8035070000000815,
+        "q1": 1.2455034999999839,
+        "q3": 1.4705467500000395,
+        "iqr": 0.22504325000005565
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 4.67970019999998,
+        "median": 4.426158999999984,
+        "standardDeviation": 0.588479584034639,
+        "min": 4.331002000000126,
+        "max": 5.98624400000017,
+        "q1": 4.346964499999842,
+        "q3": 4.514333499999907,
+        "iqr": 0.16736900000006472
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 5.4706780000001345,
+        "successfulSearchTime": 1.392665000000079,
+        "unsuccessfulSearchTime": 1.8035070000000815,
+        "deletionTime": 5.98624400000017
+      },
+      {
+        "insertionTime": 4.9569469999999,
+        "successfulSearchTime": 1.2849390000001222,
+        "unsuccessfulSearchTime": 1.631885999999895,
+        "deletionTime": 5.559258
+      },
+      {
+        "insertionTime": 4.499323999999888,
+        "successfulSearchTime": 1.3160020000000259,
+        "unsuccessfulSearchTime": 1.5402120000001105,
+        "deletionTime": 4.518689999999879
+      },
+      {
+        "insertionTime": 3.828604000000041,
+        "successfulSearchTime": 1.0517899999999827,
+        "unsuccessfulSearchTime": 1.2532670000000508,
+        "deletionTime": 4.501263999999992
+      },
+      {
+        "insertionTime": 3.7686720000001515,
+        "successfulSearchTime": 1.0601839999999356,
+        "unsuccessfulSearchTime": 1.2615509999998267,
+        "deletionTime": 4.417969999999968
+      },
+      {
+        "insertionTime": 3.766546999999946,
+        "successfulSearchTime": 1.1813689999999042,
+        "unsuccessfulSearchTime": 1.236752000000024,
+        "deletionTime": 4.338632999999845
+      },
+      {
+        "insertionTime": 3.935711999999967,
+        "successfulSearchTime": 1.0481479999998555,
+        "unsuccessfulSearchTime": 1.2373549999999796,
+        "deletionTime": 4.371958999999833
+      },
+      {
+        "insertionTime": 3.9071509999998852,
+        "successfulSearchTime": 1.1338439999999537,
+        "unsuccessfulSearchTime": 1.2526520000001256,
+        "deletionTime": 4.434348
+      },
+      {
+        "insertionTime": 4.269632000000001,
+        "successfulSearchTime": 1.04658900000004,
+        "unsuccessfulSearchTime": 1.2473620000000665,
+        "deletionTime": 4.33763399999998
+      },
+      {
+        "insertionTime": 3.7680770000001758,
+        "successfulSearchTime": 1.055855000000065,
+        "unsuccessfulSearchTime": 1.2448839999999564,
+        "deletionTime": 4.331002000000126
+      }
+    ]
+  },
+  {
+    "size": 10000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "withinRange",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Splay Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 6.168195499999911,
+      "successfulSearchTime": 6.135659999999916,
+      "unsuccessfulSearchTime": 5.753791500000034,
+      "deletionTime": 6.259853499999963
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 6.182166400000028,
+        "median": 6.168195499999911,
+        "standardDeviation": 0.7333246987164903,
+        "min": 5.034861000000092,
+        "max": 7.176001000000042,
+        "q1": 5.612651749999998,
+        "q3": 6.831043249999993,
+        "iqr": 1.2183914999999956
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 6.088086599999974,
+        "median": 6.135659999999916,
+        "standardDeviation": 0.7236853968284362,
+        "min": 4.852881999999909,
+        "max": 7.069808000000194,
+        "q1": 5.53076400000009,
+        "q3": 6.652410499999974,
+        "iqr": 1.1216464999998834
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 6.024483299999997,
+        "median": 5.753791500000034,
+        "standardDeviation": 1.0858039373240453,
+        "min": 4.604326000000128,
+        "max": 7.993183999999928,
+        "q1": 5.2289252500000885,
+        "q3": 6.769920500000012,
+        "iqr": 1.5409952499999235
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 6.25087469999994,
+        "median": 6.259853499999963,
+        "standardDeviation": 0.8966114969177317,
+        "min": 5.125189000000091,
+        "max": 8.008845000000065,
+        "q1": 5.483691249999936,
+        "q3": 6.686145249999981,
+        "iqr": 1.2024540000000457
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 5.977678999999853,
+        "successfulSearchTime": 6.976696999999831,
+        "unsuccessfulSearchTime": 5.308291000000054,
+        "deletionTime": 5.84370100000001
+      },
+      {
+        "insertionTime": 6.8360499999998865,
+        "successfulSearchTime": 6.263308999999936,
+        "unsuccessfulSearchTime": 5.217782999999827,
+        "deletionTime": 5.125189000000091
+      },
+      {
+        "insertionTime": 5.316035000000056,
+        "successfulSearchTime": 5.450090999999929,
+        "unsuccessfulSearchTime": 4.604326000000128,
+        "deletionTime": 6.52555499999994
+      },
+      {
+        "insertionTime": 5.034861000000092,
+        "successfulSearchTime": 4.852881999999909,
+        "unsuccessfulSearchTime": 6.199292000000014,
+        "deletionTime": 8.008845000000065
+      },
+      {
+        "insertionTime": 6.226255000000037,
+        "successfulSearchTime": 6.110611999999946,
+        "unsuccessfulSearchTime": 6.907803000000058,
+        "deletionTime": 5.9941519999999855
+      },
+      {
+        "insertionTime": 7.176001000000042,
+        "successfulSearchTime": 5.760444000000007,
+        "unsuccessfulSearchTime": 5.234355999999934,
+        "deletionTime": 5.310561000000007
+      },
+      {
+        "insertionTime": 6.837648000000172,
+        "successfulSearchTime": 5.454204000000118,
+        "unsuccessfulSearchTime": 5.22711500000014,
+        "deletionTime": 6.981912999999622
+      },
+      {
+        "insertionTime": 5.490976000000046,
+        "successfulSearchTime": 6.782110999999986,
+        "unsuccessfulSearchTime": 6.356272999999874,
+        "deletionTime": 6.694719000000077
+      },
+      {
+        "insertionTime": 6.110135999999784,
+        "successfulSearchTime": 6.160707999999886,
+        "unsuccessfulSearchTime": 7.993183999999928,
+        "deletionTime": 6.6604239999996935
+      },
+      {
+        "insertionTime": 6.816023000000314,
+        "successfulSearchTime": 7.069808000000194,
+        "unsuccessfulSearchTime": 7.196410000000014,
+        "deletionTime": 5.363687999999911
+      }
+    ]
+  },
+  {
+    "size": 10000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "withinRange",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Hash Table",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 0.8409339999998338,
+      "successfulSearchTime": 0.2160714999999982,
+      "unsuccessfulSearchTime": 0.215304500000002,
+      "deletionTime": 0.2732060000000729
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 0.9478908999999021,
+        "median": 0.8409339999998338,
+        "standardDeviation": 0.3582148165160961,
+        "min": 0.790295999999671,
+        "max": 1.9626499999999396,
+        "q1": 0.8092129999999997,
+        "q3": 0.8557009999999536,
+        "iqr": 0.0464879999999539
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 0.21759890000002996,
+        "median": 0.2160714999999982,
+        "standardDeviation": 0.011713957263271037,
+        "min": 0.20459000000028027,
+        "max": 0.23399100000006,
+        "q1": 0.20619825000005676,
+        "q3": 0.22824324999987766,
+        "iqr": 0.022044999999820902
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.21767940000004274,
+        "median": 0.215304500000002,
+        "standardDeviation": 0.01410238450444618,
+        "min": 0.2029370000000199,
+        "max": 0.25226400000019567,
+        "q1": 0.2107662500002334,
+        "q3": 0.220311999999808,
+        "iqr": 0.009545749999574582
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 0.27586930000002213,
+        "median": 0.2732060000000729,
+        "standardDeviation": 0.01970399154745956,
+        "min": 0.2582680000000437,
+        "max": 0.3202070000002095,
+        "q1": 0.2598010000000386,
+        "q3": 0.28250549999984287,
+        "iqr": 0.022704499999804284
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 0.8214560000001256,
+        "successfulSearchTime": 0.20459000000028027,
+        "unsuccessfulSearchTime": 0.21499499999981708,
+        "deletionTime": 0.25955500000009124
+      },
+      {
+        "insertionTime": 1.9626499999999396,
+        "successfulSearchTime": 0.2188610000002882,
+        "unsuccessfulSearchTime": 0.21027200000025914,
+        "deletionTime": 0.2940330000001268
+      },
+      {
+        "insertionTime": 0.9099429999996573,
+        "successfulSearchTime": 0.23176899999998568,
+        "unsuccessfulSearchTime": 0.22623199999998178,
+        "deletionTime": 0.3202070000002095
+      },
+      {
+        "insertionTime": 0.8461539999998422,
+        "successfulSearchTime": 0.2292619999998351,
+        "unsuccessfulSearchTime": 0.21224900000015623,
+        "deletionTime": 0.275702999999794
+      },
+      {
+        "insertionTime": 0.8579859999999826,
+        "successfulSearchTime": 0.23399100000006,
+        "unsuccessfulSearchTime": 0.22139699999979712,
+        "deletionTime": 0.2846959999997125
+      },
+      {
+        "insertionTime": 0.8488459999998668,
+        "successfulSearchTime": 0.22518700000000536,
+        "unsuccessfulSearchTime": 0.25226400000019567,
+        "deletionTime": 0.27593400000023394
+      },
+      {
+        "insertionTime": 0.8357139999998253,
+        "successfulSearchTime": 0.2056999999999789,
+        "unsuccessfulSearchTime": 0.20377700000017285,
+        "deletionTime": 0.2605389999998806
+      },
+      {
+        "insertionTime": 0.8007320000001528,
+        "successfulSearchTime": 0.20565399999986766,
+        "unsuccessfulSearchTime": 0.2029370000000199,
+        "deletionTime": 0.2707090000003518
+      },
+      {
+        "insertionTime": 0.8051319999999578,
+        "successfulSearchTime": 0.2132819999997082,
+        "unsuccessfulSearchTime": 0.21705699999984063,
+        "deletionTime": 0.25904899999977715
+      },
+      {
+        "insertionTime": 0.790295999999671,
+        "successfulSearchTime": 0.20769300000029034,
+        "unsuccessfulSearchTime": 0.21561400000018693,
+        "deletionTime": 0.2582680000000437
+      }
+    ]
+  },
+  {
+    "size": 10000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "aboveMax",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "AVL Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 4.70449450000001,
+      "successfulSearchTime": 1.2738570000001346,
+      "unsuccessfulSearchTime": 0.4723665000001347,
+      "deletionTime": 5.306186499999967
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 4.661589699999922,
+        "median": 4.70449450000001,
+        "standardDeviation": 0.5126386089254479,
+        "min": 3.92450000000008,
+        "max": 5.742825999999695,
+        "q1": 4.482597999999825,
+        "q3": 4.845514249999837,
+        "iqr": 0.36291625000001204
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 1.273725100000047,
+        "median": 1.2738570000001346,
+        "standardDeviation": 0.1261050269131122,
+        "min": 1.0523320000002059,
+        "max": 1.4253180000000611,
+        "q1": 1.2582777499999338,
+        "q3": 1.3690222500000573,
+        "iqr": 0.11074450000012348
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.4592081000000235,
+        "median": 0.4723665000001347,
+        "standardDeviation": 0.05939753031607214,
+        "min": 0.3597680000002583,
+        "max": 0.533636000000115,
+        "q1": 0.4331107499999689,
+        "q3": 0.5002152499996555,
+        "iqr": 0.0671044999996866
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 5.205904599999985,
+        "median": 5.306186499999967,
+        "standardDeviation": 0.504847762867093,
+        "min": 4.329218999999739,
+        "max": 5.92750100000012,
+        "q1": 5.1283802500000775,
+        "q3": 5.459597250000229,
+        "iqr": 0.33121700000015153
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 4.936897999999928,
+        "successfulSearchTime": 1.3813890000001265,
+        "unsuccessfulSearchTime": 0.4721540000000459,
+        "deletionTime": 5.92750100000012
+      },
+      {
+        "insertionTime": 5.742825999999695,
+        "successfulSearchTime": 1.4026300000000447,
+        "unsuccessfulSearchTime": 0.46571399999993446,
+        "deletionTime": 5.6146349999999074
+      },
+      {
+        "insertionTime": 4.877834999999777,
+        "successfulSearchTime": 1.4253180000000611,
+        "unsuccessfulSearchTime": 0.533636000000115,
+        "deletionTime": 5.346187999999984
+      },
+      {
+        "insertionTime": 4.748552000000018,
+        "successfulSearchTime": 1.3319219999998495,
+        "unsuccessfulSearchTime": 0.4926919999998063,
+        "deletionTime": 5.46994100000029
+      },
+      {
+        "insertionTime": 4.719450000000052,
+        "successfulSearchTime": 1.2755120000001625,
+        "unsuccessfulSearchTime": 0.5027229999996052,
+        "deletionTime": 5.26618499999995
+      },
+      {
+        "insertionTime": 4.527483999999731,
+        "successfulSearchTime": 1.26348199999984,
+        "unsuccessfulSearchTime": 0.47257900000022346,
+        "deletionTime": 4.329218999999739
+      },
+      {
+        "insertionTime": 3.981177000000116,
+        "successfulSearchTime": 1.0523320000002059,
+        "unsuccessfulSearchTime": 0.3631390000000465,
+        "deletionTime": 4.378263999999945
+      },
+      {
+        "insertionTime": 3.92450000000008,
+        "successfulSearchTime": 1.0759210000001076,
+        "unsuccessfulSearchTime": 0.3597680000002583,
+        "deletionTime": 5.107487000000219
+      },
+      {
+        "insertionTime": 4.467635999999857,
+        "successfulSearchTime": 1.2722020000001066,
+        "unsuccessfulSearchTime": 0.5074330000002192,
+        "deletionTime": 5.428566000000046
+      },
+      {
+        "insertionTime": 4.689538999999968,
+        "successfulSearchTime": 1.256542999999965,
+        "unsuccessfulSearchTime": 0.4222429999999804,
+        "deletionTime": 5.191059999999652
+      }
+    ]
+  },
+  {
+    "size": 10000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "aboveMax",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Splay Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 6.029667999999901,
+      "successfulSearchTime": 5.741929000000255,
+      "unsuccessfulSearchTime": 0.16315350000013495,
+      "deletionTime": 6.401749999999993
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 6.411373000000049,
+        "median": 6.029667999999901,
+        "standardDeviation": 1.2684232230477979,
+        "min": 5.367837000000236,
+        "max": 9.657333000000108,
+        "q1": 5.606797750000169,
+        "q3": 6.716714750000165,
+        "iqr": 1.1099169999999958
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 7.238769400000047,
+        "median": 5.741929000000255,
+        "standardDeviation": 5.05151299058999,
+        "min": 4.394174999999905,
+        "max": 21.278281999999763,
+        "q1": 4.931473000000096,
+        "q3": 6.128468500000054,
+        "iqr": 1.1969954999999572
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 1.5159977000000708,
+        "median": 0.16315350000013495,
+        "standardDeviation": 3.571401203912752,
+        "min": 0.15093000000024404,
+        "max": 11.543690999999853,
+        "q1": 0.15838050000013482,
+        "q3": 0.3867995000000519,
+        "iqr": 0.2284189999999171
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 10.871942099999979,
+        "median": 6.401749999999993,
+        "standardDeviation": 13.31502147816478,
+        "min": 4.961940000000141,
+        "max": 48.43139799999972,
+        "q1": 5.655140000000188,
+        "q3": 7.68147149999993,
+        "iqr": 2.026331499999742
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 5.8418289999999615,
+        "successfulSearchTime": 6.025920999999926,
+        "unsuccessfulSearchTime": 2.032087000000047,
+        "deletionTime": 6.1220180000000255
+      },
+      {
+        "insertionTime": 6.814897000000201,
+        "successfulSearchTime": 8.274316999999883,
+        "unsuccessfulSearchTime": 0.16109300000016447,
+        "deletionTime": 6.68148199999996
+      },
+      {
+        "insertionTime": 5.528454000000238,
+        "successfulSearchTime": 5.233183000000281,
+        "unsuccessfulSearchTime": 0.1593870000001516,
+        "deletionTime": 5.614797000000181
+      },
+      {
+        "insertionTime": 6.989786000000095,
+        "successfulSearchTime": 5.610093000000234,
+        "unsuccessfulSearchTime": 0.17792899999994916,
+        "deletionTime": 7.313390999999683
+      },
+      {
+        "insertionTime": 5.367837000000236,
+        "successfulSearchTime": 4.704404000000068,
+        "unsuccessfulSearchTime": 0.15093000000024404,
+        "deletionTime": 5.027841999999964
+      },
+      {
+        "insertionTime": 6.068557999999939,
+        "successfulSearchTime": 5.873765000000276,
+        "unsuccessfulSearchTime": 0.15517799999997806,
+        "deletionTime": 7.804165000000012
+      },
+      {
+        "insertionTime": 5.432089999999789,
+        "successfulSearchTime": 4.394174999999905,
+        "unsuccessfulSearchTime": 0.15804500000012922,
+        "deletionTime": 4.961940000000141
+      },
+      {
+        "insertionTime": 5.990777999999864,
+        "successfulSearchTime": 4.830903000000035,
+        "unsuccessfulSearchTime": 0.16521400000010544,
+        "deletionTime": 48.43139799999972
+      },
+      {
+        "insertionTime": 6.422168000000056,
+        "successfulSearchTime": 21.278281999999763,
+        "unsuccessfulSearchTime": 11.543690999999853,
+        "deletionTime": 5.776169000000209
+      },
+      {
+        "insertionTime": 9.657333000000108,
+        "successfulSearchTime": 6.162651000000096,
+        "unsuccessfulSearchTime": 0.4564230000000862,
+        "deletionTime": 10.986218999999892
+      }
+    ]
+  },
+  {
+    "size": 10000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "aboveMax",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Hash Table",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 0.8552944999998999,
+      "successfulSearchTime": 0.22620649999998932,
+      "unsuccessfulSearchTime": 0.2320799999999963,
+      "deletionTime": 0.2786269999999149
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 0.8486143999999513,
+        "median": 0.8552944999998999,
+        "standardDeviation": 0.030987658422084206,
+        "min": 0.7973360000000866,
+        "max": 0.8902899999998226,
+        "q1": 0.8420950000000857,
+        "q3": 0.8641944999998259,
+        "iqr": 0.022099499999740146
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 0.2377499999999145,
+        "median": 0.22620649999998932,
+        "standardDeviation": 0.03329365992353552,
+        "min": 0.20460099999991144,
+        "max": 0.30011999999987893,
+        "q1": 0.21482925000009345,
+        "q3": 0.24585424999986571,
+        "iqr": 0.031024999999772263
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.251997799999981,
+        "median": 0.2320799999999963,
+        "standardDeviation": 0.05967663890193379,
+        "min": 0.215396999999939,
+        "max": 0.41675100000020393,
+        "q1": 0.22642499999983556,
+        "q3": 0.239612999999963,
+        "iqr": 0.013188000000127431
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 0.2959777000000031,
+        "median": 0.2786269999999149,
+        "standardDeviation": 0.05867964359321823,
+        "min": 0.25661399999989953,
+        "max": 0.4559519999997974,
+        "q1": 0.26902849999999034,
+        "q3": 0.2913587500003132,
+        "iqr": 0.02233025000032285
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 0.8782870000000003,
+        "successfulSearchTime": 0.22913999999991574,
+        "unsuccessfulSearchTime": 0.23597700000027544,
+        "deletionTime": 0.2953770000003715
+      },
+      {
+        "insertionTime": 0.864451999999801,
+        "successfulSearchTime": 0.20940999999993437,
+        "unsuccessfulSearchTime": 0.22337599999991653,
+        "deletionTime": 0.27930400000013833
+      },
+      {
+        "insertionTime": 0.8471949999998287,
+        "successfulSearchTime": 0.29013999999961015,
+        "unsuccessfulSearchTime": 0.26947599999994054,
+        "deletionTime": 0.2692489999999452
+      },
+      {
+        "insertionTime": 0.8423469999997906,
+        "successfulSearchTime": 0.21530100000018138,
+        "unsuccessfulSearchTime": 0.22584199999982957,
+        "deletionTime": 0.25661399999989953
+      },
+      {
+        "insertionTime": 0.7974100000001272,
+        "successfulSearchTime": 0.20460099999991144,
+        "unsuccessfulSearchTime": 0.215396999999939,
+        "deletionTime": 0.26196200000003955
+      },
+      {
+        "insertionTime": 0.7973360000000866,
+        "successfulSearchTime": 0.30011999999987893,
+        "unsuccessfulSearchTime": 0.22817399999985355,
+        "deletionTime": 0.2689550000000054
+      },
+      {
+        "insertionTime": 0.8634219999999004,
+        "successfulSearchTime": 0.2445559999996476,
+        "unsuccessfulSearchTime": 0.41675100000020393,
+        "deletionTime": 0.4559519999997974
+      },
+      {
+        "insertionTime": 0.8902899999998226,
+        "successfulSearchTime": 0.21467200000006414,
+        "unsuccessfulSearchTime": 0.22915199999988545,
+        "deletionTime": 0.2783119999999144
+      },
+      {
+        "insertionTime": 0.8420110000001841,
+        "successfulSearchTime": 0.24628699999993842,
+        "unsuccessfulSearchTime": 0.24082499999985885,
+        "deletionTime": 0.2789419999999154
+      },
+      {
+        "insertionTime": 0.8633939999999711,
+        "successfulSearchTime": 0.2232730000000629,
+        "unsuccessfulSearchTime": 0.23500800000010713,
+        "deletionTime": 0.3151100000000042
+      }
+    ]
+  },
+  {
+    "size": 10000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "AVL Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 3.7679204999997182,
+      "successfulSearchTime": 1.0656424999999672,
+      "unsuccessfulSearchTime": 0.677744999999959,
+      "deletionTime": 4.394238999999743
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 4.093601999999874,
+        "median": 3.7679204999997182,
+        "standardDeviation": 0.5174745400015783,
+        "min": 3.7382720000000518,
+        "max": 5.0052270000001045,
+        "q1": 3.748937749999868,
+        "q3": 4.3480477499997505,
+        "iqr": 0.5991099999998823
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 1.1618460000000141,
+        "median": 1.0656424999999672,
+        "standardDeviation": 0.23371724926453674,
+        "min": 1.0396519999999327,
+        "max": 1.7813360000000102,
+        "q1": 1.0526284999998552,
+        "q3": 1.0966242500002181,
+        "iqr": 0.04399575000036293
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.726886599999989,
+        "median": 0.677744999999959,
+        "standardDeviation": 0.11506591594404782,
+        "min": 0.6675829999999223,
+        "max": 1.02551799999992,
+        "q1": 0.6729285000000118,
+        "q3": 0.690476250000188,
+        "iqr": 0.017547750000176165
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 4.580180299999893,
+        "median": 4.394238999999743,
+        "standardDeviation": 0.44623094725816354,
+        "min": 4.333584999999857,
+        "max": 5.644241999999849,
+        "q1": 4.34609574999979,
+        "q3": 4.440262000000075,
+        "iqr": 0.09416625000028489
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 5.0052270000001045,
+        "successfulSearchTime": 1.7813360000000102,
+        "unsuccessfulSearchTime": 1.02551799999992,
+        "deletionTime": 5.644241999999849
+      },
+      {
+        "insertionTime": 4.950741999999991,
+        "successfulSearchTime": 1.3281130000000303,
+        "unsuccessfulSearchTime": 0.8258080000000518,
+        "deletionTime": 5.143125000000055
+      },
+      {
+        "insertionTime": 4.464572999999746,
+        "successfulSearchTime": 1.100999000000229,
+        "unsuccessfulSearchTime": 0.6749279999999089,
+        "deletionTime": 4.343477999999777
+      },
+      {
+        "insertionTime": 3.7485019999999167,
+        "successfulSearchTime": 1.0556209999999737,
+        "unsuccessfulSearchTime": 0.6766969999998764,
+        "deletionTime": 4.3875239999997575
+      },
+      {
+        "insertionTime": 3.7441460000000006,
+        "successfulSearchTime": 1.0463230000000294,
+        "unsuccessfulSearchTime": 0.6930670000001555,
+        "deletionTime": 4.452564000000166
+      },
+      {
+        "insertionTime": 3.998471999999765,
+        "successfulSearchTime": 1.0572019999999611,
+        "unsuccessfulSearchTime": 0.6715059999996811,
+        "deletionTime": 4.3390260000001035
+      },
+      {
+        "insertionTime": 3.7748829999995905,
+        "successfulSearchTime": 1.0396519999999327,
+        "unsuccessfulSearchTime": 0.6787930000000415,
+        "deletionTime": 4.400953999999729
+      },
+      {
+        "insertionTime": 3.760957999999846,
+        "successfulSearchTime": 1.0835000000001855,
+        "unsuccessfulSearchTime": 0.6827040000002853,
+        "deletionTime": 4.403355999999803
+      },
+      {
+        "insertionTime": 3.7502449999997225,
+        "successfulSearchTime": 1.0740829999999733,
+        "unsuccessfulSearchTime": 0.6675829999999223,
+        "deletionTime": 4.333584999999857
+      },
+      {
+        "insertionTime": 3.7382720000000518,
+        "successfulSearchTime": 1.0516309999998157,
+        "unsuccessfulSearchTime": 0.6722620000000461,
+        "deletionTime": 4.3539489999998295
+      }
+    ]
+  },
+  {
+    "size": 10000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Splay Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 4.782688000000007,
+      "successfulSearchTime": 4.21886349999977,
+      "unsuccessfulSearchTime": 1.773102000000108,
+      "deletionTime": 5.1074595000000045
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 4.721656400000029,
+        "median": 4.782688000000007,
+        "standardDeviation": 0.5199868343077446,
+        "min": 4.177986000000146,
+        "max": 5.606862999999976,
+        "q1": 4.197533249999992,
+        "q3": 5.0021880000000465,
+        "iqr": 0.8046547500000543
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 4.417336299999943,
+        "median": 4.21886349999977,
+        "standardDeviation": 0.6349523078128633,
+        "min": 3.637561999999889,
+        "max": 5.667606999999862,
+        "q1": 3.9682659999999714,
+        "q3": 4.882752000000096,
+        "iqr": 0.9144860000001245
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 1.8943538000000444,
+        "median": 1.773102000000108,
+        "standardDeviation": 0.3543103287762768,
+        "min": 1.6183679999999185,
+        "max": 2.8085220000002664,
+        "q1": 1.7193529999999555,
+        "q3": 1.9355695000000424,
+        "iqr": 0.21621650000008685
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 11.62902709999994,
+        "median": 5.1074595000000045,
+        "standardDeviation": 21.433725836649707,
+        "min": 3.929928999999902,
+        "max": 72.60823899999968,
+        "q1": 4.359159000000318,
+        "q3": 5.354943000000162,
+        "iqr": 0.9957839999998441
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 5.606862999999976,
+        "successfulSearchTime": 4.963721000000078,
+        "unsuccessfulSearchTime": 1.9878499999999804,
+        "deletionTime": 5.745025999999598
+      },
+      {
+        "insertionTime": 4.882560000000012,
+        "successfulSearchTime": 5.667606999999862,
+        "unsuccessfulSearchTime": 2.1078339999999116,
+        "deletionTime": 4.61960100000033
+      },
+      {
+        "insertionTime": 5.321752000000288,
+        "successfulSearchTime": 4.1161480000000665,
+        "unsuccessfulSearchTime": 1.7102350000000115,
+        "deletionTime": 5.379462000000331
+      },
+      {
+        "insertionTime": 4.177986000000146,
+        "successfulSearchTime": 3.8090830000001006,
+        "unsuccessfulSearchTime": 2.8085220000002664,
+        "deletionTime": 4.272345000000314
+      },
+      {
+        "insertionTime": 4.931405999999697,
+        "successfulSearchTime": 4.9826979999998,
+        "unsuccessfulSearchTime": 1.7718680000002678,
+        "deletionTime": 3.929928999999902
+      },
+      {
+        "insertionTime": 5.025782000000163,
+        "successfulSearchTime": 4.189379999999801,
+        "unsuccessfulSearchTime": 1.6390900000001238,
+        "deletionTime": 5.281385999999657
+      },
+      {
+        "insertionTime": 4.179458000000068,
+        "successfulSearchTime": 3.637561999999889,
+        "unsuccessfulSearchTime": 1.7743359999999484,
+        "deletionTime": 4.2393639999995685
+      },
+      {
+        "insertionTime": 4.6828160000000025,
+        "successfulSearchTime": 4.24834699999974,
+        "unsuccessfulSearchTime": 1.7467069999997875,
+        "deletionTime": 5.0429659999999785
+      },
+      {
+        "insertionTime": 4.216844999999921,
+        "successfulSearchTime": 3.9189719999999397,
+        "unsuccessfulSearchTime": 1.6183679999999185,
+        "deletionTime": 5.17195300000003
+      },
+      {
+        "insertionTime": 4.191096000000016,
+        "successfulSearchTime": 4.63984500000015,
+        "unsuccessfulSearchTime": 1.7787280000002283,
+        "deletionTime": 72.60823899999968
+      }
+    ]
+  },
+  {
+    "size": 10000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Hash Table",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 0.872673500000019,
+      "successfulSearchTime": 0.22311350000018138,
+      "unsuccessfulSearchTime": 0.28512499999987995,
+      "deletionTime": 0.2837329999999838
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 1.4047619999999825,
+        "median": 0.872673500000019,
+        "standardDeviation": 1.4644415308259329,
+        "min": 0.8244970000000649,
+        "max": 5.5396059999998215,
+        "q1": 0.8475732500000959,
+        "q3": 1.036864499999865,
+        "iqr": 0.1892912499997692
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 0.24982529999997496,
+        "median": 0.22311350000018138,
+        "standardDeviation": 0.07854477353006467,
+        "min": 0.21474199999966004,
+        "max": 0.47207799999978306,
+        "q1": 0.22056949999989683,
+        "q3": 0.23327675000007275,
+        "iqr": 0.012707250000175918
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.3042743999999857,
+        "median": 0.28512499999987995,
+        "standardDeviation": 0.057559106579948234,
+        "min": 0.2715800000000854,
+        "max": 0.4643840000003365,
+        "q1": 0.27758399999981975,
+        "q3": 0.2990794999998343,
+        "iqr": 0.021495500000014545
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 0.3073002000000997,
+        "median": 0.2837329999999838,
+        "standardDeviation": 0.06771149383928769,
+        "min": 0.2642470000000685,
+        "max": 0.4867970000000241,
+        "q1": 0.27690400000017235,
+        "q3": 0.2907267500003172,
+        "iqr": 0.013822750000144879
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 0.8927819999998974,
+        "successfulSearchTime": 0.2236310000002959,
+        "unsuccessfulSearchTime": 0.3004969999997229,
+        "deletionTime": 0.2764240000001337
+      },
+      {
+        "insertionTime": 0.8610860000003413,
+        "successfulSearchTime": 0.219948999999815,
+        "unsuccessfulSearchTime": 0.2824879999998302,
+        "deletionTime": 0.292004000000361
+      },
+      {
+        "insertionTime": 0.8746809999997822,
+        "successfulSearchTime": 0.22259600000006685,
+        "unsuccessfulSearchTime": 0.2824380000001838,
+        "deletionTime": 0.4867970000000241
+      },
+      {
+        "insertionTime": 1.4221819999997933,
+        "successfulSearchTime": 0.23563000000012835,
+        "unsuccessfulSearchTime": 0.3094700000001467,
+        "deletionTime": 0.28528499999993073
+      },
+      {
+        "insertionTime": 1.0848919999998543,
+        "successfulSearchTime": 0.22621699999990597,
+        "unsuccessfulSearchTime": 0.2877619999999297,
+        "deletionTime": 0.2821810000000369
+      },
+      {
+        "insertionTime": 5.5396059999998215,
+        "successfulSearchTime": 0.47207799999978306,
+        "unsuccessfulSearchTime": 0.2948270000001685,
+        "deletionTime": 0.27834400000028836
+      },
+      {
+        "insertionTime": 0.8244970000000649,
+        "successfulSearchTime": 0.2431229999997413,
+        "unsuccessfulSearchTime": 0.4643840000003365,
+        "deletionTime": 0.286895000000186
+      },
+      {
+        "insertionTime": 0.8706660000002557,
+        "successfulSearchTime": 0.21785600000021077,
+        "unsuccessfulSearchTime": 0.2715800000000854,
+        "deletionTime": 0.3529199999998127
+      },
+      {
+        "insertionTime": 0.8430690000000141,
+        "successfulSearchTime": 0.22243100000014238,
+        "unsuccessfulSearchTime": 0.27333199999975477,
+        "deletionTime": 0.26790500000015527
+      },
+      {
+        "insertionTime": 0.8341589999999997,
+        "successfulSearchTime": 0.21474199999966004,
+        "unsuccessfulSearchTime": 0.2759659999996984,
+        "deletionTime": 0.2642470000000685
+      }
+    ]
+  },
+  {
+    "size": 50000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "belowMin",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "AVL Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 24.891676499999903,
+      "successfulSearchTime": 7.451438999999937,
+      "unsuccessfulSearchTime": 2.0937699999999495,
+      "deletionTime": 28.98312950000036
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 25.204821599999924,
+        "median": 24.891676499999903,
+        "standardDeviation": 0.5882501288928551,
+        "min": 24.62625300000036,
+        "max": 26.196246999999858,
+        "q1": 24.772631499999534,
+        "q3": 25.670044250000046,
+        "iqr": 0.8974127500005125
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 7.445676900000126,
+        "median": 7.451438999999937,
+        "standardDeviation": 0.22156346456413478,
+        "min": 7.121815000000424,
+        "max": 7.742122999999992,
+        "q1": 7.285364250000157,
+        "q3": 7.6224182500004645,
+        "iqr": 0.3370540000003075
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 2.112383900000168,
+        "median": 2.0937699999999495,
+        "standardDeviation": 0.09711857199265399,
+        "min": 2.0403290000003835,
+        "max": 2.3819540000004054,
+        "q1": 2.074610499999835,
+        "q3": 2.1020599999999376,
+        "iqr": 0.02744950000010249
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 29.163470600000075,
+        "median": 28.98312950000036,
+        "standardDeviation": 1.219724513899212,
+        "min": 27.830551999999443,
+        "max": 31.440795000000435,
+        "q1": 28.18822225000008,
+        "q3": 30.01205125000024,
+        "iqr": 1.8238290000001598
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 24.768717999999353,
+        "successfulSearchTime": 7.198467999999593,
+        "unsuccessfulSearchTime": 2.1017900000006193,
+        "deletionTime": 31.440795000000435
+      },
+      {
+        "insertionTime": 26.02052999999978,
+        "successfulSearchTime": 7.654043000000456,
+        "unsuccessfulSearchTime": 2.0818389999994906,
+        "deletionTime": 30.11462500000016
+      },
+      {
+        "insertionTime": 25.773134000000027,
+        "successfulSearchTime": 7.736331000000064,
+        "unsuccessfulSearchTime": 2.1025750000007974,
+        "deletionTime": 28.297233000000233
+      },
+      {
+        "insertionTime": 24.734833999999864,
+        "successfulSearchTime": 7.527544000000489,
+        "unsuccessfulSearchTime": 2.094890000000305,
+        "deletionTime": 30.175701999999546
+      },
+      {
+        "insertionTime": 25.360775000000103,
+        "successfulSearchTime": 7.488580999999613,
+        "unsuccessfulSearchTime": 2.3819540000004054,
+        "deletionTime": 29.669026000000486
+      },
+      {
+        "insertionTime": 24.89521699999932,
+        "successfulSearchTime": 7.283945000000131,
+        "unsuccessfulSearchTime": 2.1021499999997104,
+        "deletionTime": 28.200229000000036
+      },
+      {
+        "insertionTime": 24.888136000000486,
+        "successfulSearchTime": 7.289622000000236,
+        "unsuccessfulSearchTime": 2.0403290000003835,
+        "deletionTime": 27.830551999999443
+      },
+      {
+        "insertionTime": 24.62625300000036,
+        "successfulSearchTime": 7.121815000000424,
+        "unsuccessfulSearchTime": 2.07220099999995,
+        "deletionTime": 28.017993999999817
+      },
+      {
+        "insertionTime": 26.196246999999858,
+        "successfulSearchTime": 7.742122999999992,
+        "unsuccessfulSearchTime": 2.092649999999594,
+        "deletionTime": 28.184220000000096
+      },
+      {
+        "insertionTime": 24.784372000000076,
+        "successfulSearchTime": 7.414297000000261,
+        "unsuccessfulSearchTime": 2.053461000000425,
+        "deletionTime": 29.704330000000482
+      }
+    ]
+  },
+  {
+    "size": 50000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "belowMin",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Splay Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 36.327474000000166,
+      "successfulSearchTime": 37.48870399999987,
+      "unsuccessfulSearchTime": 0.7863345000000663,
+      "deletionTime": 42.97634099999959
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 37.61150549999993,
+        "median": 36.327474000000166,
+        "standardDeviation": 4.212964358177296,
+        "min": 33.23085900000024,
+        "max": 45.58417599999939,
+        "q1": 34.858741750000036,
+        "q3": 40.359954249999646,
+        "iqr": 5.50121249999961
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 38.5538015000001,
+        "median": 37.48870399999987,
+        "standardDeviation": 4.425020981376844,
+        "min": 33.19303899999977,
+        "max": 45.79665000000023,
+        "q1": 34.66356425000026,
+        "q3": 42.17492450000009,
+        "iqr": 7.511360249999825
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 1.0199319000001197,
+        "median": 0.7863345000000663,
+        "standardDeviation": 0.6764104633809357,
+        "min": 0.6180220000005647,
+        "max": 2.8331009999992602,
+        "q1": 0.6492372500001693,
+        "q3": 0.9535470000000714,
+        "iqr": 0.3043097499999021
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 42.552340699999874,
+        "median": 42.97634099999959,
+        "standardDeviation": 5.535368678346656,
+        "min": 35.14694099999997,
+        "max": 50.747237999999925,
+        "q1": 37.39547249999987,
+        "q3": 46.47841824999978,
+        "iqr": 9.082945749999908
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 34.81054200000017,
+        "successfulSearchTime": 34.34284600000046,
+        "unsuccessfulSearchTime": 2.8331009999992602,
+        "deletionTime": 41.797536000000036
+      },
+      {
+        "insertionTime": 35.00334099999964,
+        "successfulSearchTime": 34.27224000000024,
+        "unsuccessfulSearchTime": 1.3672790000000532,
+        "deletionTime": 43.16015999999945
+      },
+      {
+        "insertionTime": 37.33290699999998,
+        "successfulSearchTime": 33.19303899999977,
+        "unsuccessfulSearchTime": 0.6219700000001467,
+        "deletionTime": 35.52450599999975
+      },
+      {
+        "insertionTime": 33.360287999999855,
+        "successfulSearchTime": 35.62571899999966,
+        "unsuccessfulSearchTime": 0.845604000000094,
+        "deletionTime": 35.14694099999997
+      },
+      {
+        "insertionTime": 41.368969999999536,
+        "successfulSearchTime": 37.4445910000004,
+        "unsuccessfulSearchTime": 0.8405259999999544,
+        "deletionTime": 35.92811799999981
+      },
+      {
+        "insertionTime": 33.23085900000024,
+        "successfulSearchTime": 37.53281699999934,
+        "unsuccessfulSearchTime": 0.6180220000005647,
+        "deletionTime": 50.747237999999925
+      },
+      {
+        "insertionTime": 36.03278500000033,
+        "successfulSearchTime": 42.48135300000013,
+        "unsuccessfulSearchTime": 0.7321430000001783,
+        "deletionTime": 42.792521999999735
+      },
+      {
+        "insertionTime": 36.622163,
+        "successfulSearchTime": 41.255638999999974,
+        "unsuccessfulSearchTime": 0.9895280000000639,
+        "deletionTime": 45.151630000000296
+      },
+      {
+        "insertionTime": 45.58417599999939,
+        "successfulSearchTime": 43.59312100000079,
+        "unsuccessfulSearchTime": 0.7310390000002371,
+        "deletionTime": 48.35407500000019
+      },
+      {
+        "insertionTime": 42.76902400000017,
+        "successfulSearchTime": 45.79665000000023,
+        "unsuccessfulSearchTime": 0.6201070000006439,
+        "deletionTime": 46.920680999999604
+      }
+    ]
+  },
+  {
+    "size": 50000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "belowMin",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Hash Table",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 6.332090999999309,
+      "successfulSearchTime": 1.079724499999429,
+      "unsuccessfulSearchTime": 1.1600504999996701,
+      "deletionTime": 1.4507794999999533
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 6.816204099999959,
+        "median": 6.332090999999309,
+        "standardDeviation": 0.7444508915673846,
+        "min": 6.183601000000635,
+        "max": 7.968589000000065,
+        "q1": 6.262473249999857,
+        "q3": 7.575619249999818,
+        "iqr": 1.3131459999999606
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 1.7147000999999364,
+        "median": 1.079724499999429,
+        "standardDeviation": 1.0070299322095584,
+        "min": 1.00560299999961,
+        "max": 3.831586000000243,
+        "q1": 1.0231307499993818,
+        "q3": 2.1495370000002367,
+        "iqr": 1.126406250000855
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 1.215586699999949,
+        "median": 1.1600504999996701,
+        "standardDeviation": 0.12394307819178231,
+        "min": 1.1398219999991852,
+        "max": 1.5045930000014778,
+        "q1": 1.1442667499995878,
+        "q3": 1.1937024999997448,
+        "iqr": 0.049435750000156986
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 3.2345009000002394,
+        "median": 1.4507794999999533,
+        "standardDeviation": 4.307633808356999,
+        "min": 1.3518409999996948,
+        "max": 14.812033999998675,
+        "q1": 1.373857500000213,
+        "q3": 1.6256332500001918,
+        "iqr": 0.25177574999997887
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 7.968589000000065,
+        "successfulSearchTime": 2.2401669999999285,
+        "unsuccessfulSearchTime": 1.3771689999994123,
+        "deletionTime": 1.3700560000015685
+      },
+      {
+        "insertionTime": 7.04230699999971,
+        "successfulSearchTime": 2.97342000000026,
+        "unsuccessfulSearchTime": 1.5045930000014778,
+        "deletionTime": 1.371089000000211
+      },
+      {
+        "insertionTime": 6.254781999999977,
+        "successfulSearchTime": 1.0908269999999902,
+        "unsuccessfulSearchTime": 1.1427930000008928,
+        "deletionTime": 1.3821630000002187
+      },
+      {
+        "insertionTime": 6.23254900000029,
+        "successfulSearchTime": 1.00560299999961,
+        "unsuccessfulSearchTime": 1.1538299999992887,
+        "deletionTime": 1.3518409999996948
+      },
+      {
+        "insertionTime": 6.183601000000635,
+        "successfulSearchTime": 1.0207589999990887,
+        "unsuccessfulSearchTime": 1.1398219999991852,
+        "deletionTime": 1.4249189999991358
+      },
+      {
+        "insertionTime": 6.285546999999497,
+        "successfulSearchTime": 1.0081239999999525,
+        "unsuccessfulSearchTime": 1.145157000000836,
+        "deletionTime": 5.9469220000009955
+      },
+      {
+        "insertionTime": 7.753389999999854,
+        "successfulSearchTime": 3.831586000000243,
+        "unsuccessfulSearchTime": 1.1439699999991717,
+        "deletionTime": 14.812033999998675
+      },
+      {
+        "insertionTime": 7.777094000000943,
+        "successfulSearchTime": 1.8776470000011614,
+        "unsuccessfulSearchTime": 1.18598799999927,
+        "deletionTime": 1.562751000001299
+      },
+      {
+        "insertionTime": 6.312581999998656,
+        "successfulSearchTime": 1.0302460000002611,
+        "unsuccessfulSearchTime": 1.1662710000000516,
+        "deletionTime": 1.6465939999998227
+      },
+      {
+        "insertionTime": 6.351599999999962,
+        "successfulSearchTime": 1.068621999998868,
+        "unsuccessfulSearchTime": 1.196273999999903,
+        "deletionTime": 1.4766400000007707
+      }
+    ]
+  },
+  {
+    "size": 50000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "withinRange",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "AVL Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 25.13946549999946,
+      "successfulSearchTime": 8.373721499999192,
+      "unsuccessfulSearchTime": 9.105274999999892,
+      "deletionTime": 31.500131000000692
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 25.59372880000028,
+        "median": 25.13946549999946,
+        "standardDeviation": 1.14247602977149,
+        "min": 24.714986000000863,
+        "max": 28.275288000000728,
+        "q1": 24.970629250001366,
+        "q3": 25.36800125000036,
+        "iqr": 0.3973719999989953
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 8.61901379999963,
+        "median": 8.373721499999192,
+        "standardDeviation": 1.2277013275076882,
+        "min": 7.518200000000434,
+        "max": 10.908948000000237,
+        "q1": 7.790084999999181,
+        "q3": 8.539724249999836,
+        "iqr": 0.749639250000655
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 9.468975200000022,
+        "median": 9.105274999999892,
+        "standardDeviation": 0.737027197547742,
+        "min": 8.934358999998949,
+        "max": 10.96950999999899,
+        "q1": 8.996834750000744,
+        "q3": 9.707604250000713,
+        "iqr": 0.7107694999999694
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 31.141036699999677,
+        "median": 31.500131000000692,
+        "standardDeviation": 1.9874796410303994,
+        "min": 28.33628399999907,
+        "max": 33.5150279999998,
+        "q1": 29.458691499998622,
+        "q3": 32.659560249999686,
+        "iqr": 3.2008687500010637
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 24.950094000001627,
+        "successfulSearchTime": 7.518200000000434,
+        "unsuccessfulSearchTime": 8.98250999999982,
+        "deletionTime": 33.46945400000004
+      },
+      {
+        "insertionTime": 25.20024299999932,
+        "successfulSearchTime": 10.908948000000237,
+        "unsuccessfulSearchTime": 10.96950999999899,
+        "deletionTime": 30.084813999999824
+      },
+      {
+        "insertionTime": 25.377560000000813,
+        "successfulSearchTime": 10.74805699999888,
+        "unsuccessfulSearchTime": 9.142431000000215,
+        "deletionTime": 29.24998399999822
+      },
+      {
+        "insertionTime": 24.714986000000863,
+        "successfulSearchTime": 8.225280999999086,
+        "unsuccessfulSearchTime": 10.535683000000063,
+        "deletionTime": 31.06065800000033
+      },
+      {
+        "insertionTime": 24.931361999999353,
+        "successfulSearchTime": 7.774390999999014,
+        "unsuccessfulSearchTime": 9.893229000001156,
+        "deletionTime": 28.33628399999907
+      },
+      {
+        "insertionTime": 25.339324999999008,
+        "successfulSearchTime": 7.837166999999681,
+        "unsuccessfulSearchTime": 8.987079000000449,
+        "deletionTime": 32.54185899999902
+      },
+      {
+        "insertionTime": 27.037507000000915,
+        "successfulSearchTime": 7.58261499999935,
+        "unsuccessfulSearchTime": 9.06811899999957,
+        "deletionTime": 28.513887999999497
+      },
+      {
+        "insertionTime": 25.032235000000583,
+        "successfulSearchTime": 8.542789999999513,
+        "unsuccessfulSearchTime": 9.026102000001629,
+        "deletionTime": 31.939604000001054
+      },
+      {
+        "insertionTime": 28.275288000000728,
+        "successfulSearchTime": 8.530527000000802,
+        "unsuccessfulSearchTime": 8.934358999998949,
+        "deletionTime": 33.5150279999998
+      },
+      {
+        "insertionTime": 25.0786879999996,
+        "successfulSearchTime": 8.522161999999298,
+        "unsuccessfulSearchTime": 9.150729999999385,
+        "deletionTime": 32.69879399999991
+      }
+    ]
+  },
+  {
+    "size": 50000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "withinRange",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Splay Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 44.08298999999988,
+      "successfulSearchTime": 49.64170850000028,
+      "unsuccessfulSearchTime": 47.170036999999866,
+      "deletionTime": 48.54489050000029
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 55.88401810000032,
+        "median": 44.08298999999988,
+        "standardDeviation": 29.09684039938496,
+        "min": 35.415789000000586,
+        "max": 132.74400100000094,
+        "q1": 42.748255500000596,
+        "q3": 54.231134500000735,
+        "iqr": 11.482879000000139
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 50.67301130000014,
+        "median": 49.64170850000028,
+        "standardDeviation": 6.988827627741186,
+        "min": 43.49701500000083,
+        "max": 68.65955400000166,
+        "q1": 47.780882250000104,
+        "q3": 51.48781300000019,
+        "iqr": 3.706930750000083
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 49.3354693000003,
+        "median": 47.170036999999866,
+        "standardDeviation": 9.056719597229828,
+        "min": 39.05186099999992,
+        "max": 69.42642399999932,
+        "q1": 43.28189975000123,
+        "q3": 53.505896250000205,
+        "iqr": 10.223996499998975
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 50.71328239999984,
+        "median": 48.54489050000029,
+        "standardDeviation": 9.042188472079149,
+        "min": 37.72562400000061,
+        "max": 68.79577599999902,
+        "q1": 45.335166249999475,
+        "q3": 55.40633200000002,
+        "iqr": 10.071165750000546
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 43.919748000000254,
+        "successfulSearchTime": 52.2630369999988,
+        "unsuccessfulSearchTime": 57.35201899999993,
+        "deletionTime": 56.86879500000032
+      },
+      {
+        "insertionTime": 57.28838300000098,
+        "successfulSearchTime": 51.241728999999395,
+        "unsuccessfulSearchTime": 46.616517999998905,
+        "deletionTime": 60.409998999999516
+      },
+      {
+        "insertionTime": 73.78538599999956,
+        "successfulSearchTime": 68.65955400000166,
+        "unsuccessfulSearchTime": 49.55490900000041,
+        "deletionTime": 47.65319900000031
+      },
+      {
+        "insertionTime": 42.36192300000039,
+        "successfulSearchTime": 43.49701500000083,
+        "unsuccessfulSearchTime": 54.82289200000014,
+        "deletionTime": 68.79577599999902
+      },
+      {
+        "insertionTime": 132.74400100000094,
+        "successfulSearchTime": 49.99889699999949,
+        "unsuccessfulSearchTime": 47.723556000000826,
+        "deletionTime": 44.10610500000075
+      },
+      {
+        "insertionTime": 35.415789000000586,
+        "successfulSearchTime": 49.284520000001066,
+        "unsuccessfulSearchTime": 39.05186099999992,
+        "deletionTime": 37.72562400000061
+      },
+      {
+        "insertionTime": 40.11207699999977,
+        "successfulSearchTime": 44.00003699999979,
+        "unsuccessfulSearchTime": 41.97585100000106,
+        "deletionTime": 45.111431999999695
+      },
+      {
+        "insertionTime": 43.90725300000122,
+        "successfulSearchTime": 51.56984100000045,
+        "unsuccessfulSearchTime": 69.42642399999932,
+        "deletionTime": 49.43658200000027
+      },
+      {
+        "insertionTime": 45.05938900000001,
+        "successfulSearchTime": 47.454023000000234,
+        "unsuccessfulSearchTime": 43.14846800000123,
+        "deletionTime": 46.00636899999881
+      },
+      {
+        "insertionTime": 44.24623199999951,
+        "successfulSearchTime": 48.761459999999715,
+        "unsuccessfulSearchTime": 43.68219500000123,
+        "deletionTime": 51.018942999999126
+      }
+    ]
+  },
+  {
+    "size": 50000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "withinRange",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Hash Table",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 6.638002499999857,
+      "successfulSearchTime": 1.1681484999990062,
+      "unsuccessfulSearchTime": 0.8953669999991689,
+      "deletionTime": 1.5673420000002807
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 7.1576564000000875,
+        "median": 6.638002499999857,
+        "standardDeviation": 1.489688806568499,
+        "min": 5.958897000000434,
+        "max": 11.083425999999236,
+        "q1": 6.378501000001052,
+        "q3": 7.374460500000168,
+        "iqr": 0.9959594999991168
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 1.5096869999999398,
+        "median": 1.1681484999990062,
+        "standardDeviation": 0.7747954570632287,
+        "min": 0.9348960000006628,
+        "max": 3.496919999999591,
+        "q1": 1.0708390000004329,
+        "q3": 1.6774054999996224,
+        "iqr": 0.6065664999991895
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 0.9304521999996723,
+        "median": 0.8953669999991689,
+        "standardDeviation": 0.12462137902354933,
+        "min": 0.8054720000000088,
+        "max": 1.2210059999997611,
+        "q1": 0.8477624999991349,
+        "q3": 0.9632299999993847,
+        "iqr": 0.11546750000024986
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 3.333001100000547,
+        "median": 1.5673420000002807,
+        "standardDeviation": 4.441811539246799,
+        "min": 1.3295280000002094,
+        "max": 15.705692999999883,
+        "q1": 1.4297822500011534,
+        "q3": 2.8438260000011724,
+        "iqr": 1.414043750000019
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 11.083425999999236,
+        "successfulSearchTime": 1.9614999999994325,
+        "unsuccessfulSearchTime": 0.9825999999993655,
+        "deletionTime": 1.6744660000003933
+      },
+      {
+        "insertionTime": 6.671400999999605,
+        "successfulSearchTime": 1.4322740000006888,
+        "unsuccessfulSearchTime": 1.0476159999998345,
+        "deletionTime": 1.4282670000011422
+      },
+      {
+        "insertionTime": 6.414045000001352,
+        "successfulSearchTime": 1.1432979999990494,
+        "unsuccessfulSearchTime": 0.9025839999994787,
+        "deletionTime": 1.460218000000168
+      },
+      {
+        "insertionTime": 6.858717000000979,
+        "successfulSearchTime": 1.192998999998963,
+        "unsuccessfulSearchTime": 0.8761740000009013,
+        "deletionTime": 1.678581000000122
+      },
+      {
+        "insertionTime": 6.6046040000001085,
+        "successfulSearchTime": 1.114744000000428,
+        "unsuccessfulSearchTime": 1.2210059999997611,
+        "deletionTime": 3.2322410000015225
+      },
+      {
+        "insertionTime": 6.366653000000952,
+        "successfulSearchTime": 1.0562040000004345,
+        "unsuccessfulSearchTime": 0.9051199999994424,
+        "deletionTime": 1.4343280000011873
+      },
+      {
+        "insertionTime": 6.28357799999867,
+        "successfulSearchTime": 1.004919000000882,
+        "unsuccessfulSearchTime": 0.8382919999985461,
+        "deletionTime": 1.3869770000001154
+      },
+      {
+        "insertionTime": 5.958897000000434,
+        "successfulSearchTime": 0.9348960000006628,
+        "unsuccessfulSearchTime": 0.8054720000000088,
+        "deletionTime": 3.999712000000727
+      },
+      {
+        "insertionTime": 7.788867999999638,
+        "successfulSearchTime": 3.496919999999591,
+        "unsuccessfulSearchTime": 0.8375080000005255,
+        "deletionTime": 15.705692999999883
+      },
+      {
+        "insertionTime": 7.546374999999898,
+        "successfulSearchTime": 1.759115999999267,
+        "unsuccessfulSearchTime": 0.8881499999988591,
+        "deletionTime": 1.3295280000002094
+      }
+    ]
+  },
+  {
+    "size": 50000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "aboveMax",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "AVL Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 29.218369500001245,
+      "successfulSearchTime": 9.567372499999692,
+      "unsuccessfulSearchTime": 2.293843999999808,
+      "deletionTime": 32.321179999999
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 29.609068100000695,
+        "median": 29.218369500001245,
+        "standardDeviation": 4.721804631418136,
+        "min": 24.775799999999435,
+        "max": 36.10409100000106,
+        "q1": 25.01376700000219,
+        "q3": 33.947397249999085,
+        "iqr": 8.933630249996895
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 9.60200879999993,
+        "median": 9.567372499999692,
+        "standardDeviation": 2.2875069344504584,
+        "min": 7.258977999998024,
+        "max": 13.692699999999604,
+        "q1": 7.468126249999841,
+        "q3": 10.803466250000383,
+        "iqr": 3.335340000000542
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 2.247437899999386,
+        "median": 2.293843999999808,
+        "standardDeviation": 0.27489288141554424,
+        "min": 1.9349469999979192,
+        "max": 2.640884999998889,
+        "q1": 1.9636402500000258,
+        "q3": 2.4843467499995313,
+        "iqr": 0.5207064999995055
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 34.22504349999981,
+        "median": 32.321179999999,
+        "standardDeviation": 6.054871543840806,
+        "min": 28.326908999999432,
+        "max": 43.7655139999988,
+        "q1": 28.86237500000152,
+        "q3": 38.60517224999967,
+        "iqr": 9.742797249998148
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 36.10409100000106,
+        "successfulSearchTime": 13.692699999999604,
+        "unsuccessfulSearchTime": 2.497827999999572,
+        "deletionTime": 37.712225999999646
+      },
+      {
+        "insertionTime": 31.659288000000743,
+        "successfulSearchTime": 10.989422000000559,
+        "unsuccessfulSearchTime": 2.640884999998889,
+        "deletionTime": 43.7655139999988
+      },
+      {
+        "insertionTime": 34.61269199999879,
+        "successfulSearchTime": 10.232566999999108,
+        "unsuccessfulSearchTime": 2.502967999998873,
+        "deletionTime": 42.22921299999871
+      },
+      {
+        "insertionTime": 35.0660910000006,
+        "successfulSearchTime": 10.245598999999856,
+        "unsuccessfulSearchTime": 2.443902999999409,
+        "deletionTime": 38.902820999999676
+      },
+      {
+        "insertionTime": 31.951512999999977,
+        "successfulSearchTime": 12.362860999999612,
+        "unsuccessfulSearchTime": 2.278917999999976,
+        "deletionTime": 29.254031000000396
+      },
+      {
+        "insertionTime": 25.391193999999814,
+        "successfulSearchTime": 7.643728999999439,
+        "unsuccessfulSearchTime": 1.9386570000006031,
+        "deletionTime": 29.75077799999781
+      },
+      {
+        "insertionTime": 24.864603000001807,
+        "successfulSearchTime": 7.282462000002852,
+        "unsuccessfulSearchTime": 1.9349469999979192,
+        "deletionTime": 28.326908999999432
+      },
+      {
+        "insertionTime": 24.887958000002982,
+        "successfulSearchTime": 7.258977999998024,
+        "unsuccessfulSearchTime": 1.9635290000005625,
+        "deletionTime": 28.731823000001896
+      },
+      {
+        "insertionTime": 24.775799999999435,
+        "successfulSearchTime": 7.409591999999975,
+        "unsuccessfulSearchTime": 1.9639739999984158,
+        "deletionTime": 28.685538000001543
+      },
+      {
+        "insertionTime": 26.777451000001747,
+        "successfulSearchTime": 8.902178000000276,
+        "unsuccessfulSearchTime": 2.3087699999996403,
+        "deletionTime": 34.8915820000002
+      }
+    ]
+  },
+  {
+    "size": 50000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "aboveMax",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Splay Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 45.26943200000096,
+      "successfulSearchTime": 49.058311999999205,
+      "unsuccessfulSearchTime": 1.087129499999719,
+      "deletionTime": 49.59838649999983
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 58.76933420000059,
+        "median": 45.26943200000096,
+        "standardDeviation": 26.38963967973818,
+        "min": 35.58982300000207,
+        "max": 115.15883600000234,
+        "q1": 42.243449749998945,
+        "q3": 68.5078187500003,
+        "iqr": 26.264369000001352
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 49.280679199999575,
+        "median": 49.058311999999205,
+        "standardDeviation": 12.99104507463428,
+        "min": 35.43220400000064,
+        "max": 71.6384590000016,
+        "q1": 39.0097014999983,
+        "q3": 50.63371999999981,
+        "iqr": 11.624018500001512
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 1.4944885999997495,
+        "median": 1.087129499999719,
+        "standardDeviation": 0.9352687171270423,
+        "min": 0.7256099999976868,
+        "max": 3.4718419999990147,
+        "q1": 0.8922612500000469,
+        "q3": 1.7333630000011908,
+        "iqr": 0.841101750001144
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 53.18247609999962,
+        "median": 49.59838649999983,
+        "standardDeviation": 13.42748755054718,
+        "min": 39.04458199999863,
+        "max": 86.01495499999874,
+        "q1": 46.125833000001876,
+        "q3": 55.35824599999796,
+        "iqr": 9.232412999996086
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 42.09648599999855,
+        "successfulSearchTime": 39.93657399999938,
+        "unsuccessfulSearchTime": 0.7256099999976868,
+        "deletionTime": 43.40518499999962
+      },
+      {
+        "insertionTime": 115.15883600000234,
+        "successfulSearchTime": 70.89609399999972,
+        "unsuccessfulSearchTime": 1.0789009999971313,
+        "deletionTime": 56.58096499999738
+      },
+      {
+        "insertionTime": 70.69528100000025,
+        "successfulSearchTime": 50.63518900000054,
+        "unsuccessfulSearchTime": 1.0953580000023067,
+        "deletionTime": 51.690088999999716
+      },
+      {
+        "insertionTime": 47.46817200000078,
+        "successfulSearchTime": 50.62931299999764,
+        "unsuccessfulSearchTime": 2.7806759999984934,
+        "deletionTime": 46.17882800000007
+      },
+      {
+        "insertionTime": 42.68434100000013,
+        "successfulSearchTime": 35.43220400000064,
+        "unsuccessfulSearchTime": 0.8386570000002393,
+        "deletionTime": 50.60607800000071
+      },
+      {
+        "insertionTime": 43.070692000001145,
+        "successfulSearchTime": 50.00697299999956,
+        "unsuccessfulSearchTime": 3.4718419999990147,
+        "deletionTime": 48.59069499999896
+      },
+      {
+        "insertionTime": 35.58982300000207,
+        "successfulSearchTime": 36.8215909999999,
+        "unsuccessfulSearchTime": 1.9356130000014673,
+        "deletionTime": 63.60521599999993
+      },
+      {
+        "insertionTime": 61.94543200000044,
+        "successfulSearchTime": 71.6384590000016,
+        "unsuccessfulSearchTime": 1.1266130000003614,
+        "deletionTime": 46.10816800000248
+      },
+      {
+        "insertionTime": 37.827924000001076,
+        "successfulSearchTime": 38.70074399999794,
+        "unsuccessfulSearchTime": 0.8385420000013255,
+        "deletionTime": 86.01495499999874
+      },
+      {
+        "insertionTime": 91.15635499999917,
+        "successfulSearchTime": 48.10965099999885,
+        "unsuccessfulSearchTime": 1.0530739999994694,
+        "deletionTime": 39.04458199999863
+      }
+    ]
+  },
+  {
+    "size": 50000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "aboveMax",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Hash Table",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 7.661185000000842,
+      "successfulSearchTime": 1.5007750000004307,
+      "unsuccessfulSearchTime": 0.9779679999992368,
+      "deletionTime": 2.5295795000001817
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 8.45933710000063,
+        "median": 7.661185000000842,
+        "standardDeviation": 2.7673555523041435,
+        "min": 6.2832110000017565,
+        "max": 15.35284799999863,
+        "q1": 6.611259500001324,
+        "q3": 8.969576500000585,
+        "iqr": 2.3583169999992606
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 2.2655640000000856,
+        "median": 1.5007750000004307,
+        "standardDeviation": 1.396225570196926,
+        "min": 1.0440839999973832,
+        "max": 4.201387000000977,
+        "q1": 1.075363500000094,
+        "q3": 3.5352795000007973,
+        "iqr": 2.459916000000703
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 1.3873350999998366,
+        "median": 0.9779679999992368,
+        "standardDeviation": 0.7315299135861982,
+        "min": 0.8795350000000326,
+        "max": 2.7853570000006584,
+        "q1": 0.9262344999988272,
+        "q3": 1.9294352500000969,
+        "iqr": 1.0032007500012696
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 4.4158137999995235,
+        "median": 2.5295795000001817,
+        "standardDeviation": 4.396455255698804,
+        "min": 1.3339789999990899,
+        "max": 15.153754999999364,
+        "q1": 1.4899942499996541,
+        "q3": 5.491170250000323,
+        "iqr": 4.001176000000669
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 9.375829000000522,
+        "successfulSearchTime": 1.0440839999973832,
+        "unsuccessfulSearchTime": 0.9388450000005832,
+        "deletionTime": 4.082125000000815
+      },
+      {
+        "insertionTime": 7.750819000000774,
+        "successfulSearchTime": 3.5521220000009635,
+        "unsuccessfulSearchTime": 0.8884780000007595,
+        "deletionTime": 15.153754999999364
+      },
+      {
+        "insertionTime": 7.663046000001486,
+        "successfulSearchTime": 1.830164999999397,
+        "unsuccessfulSearchTime": 0.9615999999987253,
+        "deletionTime": 1.3339789999990899
+      },
+      {
+        "insertionTime": 7.4102660000025935,
+        "successfulSearchTime": 3.4847520000002987,
+        "unsuccessfulSearchTime": 2.252519999998185,
+        "deletionTime": 5.960852000000159
+      },
+      {
+        "insertionTime": 10.434128000000783,
+        "successfulSearchTime": 4.144344000000274,
+        "unsuccessfulSearchTime": 2.7853570000006584,
+        "deletionTime": 8.052502999998978
+      },
+      {
+        "insertionTime": 15.35284799999863,
+        "successfulSearchTime": 4.201387000000977,
+        "unsuccessfulSearchTime": 2.2335459999994782,
+        "deletionTime": 1.8855030000013357
+      },
+      {
+        "insertionTime": 7.659324000000197,
+        "successfulSearchTime": 1.1713850000014645,
+        "unsuccessfulSearchTime": 0.9943359999997483,
+        "deletionTime": 1.3772919999973965
+      },
+      {
+        "insertionTime": 6.344924000000901,
+        "successfulSearchTime": 1.0620569999991858,
+        "unsuccessfulSearchTime": 1.0171030000019528,
+        "deletionTime": 1.727720999999292
+      },
+      {
+        "insertionTime": 6.318975999998656,
+        "successfulSearchTime": 1.097289000001183,
+        "unsuccessfulSearchTime": 0.9220309999982419,
+        "deletionTime": 1.4107519999997749
+      },
+      {
+        "insertionTime": 6.2832110000017565,
+        "successfulSearchTime": 1.068054999999731,
+        "unsuccessfulSearchTime": 0.8795350000000326,
+        "deletionTime": 3.1736559999990277
+      }
+    ]
+  },
+  {
+    "size": 50000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "AVL Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 25.893246999999974,
+      "successfulSearchTime": 8.585010499999044,
+      "unsuccessfulSearchTime": 4.77655649999906,
+      "deletionTime": 28.758410500000537
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 28.856842400000097,
+        "median": 25.893246999999974,
+        "standardDeviation": 6.125613406428452,
+        "min": 24.660148999999365,
+        "max": 43.23235200000272,
+        "q1": 25.1363662499989,
+        "q3": 31.70618200000081,
+        "iqr": 6.569815750001908
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 8.631248299999788,
+        "median": 8.585010499999044,
+        "standardDeviation": 1.265201505239975,
+        "min": 7.1149399999994785,
+        "max": 11.116924000001745,
+        "q1": 7.573957000000519,
+        "q3": 9.047615499997846,
+        "iqr": 1.4736584999973275
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 5.6250403000005464,
+        "median": 4.77655649999906,
+        "standardDeviation": 1.6743880008722765,
+        "min": 4.538501000002725,
+        "max": 9.53357700000197,
+        "q1": 4.71287575000224,
+        "q3": 5.7615169999999125,
+        "iqr": 1.0486412499976723
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 30.531310400000073,
+        "median": 28.758410500000537,
+        "standardDeviation": 4.007565665312721,
+        "min": 27.564586000000418,
+        "max": 38.72773199999938,
+        "q1": 27.91782349999903,
+        "q3": 30.959859000000506,
+        "iqr": 3.042035500001475
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 26.531533000001218,
+        "successfulSearchTime": 9.081888999997318,
+        "unsuccessfulSearchTime": 4.819857999998931,
+        "deletionTime": 28.16555299999891
+      },
+      {
+        "insertionTime": 25.186202999997477,
+        "successfulSearchTime": 7.949727999999595,
+        "unsuccessfulSearchTime": 4.538501000002725,
+        "deletionTime": 27.564586000000418
+      },
+      {
+        "insertionTime": 25.555279000000155,
+        "successfulSearchTime": 7.4487000000008265,
+        "unsuccessfulSearchTime": 4.829651000000013,
+        "deletionTime": 27.83524699999907
+      },
+      {
+        "insertionTime": 26.231214999999793,
+        "successfulSearchTime": 7.1149399999994785,
+        "unsuccessfulSearchTime": 4.715284000001702,
+        "deletionTime": 28.300044999999955
+      },
+      {
+        "insertionTime": 24.660148999999365,
+        "successfulSearchTime": 8.602835999998206,
+        "unsuccessfulSearchTime": 4.683347999998659,
+        "deletionTime": 27.66042799999923
+      },
+      {
+        "insertionTime": 24.757140999998228,
+        "successfulSearchTime": 7.376217000000906,
+        "unsuccessfulSearchTime": 4.71207300000242,
+        "deletionTime": 29.652471000001242
+      },
+      {
+        "insertionTime": 25.119753999999375,
+        "successfulSearchTime": 8.567184999999881,
+        "unsuccessfulSearchTime": 9.53357700000197,
+        "deletionTime": 38.72773199999938
+      },
+      {
+        "insertionTime": 43.23235200000272,
+        "successfulSearchTime": 10.109269000000495,
+        "unsuccessfulSearchTime": 6.072138999999879,
+        "deletionTime": 31.39565500000026
+      },
+      {
+        "insertionTime": 33.86373300000196,
+        "successfulSearchTime": 11.116924000001745,
+        "unsuccessfulSearchTime": 7.612716999999975,
+        "deletionTime": 36.79461100000117
+      },
+      {
+        "insertionTime": 33.43106500000067,
+        "successfulSearchTime": 8.94479499999943,
+        "unsuccessfulSearchTime": 4.73325499999919,
+        "deletionTime": 29.21677600000112
+      }
+    ]
+  },
+  {
+    "size": 50000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Splay Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 34.34793200000058,
+      "successfulSearchTime": 35.45170649999818,
+      "unsuccessfulSearchTime": 17.139054499999475,
+      "deletionTime": 36.883207000000766
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 35.29003269999994,
+        "median": 34.34793200000058,
+        "standardDeviation": 2.7038877733141558,
+        "min": 33.34904599999936,
+        "max": 42.14028899999903,
+        "q1": 33.70975775000079,
+        "q3": 35.10882874999879,
+        "iqr": 1.3990709999980027
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 37.773905999998895,
+        "median": 35.45170649999818,
+        "standardDeviation": 4.596920402727788,
+        "min": 33.416236000000936,
+        "max": 46.466183000000456,
+        "q1": 34.13793649999843,
+        "q3": 41.463285499999074,
+        "iqr": 7.325349000000642
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 17.743795899999895,
+        "median": 17.139054499999475,
+        "standardDeviation": 2.358228730691153,
+        "min": 15.46878099999958,
+        "max": 22.678662999998778,
+        "q1": 15.913897000000361,
+        "q3": 18.93958499999917,
+        "iqr": 3.0256879999988087
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 38.47693350000009,
+        "median": 36.883207000000766,
+        "standardDeviation": 3.334594821845521,
+        "min": 35.74193899999955,
+        "max": 44.61657500000001,
+        "q1": 36.120521249999,
+        "q3": 39.666511999999784,
+        "iqr": 3.545990750000783
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 34.68600499999957,
+        "successfulSearchTime": 36.30089599999701,
+        "unsuccessfulSearchTime": 20.047241000000213,
+        "deletionTime": 36.12673800000266
+      },
+      {
+        "insertionTime": 33.34904599999936,
+        "successfulSearchTime": 34.131798999998864,
+        "unsuccessfulSearchTime": 15.868693000000349,
+        "deletionTime": 43.933266
+      },
+      {
+        "insertionTime": 42.14028899999903,
+        "successfulSearchTime": 46.466183000000456,
+        "unsuccessfulSearchTime": 22.678662999998778,
+        "deletionTime": 44.61657500000001
+      },
+      {
+        "insertionTime": 37.61039600000004,
+        "successfulSearchTime": 41.709365999999136,
+        "unsuccessfulSearchTime": 17.833552000000054,
+        "deletionTime": 36.11844899999778
+      },
+      {
+        "insertionTime": 34.5698169999996,
+        "successfulSearchTime": 34.156348999997135,
+        "unsuccessfulSearchTime": 16.0495090000004,
+        "deletionTime": 37.3276850000002
+      },
+      {
+        "insertionTime": 35.249769999998534,
+        "successfulSearchTime": 40.72504399999889,
+        "unsuccessfulSearchTime": 18.36945299999934,
+        "deletionTime": 36.43872900000133
+      },
+      {
+        "insertionTime": 34.12604700000156,
+        "successfulSearchTime": 34.60251699999935,
+        "unsuccessfulSearchTime": 16.444556999998895,
+        "deletionTime": 35.74193899999955
+      },
+      {
+        "insertionTime": 33.997480999998515,
+        "successfulSearchTime": 42.15456699999777,
+        "unsuccessfulSearchTime": 19.129628999999113,
+        "deletionTime": 38.24788400000034
+      },
+      {
+        "insertionTime": 33.61385000000155,
+        "successfulSearchTime": 34.07610299999942,
+        "unsuccessfulSearchTime": 15.46878099999958,
+        "deletionTime": 40.1393879999996
+      },
+      {
+        "insertionTime": 33.55762600000162,
+        "successfulSearchTime": 33.416236000000936,
+        "unsuccessfulSearchTime": 15.547881000002235,
+        "deletionTime": 36.07868199999939
+      }
+    ]
+  },
+  {
+    "size": 50000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Hash Table",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 6.368870499998593,
+      "successfulSearchTime": 1.0387959999989107,
+      "unsuccessfulSearchTime": 1.0976340000015625,
+      "deletionTime": 1.4173649999993359
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 6.5678351999991715,
+        "median": 6.368870499998593,
+        "standardDeviation": 0.6570025106250305,
+        "min": 5.868513000001258,
+        "max": 7.724146000000474,
+        "q1": 6.125474499998745,
+        "q3": 6.653876499999569,
+        "iqr": 0.528402000000824
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 2.5889852000003883,
+        "median": 1.0387959999989107,
+        "standardDeviation": 4.154766874705432,
+        "min": 0.93955300000016,
+        "max": 14.18674000000101,
+        "q1": 0.9665645000004588,
+        "q3": 1.1109062500008804,
+        "iqr": 0.1443417500004216
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 1.0889141000003293,
+        "median": 1.0976340000015625,
+        "standardDeviation": 0.04174122499309926,
+        "min": 1.0263009999980568,
+        "max": 1.1332450000008976,
+        "q1": 1.057711499999641,
+        "q3": 1.1234357499997714,
+        "iqr": 0.06572425000013027
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 3.44948280000026,
+        "median": 1.4173649999993359,
+        "standardDeviation": 4.85541867839425,
+        "min": 1.273217999998451,
+        "max": 16.937401000002865,
+        "q1": 1.3465109999997367,
+        "q3": 2.8282600000020466,
+        "iqr": 1.48174900000231
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 6.613971999999194,
+        "successfulSearchTime": 1.0222149999972316,
+        "unsuccessfulSearchTime": 1.129542999999103,
+        "deletionTime": 3.1787590000021737
+      },
+      {
+        "insertionTime": 7.724146000000474,
+        "successfulSearchTime": 3.585253000001103,
+        "unsuccessfulSearchTime": 1.1051140000017767,
+        "deletionTime": 16.937401000002865
+      },
+      {
+        "insertionTime": 7.710873999996693,
+        "successfulSearchTime": 14.18674000000101,
+        "unsuccessfulSearchTime": 1.1326790000020992,
+        "deletionTime": 1.4132529999988037
+      },
+      {
+        "insertionTime": 6.514175999996951,
+        "successfulSearchTime": 1.0553770000005898,
+        "unsuccessfulSearchTime": 1.0950209999973595,
+        "deletionTime": 1.273217999998451
+      },
+      {
+        "insertionTime": 6.097526999998081,
+        "successfulSearchTime": 0.9420129999998608,
+        "unsuccessfulSearchTime": 1.0266950000004726,
+        "deletionTime": 1.337376999999833
+      },
+      {
+        "insertionTime": 6.049083999998402,
+        "successfulSearchTime": 0.9552530000000843,
+        "unsuccessfulSearchTime": 1.0263009999980568,
+        "deletionTime": 1.421476999999868
+      },
+      {
+        "insertionTime": 6.223565000000235,
+        "successfulSearchTime": 0.93955300000016,
+        "unsuccessfulSearchTime": 1.0452750000004016,
+        "deletionTime": 1.311240999999427
+      },
+      {
+        "insertionTime": 5.868513000001258,
+        "successfulSearchTime": 1.0826110000016342,
+        "unsuccessfulSearchTime": 1.096666000001278,
+        "deletionTime": 1.7767630000016652
+      },
+      {
+        "insertionTime": 6.667177999999694,
+        "successfulSearchTime": 1.120338000000629,
+        "unsuccessfulSearchTime": 1.1332450000008976,
+        "deletionTime": 1.3739129999994475
+      },
+      {
+        "insertionTime": 6.209317000000738,
+        "successfulSearchTime": 1.0004990000015823,
+        "unsuccessfulSearchTime": 1.098602000001847,
+        "deletionTime": 4.471426000000065
+      }
+    ]
+  },
+  {
+    "size": 100000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "belowMin",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "AVL Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 59.83011550000083,
+      "successfulSearchTime": 21.28252500000235,
+      "unsuccessfulSearchTime": 4.5831600000001345,
+      "deletionTime": 68.69038850000106
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 60.951236600000264,
+        "median": 59.83011550000083,
+        "standardDeviation": 4.884197229975965,
+        "min": 54.11215900000025,
+        "max": 69.69280900000012,
+        "q1": 58.422578250002516,
+        "q3": 63.11462549999942,
+        "iqr": 4.692047249996904
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 22.65396040000014,
+        "median": 21.28252500000235,
+        "standardDeviation": 4.554989180467735,
+        "min": 18.18977299999824,
+        "max": 30.952844999999797,
+        "q1": 19.153190999998515,
+        "q3": 25.47481075000178,
+        "iqr": 6.321619750003265
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 4.544655300000523,
+        "median": 4.5831600000001345,
+        "standardDeviation": 0.3646870014033301,
+        "min": 4.10125600000174,
+        "max": 4.984803000003012,
+        "q1": 4.197824750001018,
+        "q3": 4.825775999998768,
+        "iqr": 0.62795124999775
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 69.75930329999937,
+        "median": 68.69038850000106,
+        "standardDeviation": 7.1567215275760985,
+        "min": 59.99021499999799,
+        "max": 81.23019899999781,
+        "q1": 64.21672149999904,
+        "q3": 75.48966850000124,
+        "iqr": 11.272947000002205
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 62.681744999998045,
+        "successfulSearchTime": 21.890791000001627,
+        "unsuccessfulSearchTime": 4.10125600000174,
+        "deletionTime": 68.74479100000099
+      },
+      {
+        "insertionTime": 58.94754300000204,
+        "successfulSearchTime": 20.76037500000166,
+        "unsuccessfulSearchTime": 4.951343999997334,
+        "deletionTime": 61.09242099999756
+      },
+      {
+        "insertionTime": 54.11215900000025,
+        "successfulSearchTime": 20.69293199999811,
+        "unsuccessfulSearchTime": 4.28479100000186,
+        "deletionTime": 75.55959000000075
+      },
+      {
+        "insertionTime": 58.247590000002674,
+        "successfulSearchTime": 18.18977299999824,
+        "unsuccessfulSearchTime": 4.8278729999983625,
+        "deletionTime": 67.65169899999819
+      },
+      {
+        "insertionTime": 67.32125599999927,
+        "successfulSearchTime": 26.66948400000183,
+        "unsuccessfulSearchTime": 4.984803000003012,
+        "deletionTime": 76.33649899999727
+      },
+      {
+        "insertionTime": 69.69280900000012,
+        "successfulSearchTime": 30.952844999999797,
+        "unsuccessfulSearchTime": 4.141845000001922,
+        "deletionTime": 68.63598600000114
+      },
+      {
+        "insertionTime": 59.70124600000054,
+        "successfulSearchTime": 21.804675000003044,
+        "unsuccessfulSearchTime": 4.168836000000738,
+        "deletionTime": 81.23019899999781
+      },
+      {
+        "insertionTime": 63.25891899999988,
+        "successfulSearchTime": 18.195434999997815,
+        "unsuccessfulSearchTime": 4.819484999999986,
+        "deletionTime": 59.99021499999799
+      },
+      {
+        "insertionTime": 55.59011399999872,
+        "successfulSearchTime": 28.743350000000646,
+        "unsuccessfulSearchTime": 4.347039000000223,
+        "deletionTime": 63.07172899999932
+      },
+      {
+        "insertionTime": 59.95898500000112,
+        "successfulSearchTime": 18.63994399999865,
+        "unsuccessfulSearchTime": 4.819281000000046,
+        "deletionTime": 75.27990400000272
+      }
+    ]
+  },
+  {
+    "size": 100000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "belowMin",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Splay Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 100.45317150000119,
+      "successfulSearchTime": 81.51996400000098,
+      "unsuccessfulSearchTime": 1.9118490000018937,
+      "deletionTime": 84.85222799999974
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 101.46196820000004,
+        "median": 100.45317150000119,
+        "standardDeviation": 5.896716763673459,
+        "min": 95.89254399999845,
+        "max": 114.44025799999872,
+        "q1": 96.61924024999826,
+        "q3": 104.219715000002,
+        "iqr": 7.600474750003741
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 86.94993620000022,
+        "median": 81.51996400000098,
+        "standardDeviation": 18.164285976981756,
+        "min": 74.40389200000209,
+        "max": 135.204939999996,
+        "q1": 77.09559350000018,
+        "q3": 87.03468874999999,
+        "iqr": 9.93909524999981
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 2.6241683000011107,
+        "median": 1.9118490000018937,
+        "standardDeviation": 1.5144242863083144,
+        "min": 1.2422020000012708,
+        "max": 5.619488999996975,
+        "q1": 1.479122250000728,
+        "q3": 3.638449000000037,
+        "iqr": 2.159326749999309
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 88.21112070000018,
+        "median": 84.85222799999974,
+        "standardDeviation": 12.702351323392755,
+        "min": 78.38643400000001,
+        "max": 122.24517300000298,
+        "q1": 81.1047060000019,
+        "q3": 88.50023699999838,
+        "iqr": 7.395530999996481
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 104.84595900000204,
+        "successfulSearchTime": 83.16816599999947,
+        "unsuccessfulSearchTime": 1.5394100000012259,
+        "deletionTime": 80.07531400000153
+      },
+      {
+        "insertionTime": 95.89254399999845,
+        "successfulSearchTime": 88.18766799999867,
+        "unsuccessfulSearchTime": 1.5113879999989877,
+        "deletionTime": 122.24517300000298
+      },
+      {
+        "insertionTime": 114.44025799999872,
+        "successfulSearchTime": 74.5609629999999,
+        "unsuccessfulSearchTime": 1.468367000001308,
+        "deletionTime": 92.12613799999963
+      },
+      {
+        "insertionTime": 101.66256299999804,
+        "successfulSearchTime": 76.67978199999925,
+        "unsuccessfulSearchTime": 1.454211000003852,
+        "deletionTime": 80.64329500000167
+      },
+      {
+        "insertionTime": 96.27840300000389,
+        "successfulSearchTime": 83.57575100000395,
+        "unsuccessfulSearchTime": 5.619488999996975,
+        "deletionTime": 82.48893900000257
+      },
+      {
+        "insertionTime": 106.43461299999763,
+        "successfulSearchTime": 78.34302800000296,
+        "unsuccessfulSearchTime": 2.2842880000025616,
+        "deletionTime": 85.98862899999949
+      },
+      {
+        "insertionTime": 102.34098300000187,
+        "successfulSearchTime": 74.40389200000209,
+        "unsuccessfulSearchTime": 1.2422020000012708,
+        "deletionTime": 87.66171299999405
+      },
+      {
+        "insertionTime": 99.24378000000434,
+        "successfulSearchTime": 95.50340999999753,
+        "unsuccessfulSearchTime": 4.317492000001948,
+        "deletionTime": 88.77974499999982
+      },
+      {
+        "insertionTime": 96.49819099999877,
+        "successfulSearchTime": 135.204939999996,
+        "unsuccessfulSearchTime": 3.8744799999985844,
+        "deletionTime": 83.71582699999999
+      },
+      {
+        "insertionTime": 96.98238799999672,
+        "successfulSearchTime": 79.87176200000249,
+        "unsuccessfulSearchTime": 2.9303560000043944,
+        "deletionTime": 78.38643400000001
+      }
+    ]
+  },
+  {
+    "size": 100000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "belowMin",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Hash Table",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 15.011428999998316,
+      "successfulSearchTime": 5.354146999998193,
+      "unsuccessfulSearchTime": 5.878993500002252,
+      "deletionTime": 4.043852999999217
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 16.830823799999052,
+        "median": 15.011428999998316,
+        "standardDeviation": 3.9953988911617127,
+        "min": 13.439566999993986,
+        "max": 25.61489600000641,
+        "q1": 14.36904174999836,
+        "q3": 18.82875899999999,
+        "iqr": 4.459717250001631
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 6.812063099999068,
+        "median": 5.354146999998193,
+        "standardDeviation": 5.249739294410643,
+        "min": 2.4585519999964163,
+        "max": 20.69767999999749,
+        "q1": 3.969907000002422,
+        "q3": 7.721998999999414,
+        "iqr": 3.752091999996992
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 11.806297100000666,
+        "median": 5.878993500002252,
+        "standardDeviation": 11.912466890591022,
+        "min": 2.424417000001995,
+        "max": 33.86264300000039,
+        "q1": 2.51769499999682,
+        "q3": 16.170927750003102,
+        "iqr": 13.653232750006282
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 5.031369300000369,
+        "median": 4.043852999999217,
+        "standardDeviation": 1.892416236299973,
+        "min": 3.1285049999933108,
+        "max": 8.997826999999234,
+        "q1": 3.8373645000010583,
+        "q3": 6.165392000004431,
+        "iqr": 2.3280275000033726
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 15.986036999995122,
+        "successfulSearchTime": 4.4778819999992265,
+        "unsuccessfulSearchTime": 2.7022280000019236,
+        "deletionTime": 6.176359000004595
+      },
+      {
+        "insertionTime": 19.776333000001614,
+        "successfulSearchTime": 7.919232000000193,
+        "unsuccessfulSearchTime": 33.86264300000039,
+        "deletionTime": 3.1285049999933108
+      },
+      {
+        "insertionTime": 14.799447999997938,
+        "successfulSearchTime": 20.69767999999749,
+        "unsuccessfulSearchTime": 16.192218000003777,
+        "deletionTime": 3.911480999995547
+      },
+      {
+        "insertionTime": 13.439566999993986,
+        "successfulSearchTime": 3.8005820000034873,
+        "unsuccessfulSearchTime": 2.424417000001995,
+        "deletionTime": 3.8126590000028955
+      },
+      {
+        "insertionTime": 15.223409999998694,
+        "successfulSearchTime": 7.219789999995555,
+        "unsuccessfulSearchTime": 6.716718000003311,
+        "deletionTime": 8.997826999999234
+      },
+      {
+        "insertionTime": 20.978095999998914,
+        "successfulSearchTime": 5.228277000001981,
+        "unsuccessfulSearchTime": 5.0412690000011935,
+        "deletionTime": 6.716211000006297
+      },
+      {
+        "insertionTime": 13.678098000003956,
+        "successfulSearchTime": 2.9492170000012266,
+        "unsuccessfulSearchTime": 2.456183999995119,
+        "deletionTime": 4.0490480000007665
+      },
+      {
+        "insertionTime": 14.331906999999774,
+        "successfulSearchTime": 2.4585519999964163,
+        "unsuccessfulSearchTime": 2.4432359999991604,
+        "deletionTime": 6.132491000003938
+      },
+      {
+        "insertionTime": 25.61489600000641,
+        "successfulSearchTime": 7.8894020000007,
+        "unsuccessfulSearchTime": 30.11700099999871,
+        "deletionTime": 4.0386579999976675
+      },
+      {
+        "insertionTime": 14.480445999994117,
+        "successfulSearchTime": 5.480016999994405,
+        "unsuccessfulSearchTime": 16.107057000001078,
+        "deletionTime": 3.350453999999445
+      }
+    ]
+  },
+  {
+    "size": 100000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "withinRange",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "AVL Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 64.93342150000171,
+      "successfulSearchTime": 24.440975999998045,
+      "unsuccessfulSearchTime": 27.654897500000516,
+      "deletionTime": 83.60493100000167
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 65.37090430000026,
+        "median": 64.93342150000171,
+        "standardDeviation": 4.70105141277782,
+        "min": 58.18798599999718,
+        "max": 73.81015699999989,
+        "q1": 62.61024925000129,
+        "q3": 68.6401937499977,
+        "iqr": 6.029944499996418
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 26.041519099999277,
+        "median": 24.440975999998045,
+        "standardDeviation": 4.933238850373062,
+        "min": 19.658978999999817,
+        "max": 33.06835300000239,
+        "q1": 23.473538749998625,
+        "q3": 30.484869749998325,
+        "iqr": 7.0113309999997
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 26.811208399998577,
+        "median": 27.654897500000516,
+        "standardDeviation": 2.528132866201903,
+        "min": 21.70215499999904,
+        "max": 29.48809700000129,
+        "q1": 25.352930999997625,
+        "q3": 28.51673149999624,
+        "iqr": 3.163800499998615
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 82.03617179999928,
+        "median": 83.60493100000167,
+        "standardDeviation": 5.700437516531149,
+        "min": 74.26313899999514,
+        "max": 90.28024300000106,
+        "q1": 76.82875900000181,
+        "q3": 86.51000199999908,
+        "iqr": 9.681242999997266
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 73.81015699999989,
+        "successfulSearchTime": 31.927456999997958,
+        "unsuccessfulSearchTime": 28.166623999997682,
+        "deletionTime": 86.96640399999887
+      },
+      {
+        "insertionTime": 65.11692400000175,
+        "successfulSearchTime": 20.579304999999295,
+        "unsuccessfulSearchTime": 29.36440500000026,
+        "deletionTime": 75.19956599999568
+      },
+      {
+        "insertionTime": 70.19082399999752,
+        "successfulSearchTime": 23.33306299999822,
+        "unsuccessfulSearchTime": 25.001219999998284,
+        "deletionTime": 86.75831599999947
+      },
+      {
+        "insertionTime": 58.18798599999718,
+        "successfulSearchTime": 24.692951999997604,
+        "unsuccessfulSearchTime": 27.538300000000163,
+        "deletionTime": 74.26313899999514
+      },
+      {
+        "insertionTime": 62.32305400000041,
+        "successfulSearchTime": 26.157107999999425,
+        "unsuccessfulSearchTime": 24.038289999996778,
+        "deletionTime": 90.28024300000106
+      },
+      {
+        "insertionTime": 69.81461699999636,
+        "successfulSearchTime": 32.91400799999974,
+        "unsuccessfulSearchTime": 27.77149500000087,
+        "deletionTime": 83.27497900000162
+      },
+      {
+        "insertionTime": 64.855098,
+        "successfulSearchTime": 33.06835300000239,
+        "unsuccessfulSearchTime": 21.70215499999904,
+        "deletionTime": 83.93488300000172
+      },
+      {
+        "insertionTime": 60.92680300000211,
+        "successfulSearchTime": 23.89496599999984,
+        "unsuccessfulSearchTime": 26.408063999995647,
+        "deletionTime": 77.22117399999843
+      },
+      {
+        "insertionTime": 65.01174500000343,
+        "successfulSearchTime": 19.658978999999817,
+        "unsuccessfulSearchTime": 29.48809700000129,
+        "deletionTime": 85.7650599999979
+      },
+      {
+        "insertionTime": 63.47183500000392,
+        "successfulSearchTime": 24.188999999998487,
+        "unsuccessfulSearchTime": 28.63343399999576,
+        "deletionTime": 76.69795400000294
+      }
+    ]
+  },
+  {
+    "size": 100000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "withinRange",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Splay Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 98.53887499999837,
+      "successfulSearchTime": 87.08639450000555,
+      "unsuccessfulSearchTime": 78.33306150000135,
+      "deletionTime": 86.08854150000116
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 101.49126700000052,
+        "median": 98.53887499999837,
+        "standardDeviation": 10.02101259773339,
+        "min": 92.35343199999625,
+        "max": 124.61773499999981,
+        "q1": 95.31028825000249,
+        "q3": 103.55271400000129,
+        "iqr": 8.242425749998802
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 87.64279120000064,
+        "median": 87.08639450000555,
+        "standardDeviation": 9.093972147713037,
+        "min": 75.569948999997,
+        "max": 100.75954700000148,
+        "q1": 82.64821499999562,
+        "q3": 94.83526675000212,
+        "iqr": 12.187051750006503
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 80.08364559999973,
+        "median": 78.33306150000135,
+        "standardDeviation": 7.158406439547498,
+        "min": 71.19276499999978,
+        "max": 96.41189899999881,
+        "q1": 75.64683975000298,
+        "q3": 83.01463199999489,
+        "iqr": 7.367792249991908
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 85.486720399998,
+        "median": 86.08854150000116,
+        "standardDeviation": 5.356325907707547,
+        "min": 77.71203599999717,
+        "max": 96.15542299999652,
+        "q1": 81.74014899999565,
+        "q3": 87.37653324999519,
+        "iqr": 5.636384249999537
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 124.61773499999981,
+        "successfulSearchTime": 100.75954700000148,
+        "unsuccessfulSearchTime": 84.20807399999467,
+        "deletionTime": 87.67080299999361
+      },
+      {
+        "insertionTime": 104.59942600000068,
+        "successfulSearchTime": 83.2807829999947,
+        "unsuccessfulSearchTime": 75.05638600000384,
+        "deletionTime": 96.15542299999652
+      },
+      {
+        "insertionTime": 92.61227100000542,
+        "successfulSearchTime": 97.15275200000178,
+        "unsuccessfulSearchTime": 96.41189899999881,
+        "deletionTime": 85.9845789999963
+      },
+      {
+        "insertionTime": 92.35343199999625,
+        "successfulSearchTime": 87.88281100000313,
+        "unsuccessfulSearchTime": 77.41820100000041,
+        "deletionTime": 79.32869400000345
+      },
+      {
+        "insertionTime": 100.41257800000312,
+        "successfulSearchTime": 75.569948999997,
+        "unsuccessfulSearchTime": 79.43430599999556,
+        "deletionTime": 89.15883899999608
+      },
+      {
+        "insertionTime": 111.89388899999904,
+        "successfulSearchTime": 99.59187999999995,
+        "unsuccessfulSearchTime": 77.81248300000152,
+        "deletionTime": 80.39499699999578
+      },
+      {
+        "insertionTime": 99.37061600000015,
+        "successfulSearchTime": 82.43735899999592,
+        "unsuccessfulSearchTime": 74.7927650000056,
+        "deletionTime": 77.71203599999717
+      },
+      {
+        "insertionTime": 94.94778200000292,
+        "successfulSearchTime": 87.78272900000593,
+        "unsuccessfulSearchTime": 78.85364000000118,
+        "deletionTime": 86.49372399999993
+      },
+      {
+        "insertionTime": 96.3978070000012,
+        "successfulSearchTime": 75.58004200000141,
+        "unsuccessfulSearchTime": 85.6559369999959,
+        "deletionTime": 85.77560499999527
+      },
+      {
+        "insertionTime": 97.70713399999659,
+        "successfulSearchTime": 86.39006000000518,
+        "unsuccessfulSearchTime": 71.19276499999978,
+        "deletionTime": 86.19250400000601
+      }
+    ]
+  },
+  {
+    "size": 100000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "withinRange",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Hash Table",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 20.548789000000397,
+      "successfulSearchTime": 2.548932000001514,
+      "unsuccessfulSearchTime": 2.064640500000678,
+      "deletionTime": 4.055563499998243
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 19.65192920000045,
+        "median": 20.548789000000397,
+        "standardDeviation": 4.086116390099111,
+        "min": 13.171665000001667,
+        "max": 26.230795000003127,
+        "q1": 18.11910700000044,
+        "q3": 21.530955499998527,
+        "iqr": 3.4118484999980865
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 5.841039699999965,
+        "median": 2.548932000001514,
+        "standardDeviation": 7.656451344230315,
+        "min": 2.3435039999967557,
+        "max": 26.848543000000063,
+        "q1": 2.474317249998421,
+        "q3": 4.4669489999996586,
+        "iqr": 1.9926317500012374
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 2.3498092000001636,
+        "median": 2.064640500000678,
+        "standardDeviation": 0.5868121613916156,
+        "min": 1.9058230000009644,
+        "max": 3.524366999998165,
+        "q1": 1.9365250000009837,
+        "q3": 2.6285672500034707,
+        "iqr": 0.692042250002487
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 5.942357699999411,
+        "median": 4.055563499998243,
+        "standardDeviation": 2.889468001779254,
+        "min": 3.599419999998645,
+        "max": 10.805397000003722,
+        "q1": 3.785300000001371,
+        "q3": 8.183048250000866,
+        "iqr": 4.397748249999495
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 21.404058000000077,
+        "successfulSearchTime": 2.4634549999973387,
+        "unsuccessfulSearchTime": 2.254806999997527,
+        "deletionTime": 3.802057999993849
+      },
+      {
+        "insertionTime": 21.564792999997735,
+        "successfulSearchTime": 2.5069040000016685,
+        "unsuccessfulSearchTime": 1.9514909999998054,
+        "deletionTime": 4.115970999999263
+      },
+      {
+        "insertionTime": 26.230795000003127,
+        "successfulSearchTime": 2.9494229999982053,
+        "unsuccessfulSearchTime": 1.9405540000007022,
+        "deletionTime": 10.805397000003722
+      },
+      {
+        "insertionTime": 18.063383000000613,
+        "successfulSearchTime": 26.848543000000063,
+        "unsuccessfulSearchTime": 2.1777900000015507,
+        "deletionTime": 7.113980999994965
+      },
+      {
+        "insertionTime": 21.4294430000009,
+        "successfulSearchTime": 4.972791000000143,
+        "unsuccessfulSearchTime": 3.14387899999565,
+        "deletionTime": 3.599419999998645
+      },
+      {
+        "insertionTime": 23.198672999998962,
+        "successfulSearchTime": 2.573915000000852,
+        "unsuccessfulSearchTime": 1.9058230000009644,
+        "deletionTime": 3.9951559999972233
+      },
+      {
+        "insertionTime": 19.693520000000717,
+        "successfulSearchTime": 2.3435039999967557,
+        "unsuccessfulSearchTime": 1.9351820000010775,
+        "deletionTime": 3.779714000003878
+      },
+      {
+        "insertionTime": 13.476683000000776,
+        "successfulSearchTime": 2.523949000002176,
+        "unsuccessfulSearchTime": 1.9110450000007404,
+        "deletionTime": 3.681706999996095
+      },
+      {
+        "insertionTime": 13.171665000001667,
+        "successfulSearchTime": 2.4027960000021267,
+        "unsuccessfulSearchTime": 2.753154000005452,
+        "deletionTime": 9.990769000003638
+      },
+      {
+        "insertionTime": 18.286278999999922,
+        "successfulSearchTime": 8.825117000000319,
+        "unsuccessfulSearchTime": 3.524366999998165,
+        "deletionTime": 8.539404000002833
+      }
+    ]
+  },
+  {
+    "size": 100000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "aboveMax",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "AVL Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 58.695316499997716,
+      "successfulSearchTime": 18.374884500000917,
+      "unsuccessfulSearchTime": 4.5712060000005295,
+      "deletionTime": 65.15276799999992
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 58.939923700000506,
+        "median": 58.695316499997716,
+        "standardDeviation": 3.5457258092446007,
+        "min": 54.235689000001,
+        "max": 66.95990300000267,
+        "q1": 56.454064750003454,
+        "q3": 60.397635750003246,
+        "iqr": 3.9435709999997925
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 18.911289300000497,
+        "median": 18.374884500000917,
+        "standardDeviation": 1.3424993109585868,
+        "min": 17.362945000000764,
+        "max": 21.049831999996968,
+        "q1": 18.171062249997703,
+        "q3": 20.14543450000383,
+        "iqr": 1.9743722500061267
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 5.073035699999309,
+        "median": 4.5712060000005295,
+        "standardDeviation": 1.1160842463198182,
+        "min": 4.271893999997701,
+        "max": 7.6927209999994375,
+        "q1": 4.348571749998882,
+        "q3": 5.219958499999848,
+        "iqr": 0.8713867500009655
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 67.65816110000014,
+        "median": 65.15276799999992,
+        "standardDeviation": 8.039720663632037,
+        "min": 59.37038500000199,
+        "max": 86.91222900000139,
+        "q1": 62.79080099999919,
+        "q3": 69.48190274999979,
+        "iqr": 6.691101750000598
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 59.86264200000005,
+        "successfulSearchTime": 21.049831999996968,
+        "unsuccessfulSearchTime": 4.369318000004569,
+        "deletionTime": 86.91222900000139
+      },
+      {
+        "insertionTime": 60.57596700000431,
+        "successfulSearchTime": 18.234866999999213,
+        "unsuccessfulSearchTime": 5.291503000000375,
+        "deletionTime": 62.352858999998716
+      },
+      {
+        "insertionTime": 55.7703760000004,
+        "successfulSearchTime": 19.066744000003382,
+        "unsuccessfulSearchTime": 4.3674859999955515,
+        "deletionTime": 64.10462700000062
+      },
+      {
+        "insertionTime": 60.667437999996764,
+        "successfulSearchTime": 18.46535600000061,
+        "unsuccessfulSearchTime": 4.327016000002914,
+        "deletionTime": 61.6918730000034
+      },
+      {
+        "insertionTime": 54.235689000001,
+        "successfulSearchTime": 17.409206999996968,
+        "unsuccessfulSearchTime": 7.6927209999994375,
+        "deletionTime": 70.24079899999924
+      },
+      {
+        "insertionTime": 58.95173399999476,
+        "successfulSearchTime": 20.58473700000468,
+        "unsuccessfulSearchTime": 6.289732999997796,
+        "deletionTime": 74.3980889999948
+      },
+      {
+        "insertionTime": 66.95990300000267,
+        "successfulSearchTime": 18.284413000001223,
+        "unsuccessfulSearchTime": 5.005324999998265,
+        "deletionTime": 59.37038500000199
+      },
+      {
+        "insertionTime": 58.438899000000674,
+        "successfulSearchTime": 20.50499800000398,
+        "unsuccessfulSearchTime": 4.271893999997701,
+        "deletionTime": 64.4106810000012
+      },
+      {
+        "insertionTime": 57.99675399999978,
+        "successfulSearchTime": 18.1497939999972,
+        "unsuccessfulSearchTime": 4.77309399999649,
+        "deletionTime": 67.20521400000143
+      },
+      {
+        "insertionTime": 55.93983500000468,
+        "successfulSearchTime": 17.362945000000764,
+        "unsuccessfulSearchTime": 4.3422669999999925,
+        "deletionTime": 65.89485499999864
+      }
+    ]
+  },
+  {
+    "size": 100000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "aboveMax",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Splay Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 94.66650700000173,
+      "successfulSearchTime": 78.85059449999972,
+      "unsuccessfulSearchTime": 2.038283499998215,
+      "deletionTime": 84.62505699999747
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 99.32094400000133,
+        "median": 94.66650700000173,
+        "standardDeviation": 12.287797684318399,
+        "min": 89.23311000000103,
+        "max": 129.86649800000305,
+        "q1": 92.54904349999924,
+        "q3": 98.37477250000302,
+        "iqr": 5.825729000003776
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 80.10005429999947,
+        "median": 78.85059449999972,
+        "standardDeviation": 7.346294948392781,
+        "min": 71.17132199999469,
+        "max": 92.04443899999751,
+        "q1": 74.38055575000362,
+        "q3": 84.3022424999981,
+        "iqr": 9.921686749994478
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 2.9136900999998034,
+        "median": 2.038283499998215,
+        "standardDeviation": 1.4875758249422861,
+        "min": 1.9167400000005728,
+        "max": 6.2773010000018985,
+        "q1": 1.9227534999990894,
+        "q3": 3.2738699999990786,
+        "iqr": 1.3511164999999892
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 86.29769519999972,
+        "median": 84.62505699999747,
+        "standardDeviation": 6.281741547704742,
+        "min": 79.24492300000566,
+        "max": 101.65827600000193,
+        "q1": 83.86195224999756,
+        "q3": 85.84588424999856,
+        "iqr": 1.9839320000010048
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 111.02538400000049,
+        "successfulSearchTime": 92.04443899999751,
+        "unsuccessfulSearchTime": 4.618007999997644,
+        "deletionTime": 101.65827600000193
+      },
+      {
+        "insertionTime": 93.64019499999995,
+        "successfulSearchTime": 73.53623200000584,
+        "unsuccessfulSearchTime": 1.9321060000002035,
+        "deletionTime": 84.44829899999604
+      },
+      {
+        "insertionTime": 92.5993909999961,
+        "successfulSearchTime": 71.17132199999469,
+        "unsuccessfulSearchTime": 2.103432999996585,
+        "deletionTime": 85.68575099999725
+      },
+      {
+        "insertionTime": 95.69281900000351,
+        "successfulSearchTime": 84.31034599999839,
+        "unsuccessfulSearchTime": 6.2773010000018985,
+        "deletionTime": 85.899261999999
+      },
+      {
+        "insertionTime": 89.23311000000103,
+        "successfulSearchTime": 89.77942800000164,
+        "unsuccessfulSearchTime": 3.168585000006715,
+        "deletionTime": 81.43015499999456
+      },
+      {
+        "insertionTime": 92.50911600000109,
+        "successfulSearchTime": 79.01198300000397,
+        "unsuccessfulSearchTime": 1.9167400000005728,
+        "deletionTime": 84.8018149999989
+      },
+      {
+        "insertionTime": 129.86649800000305,
+        "successfulSearchTime": 84.27793199999724,
+        "unsuccessfulSearchTime": 1.919635999998718,
+        "deletionTime": 91.70163200000388
+      },
+      {
+        "insertionTime": 97.41645400000561,
+        "successfulSearchTime": 76.91352699999698,
+        "unsuccessfulSearchTime": 1.9189929999993183,
+        "deletionTime": 79.24492300000566
+      },
+      {
+        "insertionTime": 98.69421200000215,
+        "successfulSearchTime": 78.68920599999547,
+        "unsuccessfulSearchTime": 3.308964999996533,
+        "deletionTime": 83.6704849999951
+      },
+      {
+        "insertionTime": 92.53226100000029,
+        "successfulSearchTime": 71.26612800000294,
+        "unsuccessfulSearchTime": 1.9731339999998454,
+        "deletionTime": 84.43635400000494
+      }
+    ]
+  },
+  {
+    "size": 100000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "aboveMax",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Hash Table",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 19.49125649999769,
+      "successfulSearchTime": 2.883002500002476,
+      "unsuccessfulSearchTime": 2.090592499997001,
+      "deletionTime": 5.503603000001021
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 18.97053770000057,
+        "median": 19.49125649999769,
+        "standardDeviation": 4.008572831914424,
+        "min": 13.50082900000416,
+        "max": 24.28389700000116,
+        "q1": 15.262900749999972,
+        "q3": 21.651062250004543,
+        "iqr": 6.388161500004571
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 5.896372300000076,
+        "median": 2.883002500002476,
+        "standardDeviation": 7.192514875922503,
+        "min": 2.4175259999974514,
+        "max": 25.887998999998672,
+        "q1": 2.68062375000045,
+        "q3": 4.991741750001893,
+        "iqr": 2.311118000001443
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 2.1207758999997166,
+        "median": 2.090592499997001,
+        "standardDeviation": 0.1460181781603558,
+        "min": 1.943743000003451,
+        "max": 2.3457019999987097,
+        "q1": 1.9995562500007509,
+        "q3": 2.2146232499981124,
+        "iqr": 0.21506699999736156
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 6.290581400000519,
+        "median": 5.503603000001021,
+        "standardDeviation": 3.3552248822237245,
+        "min": 3.4506689999980154,
+        "max": 13.99087700000382,
+        "q1": 3.8168797500002256,
+        "q3": 7.347227000000203,
+        "iqr": 3.530347249999977
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 13.990945999998075,
+        "successfulSearchTime": 2.4175259999974514,
+        "unsuccessfulSearchTime": 1.943743000003451,
+        "deletionTime": 13.99087700000382
+      },
+      {
+        "insertionTime": 20.100259999999253,
+        "successfulSearchTime": 25.887998999998672,
+        "unsuccessfulSearchTime": 2.3457019999987097,
+        "deletionTime": 6.975095000001602
+      },
+      {
+        "insertionTime": 21.44046900000103,
+        "successfulSearchTime": 5.002222000002803,
+        "unsuccessfulSearchTime": 2.179181999999855,
+        "deletionTime": 3.4582179999997607
+      },
+      {
+        "insertionTime": 23.936664000000746,
+        "successfulSearchTime": 2.814192000005278,
+        "unsuccessfulSearchTime": 1.993123000000196,
+        "deletionTime": 3.4506689999980154
+      },
+      {
+        "insertionTime": 18.882252999996126,
+        "successfulSearchTime": 2.418065999998362,
+        "unsuccessfulSearchTime": 1.9868869999991148,
+        "deletionTime": 3.807557000000088
+      },
+      {
+        "insertionTime": 13.50082900000416,
+        "successfulSearchTime": 2.6592210000017076,
+        "unsuccessfulSearchTime": 2.0188560000024154,
+        "deletionTime": 7.147135999999591
+      },
+      {
+        "insertionTime": 14.601402000000235,
+        "successfulSearchTime": 2.744831999996677,
+        "unsuccessfulSearchTime": 2.135672999997041,
+        "deletionTime": 8.78537900000083
+      },
+      {
+        "insertionTime": 17.247396999999182,
+        "successfulSearchTime": 7.107551000000967,
+        "unsuccessfulSearchTime": 2.332644000001892,
+        "deletionTime": 7.4139240000004065
+      },
+      {
+        "insertionTime": 21.721260000005714,
+        "successfulSearchTime": 4.960300999999163,
+        "unsuccessfulSearchTime": 2.2264369999975315,
+        "deletionTime": 4.032111000000441
+      },
+      {
+        "insertionTime": 24.28389700000116,
+        "successfulSearchTime": 2.9518129999996745,
+        "unsuccessfulSearchTime": 2.045511999996961,
+        "deletionTime": 3.8448480000006384
+      }
+    ]
+  },
+  {
+    "size": 100000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "AVL Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 59.48991799999931,
+      "successfulSearchTime": 20.378600500000175,
+      "unsuccessfulSearchTime": 12.183373499996378,
+      "deletionTime": 68.34268250000605
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 64.70932369999937,
+        "median": 59.48991799999931,
+        "standardDeviation": 12.926883092953567,
+        "min": 54.84902299999521,
+        "max": 94.73536900000181,
+        "q1": 57.522869000000355,
+        "q3": 63.13651874999778,
+        "iqr": 5.613649749997421
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 23.08787910000101,
+        "median": 20.378600500000175,
+        "standardDeviation": 6.1967577395628615,
+        "min": 17.019358000005013,
+        "max": 35.45966500000213,
+        "q1": 19.106612249997852,
+        "q3": 25.477688250000938,
+        "iqr": 6.371076000003086
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 12.965043699998933,
+        "median": 12.183373499996378,
+        "standardDeviation": 2.3751533230952306,
+        "min": 10.122918000000936,
+        "max": 16.73691599999438,
+        "q1": 11.533949999995457,
+        "q3": 14.366803250000885,
+        "iqr": 2.832853250005428
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 74.54513590000133,
+        "median": 68.34268250000605,
+        "standardDeviation": 15.137141786929117,
+        "min": 62.09700300000259,
+        "max": 105.35287299999618,
+        "q1": 62.91580324999995,
+        "q3": 79.36659725000573,
+        "iqr": 16.45079400000577
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 63.704813999996986,
+        "successfulSearchTime": 19.53730799999903,
+        "unsuccessfulSearchTime": 14.726461999998719,
+        "deletionTime": 67.82838200000697
+      },
+      {
+        "insertionTime": 59.11659399999917,
+        "successfulSearchTime": 19.809776000001875,
+        "unsuccessfulSearchTime": 11.376549999993586,
+        "deletionTime": 63.090697999999975
+      },
+      {
+        "insertionTime": 56.43280499999673,
+        "successfulSearchTime": 20.947424999998475,
+        "unsuccessfulSearchTime": 12.006150000001071,
+        "deletionTime": 77.62834399999701
+      },
+      {
+        "insertionTime": 59.863241999999445,
+        "successfulSearchTime": 17.019358000005013,
+        "unsuccessfulSearchTime": 10.122918000000936,
+        "deletionTime": 62.52147800000239
+      },
+      {
+        "insertionTime": 58.461599000002025,
+        "successfulSearchTime": 24.894014999998035,
+        "unsuccessfulSearchTime": 10.354136000001745,
+        "deletionTime": 62.85750499999995
+      },
+      {
+        "insertionTime": 54.84902299999521,
+        "successfulSearchTime": 17.290105000007316,
+        "unsuccessfulSearchTime": 16.67273099999875,
+        "deletionTime": 105.35287299999618
+      },
+      {
+        "insertionTime": 94.73536900000181,
+        "successfulSearchTime": 31.285845999998855,
+        "unsuccessfulSearchTime": 16.73691599999438,
+        "deletionTime": 95.27207799999451
+      },
+      {
+        "insertionTime": 81.28819900000235,
+        "successfulSearchTime": 35.45966500000213,
+        "unsuccessfulSearchTime": 12.05667099999846,
+        "deletionTime": 68.85698300000513
+      },
+      {
+        "insertionTime": 57.2099589999998,
+        "successfulSearchTime": 18.96304699999746,
+        "unsuccessfulSearchTime": 13.287827000007383,
+        "deletionTime": 62.09700300000259
+      },
+      {
+        "insertionTime": 61.43163300000015,
+        "successfulSearchTime": 25.672246000001905,
+        "unsuccessfulSearchTime": 12.310075999994297,
+        "deletionTime": 79.94601500000863
+      }
+    ]
+  },
+  {
+    "size": 100000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Splay Tree",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 121.32456600000296,
+      "successfulSearchTime": 93.89191050000227,
+      "unsuccessfulSearchTime": 44.081881000005524,
+      "deletionTime": 100.09226449999551
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 118.65643030000065,
+        "median": 121.32456600000296,
+        "standardDeviation": 11.370554518925122,
+        "min": 93.971252000003,
+        "max": 131.86010700000043,
+        "q1": 115.85395324999263,
+        "q3": 124.89776400000119,
+        "iqr": 9.04381075000856
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 101.67129200000345,
+        "median": 93.89191050000227,
+        "standardDeviation": 26.26131954188133,
+        "min": 88.34373599999526,
+        "max": 175.70418900001096,
+        "q1": 90.82156675000806,
+        "q3": 97.18049950000204,
+        "iqr": 6.358932749993983
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 46.119901200004094,
+        "median": 44.081881000005524,
+        "standardDeviation": 7.650525576390341,
+        "min": 40.606996000002255,
+        "max": 67.07140400000208,
+        "q1": 42.3661100000063,
+        "q3": 45.63655225000548,
+        "iqr": 3.270442249999178
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 100.19750960000238,
+        "median": 100.09226449999551,
+        "standardDeviation": 6.23103491601322,
+        "min": 92.87456300000485,
+        "max": 113.33511400000134,
+        "q1": 95.61532299999817,
+        "q3": 103.56177650000609,
+        "iqr": 7.9464535000079195
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 114.37810199998785,
+        "successfulSearchTime": 90.29929400001129,
+        "unsuccessfulSearchTime": 44.50666800000181,
+        "deletionTime": 93.30122200000915
+      },
+      {
+        "insertionTime": 122.31139400000393,
+        "successfulSearchTime": 96.89545300000464,
+        "unsuccessfulSearchTime": 44.66164000000572,
+        "deletionTime": 104.13804400000663
+      },
+      {
+        "insertionTime": 124.91156500000216,
+        "successfulSearchTime": 88.34373599999526,
+        "unsuccessfulSearchTime": 43.240904000005685,
+        "deletionTime": 103.94389700000465
+      },
+      {
+        "insertionTime": 128.19758900000306,
+        "successfulSearchTime": 97.27551500000118,
+        "unsuccessfulSearchTime": 45.9615230000054,
+        "deletionTime": 113.33511400000134
+      },
+      {
+        "insertionTime": 120.33773800000199,
+        "successfulSearchTime": 92.38838499999838,
+        "unsuccessfulSearchTime": 67.07140400000208,
+        "deletionTime": 98.779125999994
+      },
+      {
+        "insertionTime": 124.85636099999829,
+        "successfulSearchTime": 175.70418900001096,
+        "unsuccessfulSearchTime": 47.706085000012536,
+        "deletionTime": 102.4154150000104
+      },
+      {
+        "insertionTime": 131.86010700000043,
+        "successfulSearchTime": 99.11852300001192,
+        "unsuccessfulSearchTime": 43.65709400000924,
+        "deletionTime": 101.40540299999702
+      },
+      {
+        "insertionTime": 120.28150700000697,
+        "successfulSearchTime": 94.23434999999881,
+        "unsuccessfulSearchTime": 41.71218599998974,
+        "deletionTime": 95.33948999999848
+      },
+      {
+        "insertionTime": 105.4586879999988,
+        "successfulSearchTime": 88.90400399999635,
+        "unsuccessfulSearchTime": 40.606996000002255,
+        "deletionTime": 92.87456300000485
+      },
+      {
+        "insertionTime": 93.971252000003,
+        "successfulSearchTime": 93.54947100000572,
+        "unsuccessfulSearchTime": 42.07451200000651,
+        "deletionTime": 96.44282199999725
+      }
+    ]
+  },
+  {
+    "size": 100000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "repetitions": 10,
+    "warmupRuns": 1,
+    "structure": "Hash Table",
+    "unit": "ms",
+    "median": {
+      "insertionTime": 23.02017500000511,
+      "successfulSearchTime": 2.978267999991658,
+      "unsuccessfulSearchTime": 2.4952870000051917,
+      "deletionTime": 4.453042499997537
+    },
+    "statistics": {
+      "insertionTime": {
+        "count": 10,
+        "mean": 20.941031400000792,
+        "median": 23.02017500000511,
+        "standardDeviation": 4.317524056025139,
+        "min": 13.65696000000753,
+        "max": 25.797483000002103,
+        "q1": 18.894974999991973,
+        "q3": 23.731200499998522,
+        "iqr": 4.836225500006549
+      },
+      "successfulSearchTime": {
+        "count": 10,
+        "mean": 5.601996399997733,
+        "median": 2.978267999991658,
+        "standardDeviation": 5.492824280989148,
+        "min": 2.4061320000037085,
+        "max": 20.352790999997524,
+        "q1": 2.6632484999936423,
+        "q3": 6.546411999992415,
+        "iqr": 3.8831634999987727
+      },
+      "unsuccessfulSearchTime": {
+        "count": 10,
+        "mean": 5.700033799999801,
+        "median": 2.4952870000051917,
+        "standardDeviation": 6.672130539820139,
+        "min": 2.3918029999913415,
+        "max": 20.625586000009207,
+        "q1": 2.4415104999934556,
+        "q3": 3.126176999994641,
+        "iqr": 0.6846665000011853
+      },
+      "deletionTime": {
+        "count": 10,
+        "mean": 5.466477199998917,
+        "median": 4.453042499997537,
+        "standardDeviation": 2.8631734396508675,
+        "min": 3.3049900000041816,
+        "max": 12.477115999994567,
+        "q1": 3.5942124999965017,
+        "q3": 5.829537000001437,
+        "iqr": 2.2353245000049355
+      }
+    },
+    "runs": [
+      {
+        "insertionTime": 22.998071000009077,
+        "successfulSearchTime": 2.7695089999906486,
+        "unsuccessfulSearchTime": 2.4170569999987492,
+        "deletionTime": 4.062508999995771
+      },
+      {
+        "insertionTime": 23.20782500000496,
+        "successfulSearchTime": 2.487538000001223,
+        "unsuccessfulSearchTime": 2.437672999993083,
+        "deletionTime": 3.7153180000022985
+      },
+      {
+        "insertionTime": 20.461874999993597,
+        "successfulSearchTime": 2.7115889999986393,
+        "unsuccessfulSearchTime": 2.3918029999913415,
+        "deletionTime": 8.025986999986344
+      },
+      {
+        "insertionTime": 18.372674999991432,
+        "successfulSearchTime": 6.802594999986468,
+        "unsuccessfulSearchTime": 3.2529689999937546,
+        "deletionTime": 12.477115999994567
+      },
+      {
+        "insertionTime": 23.905658999996376,
+        "successfulSearchTime": 5.777863000010257,
+        "unsuccessfulSearchTime": 2.453022999994573,
+        "deletionTime": 3.3049900000041816
+      },
+      {
+        "insertionTime": 24.182988000000478,
+        "successfulSearchTime": 2.6471349999919767,
+        "unsuccessfulSearchTime": 2.7458009999973,
+        "deletionTime": 3.5538439999945695
+      },
+      {
+        "insertionTime": 23.042279000001145,
+        "successfulSearchTime": 3.1870269999926677,
+        "unsuccessfulSearchTime": 2.460406000012881,
+        "deletionTime": 5.0925900000002
+      },
+      {
+        "insertionTime": 13.65696000000753,
+        "successfulSearchTime": 2.4061320000037085,
+        "unsuccessfulSearchTime": 2.530167999997502,
+        "deletionTime": 4.843575999999302
+      },
+      {
+        "insertionTime": 25.797483000002103,
+        "successfulSearchTime": 6.8777850000042235,
+        "unsuccessfulSearchTime": 20.625586000009207,
+        "deletionTime": 6.07518600000185
+      },
+      {
+        "insertionTime": 13.784499000001233,
+        "successfulSearchTime": 20.352790999997524,
+        "unsuccessfulSearchTime": 15.685852000009618,
+        "deletionTime": 3.513656000010087
+      }
+    ]
+  }
+]

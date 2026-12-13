@@ -27,53 +27,120 @@ export class SplayTree implements DataStructure {
   }
 
   private splay(root: SplayNode | null, key: number): SplayNode | null {
-    if (root === null || root.key === key) {
-      return root;
-    }
+    type SplayFrame = {
+      node: SplayNode;
+      rotation: "LL" | "LR" | "RR" | "RL";
+    };
 
-    if (key < root.key) {
-      if (root.left === null) {
-        return root;
-      }
+    const frames: SplayFrame[] = [];
 
-      // Zig-Zig (Left-Left)
-      if (key < root.left.key) {
-        root.left.left = this.splay(root.left.left, key);
-        root = this.rotateRight(root);
-      }
-      // Zig-Zag (Left-Right)
-      else if (key > root.left.key) {
-        root.left.right = this.splay(root.left.right, key);
+    // Traverse the tree without recursive calls.
+    while (root !== null && root.key !== key) {
+      if (key < root.key) {
+        if (root.left === null) {
+          break;
+        }
 
-        if (root.left.right !== null) {
-          root.left = this.rotateLeft(root.left);
+        // Zig-Zig (Left-Left)
+        if (key < root.left.key) {
+          frames.push({ node: root, rotation: "LL" });
+          root = root.left.left;
+        }
+        // Zig-Zag (Left-Right)
+        else if (key > root.left.key) {
+          frames.push({ node: root, rotation: "LR" });
+          root = root.left.right;
+        }
+        // Zig
+        else {
+          root = this.rotateRight(root);
+          break;
+        }
+      } else {
+        if (root.right === null) {
+          break;
+        }
+
+        // Zig-Zig (Right-Right)
+        if (key > root.right.key) {
+          frames.push({ node: root, rotation: "RR" });
+          root = root.right.right;
+        }
+        // Zig-Zag (Right-Left)
+        else if (key < root.right.key) {
+          frames.push({ node: root, rotation: "RL" });
+          root = root.right.left;
+        }
+        // Zig
+        else {
+          root = this.rotateLeft(root);
+          break;
         }
       }
-
-      // Final Zig rotation
-      return root.left === null ? root : this.rotateRight(root);
     }
 
-    if (root.right === null) {
-      return root;
-    }
+    // Process saved frames in reverse order.
+    while (frames.length > 0) {
+      const { node, rotation } = frames.pop()!;
+      const processedSubtree = root;
 
-    // Zig-Zig (Right-Right)
-    if (key > root.right.key) {
-      root.right.right = this.splay(root.right.right, key);
-      root = this.rotateLeft(root);
-    }
-    // Zig-Zag (Right-Left)
-    else if (key < root.right.key) {
-      root.right.left = this.splay(root.right.left, key);
+      root = node;
 
-      if (root.right.left !== null) {
-        root.right = this.rotateRight(root.right);
+      switch (rotation) {
+        case "LL": {
+          // Restore the processed subtree.
+          root.left!.left = processedSubtree;
+          root = this.rotateRight(root);
+
+          if (root.left !== null) {
+            root = this.rotateRight(root);
+          }
+
+          break;
+        }
+
+        case "LR": {
+          root.left!.right = processedSubtree;
+
+          if (root.left!.right !== null) {
+            root.left = this.rotateLeft(root.left!);
+          }
+
+          if (root.left !== null) {
+            root = this.rotateRight(root);
+          }
+
+          break;
+        }
+
+        case "RR": {
+          root.right!.right = processedSubtree;
+          root = this.rotateLeft(root);
+
+          if (root.right !== null) {
+            root = this.rotateLeft(root);
+          }
+
+          break;
+        }
+
+        case "RL": {
+          root.right!.left = processedSubtree;
+
+          if (root.right!.left !== null) {
+            root.right = this.rotateRight(root.right!);
+          }
+
+          if (root.right !== null) {
+            root = this.rotateLeft(root);
+          }
+
+          break;
+        }
       }
     }
 
-    // Final Zig rotation
-    return root.right === null ? root : this.rotateLeft(root);
+    return root;
   }
 
   public insert(key: number): void {

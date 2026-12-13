@@ -11,13 +11,49 @@ function validateBST(
     return 0;
   }
 
-  expect(node.key).toBeGreaterThan(min);
-  expect(node.key).toBeLessThan(max);
+  const stack: {
+    node: Readonly<SplayNode>;
+    min: number;
+    max: number;
+  }[] = [{ node, min, max }];
 
-  const leftCount = validateBST(node.left, min, node.key);
-  const rightCount = validateBST(node.right, node.key, max);
+  const visited = new Set<Readonly<SplayNode>>();
 
-  return 1 + leftCount + rightCount;
+  let count = 0;
+
+  while (stack.length > 0) {
+    const current = stack.pop()!;
+
+    if (visited.has(current.node)) {
+      throw new Error(`Repeated node reference detected: ${current.node.key}`);
+    }
+
+    visited.add(current.node);
+
+    if (!(current.node.key > current.min && current.node.key < current.max)) {
+      throw new Error(`BST invariant violated at key ${current.node.key}`);
+    }
+
+    count++;
+
+    if (current.node.right !== null) {
+      stack.push({
+        node: current.node.right,
+        min: current.node.key,
+        max: current.max,
+      });
+    }
+
+    if (current.node.left !== null) {
+      stack.push({
+        node: current.node.left,
+        min: current.min,
+        max: current.node.key,
+      });
+    }
+  }
+
+  return count;
 }
 
 function createTreeWithRoot(root: SplayNode): SplayTree {
@@ -446,6 +482,94 @@ describe("SplayTree", () => {
         expect(tree.getRoot()?.right?.key).toBe(30);
         expect(validateBST(tree.getRoot())).toBe(3);
       });
+    });
+  });
+
+  describe("large datasets", () => {
+    const SIZE = 100_000;
+
+    function createAscendingTree(): SplayTree {
+      const tree = new SplayTree();
+
+      for (let key = 1; key <= SIZE; key++) {
+        tree.insert(key);
+      }
+
+      return tree;
+    }
+
+    function createDescendingTree(): SplayTree {
+      const tree = new SplayTree();
+
+      for (let key = SIZE; key >= 1; key--) {
+        tree.insert(key);
+      }
+
+      return tree;
+    }
+
+    it("should find the minimum key after ascending insertions", () => {
+      const tree = createAscendingTree();
+
+      expect(tree.getRoot()?.key).toBe(SIZE);
+
+      expect(tree.search(1)).toBe(true);
+      expect(tree.getRoot()?.key).toBe(1);
+
+      expect(validateBST(tree.getRoot())).toBe(SIZE);
+    });
+
+    it("should find the maximum key after descending insertions", () => {
+      const tree = createDescendingTree();
+
+      expect(tree.getRoot()?.key).toBe(1);
+
+      expect(tree.search(SIZE)).toBe(true);
+      expect(tree.getRoot()?.key).toBe(SIZE);
+
+      expect(validateBST(tree.getRoot())).toBe(SIZE);
+    });
+
+    it("should handle unsuccessful search below the minimum key", () => {
+      const tree = createAscendingTree();
+
+      expect(tree.search(0)).toBe(false);
+      expect(tree.getRoot()?.key).toBe(1);
+
+      expect(validateBST(tree.getRoot())).toBe(SIZE);
+    });
+
+    it("should handle unsuccessful search above the maximum key", () => {
+      const tree = createDescendingTree();
+
+      expect(tree.search(SIZE + 1)).toBe(false);
+      expect(tree.getRoot()?.key).toBe(SIZE);
+
+      expect(validateBST(tree.getRoot())).toBe(SIZE);
+    });
+
+    it("should delete a deeply located minimum key", () => {
+      const tree = createAscendingTree();
+
+      expect(tree.delete(1)).toBe(true);
+      expect(validateBST(tree.getRoot())).toBe(SIZE - 1);
+
+      expect(tree.search(1)).toBe(false);
+      expect(tree.search(2)).toBe(true);
+
+      expect(validateBST(tree.getRoot())).toBe(SIZE - 1);
+    });
+
+    it("should delete a deeply located maximum key", () => {
+      const tree = createDescendingTree();
+
+      expect(tree.delete(SIZE)).toBe(true);
+      expect(validateBST(tree.getRoot())).toBe(SIZE - 1);
+
+      expect(tree.search(SIZE)).toBe(false);
+      expect(tree.search(SIZE - 1)).toBe(true);
+
+      expect(validateBST(tree.getRoot())).toBe(SIZE - 1);
     });
   });
 });

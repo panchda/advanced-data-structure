@@ -9,6 +9,9 @@
     "test:watch": "vitest",
     "dev": "tsx src/index.ts",
     "benchmark:preliminary": "tsx src/benchmarks/runPreliminary.ts",
+    "benchmark:extended": "tsx src/benchmarks/runExtended.ts",
+    "benchmark:search-scenarios": "tsx src/benchmarks/runSearchScenarios.ts",
+    "benchmark:memory": "node --expose-gc --import tsx src/benchmarks/runMemory.ts",
     "visualize:trees": "tsx src/visualization/runTreeExamples.ts"
   },
   "keywords": [],
