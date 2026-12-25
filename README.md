@@ -250,7 +250,7 @@ Wstępne pomiary opisane w drugim raporcie przeprowadzono na komputerze MacBook 
 - 16 GB pamięci RAM.
 - System operacyjny macOS Sequoia 15.7.9.
 
-Wykorzystano środowisko Node.js 20.19.4.
+Wykorzystano środowisko Node.js 20.19.4. Rozszerzone pomiary opisane w trzecim raporcie przeprowadzono na tym samym komputerze, w systemie macOS Sequoia 15.8.3, z wykorzystaniem Node.js 20.19.4 oraz npm 10.8.2.
 
 ## Etapy realizacji projektu
 
