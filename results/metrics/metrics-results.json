@@ -1,0 +1,1802 @@
+[
+  {
+    "structure": "AVL Tree",
+    "size": 1000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 689,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 377,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Splay Tree",
+    "size": 1000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 12658,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 12788,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 5742,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 13590,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Hash Table",
+    "size": 1000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 399,
+          "rehashes": 7,
+          "rehashedNodes": 1531,
+          "chainVisits": 505
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 1201
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 425
+        }
+      },
+      "deletion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 1093
+        }
+      }
+    }
+  },
+  {
+    "structure": "AVL Tree",
+    "size": 1000,
+    "order": "sorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 990,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 267,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Splay Tree",
+    "size": 1000,
+    "order": "sorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 14025,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 7127,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 14622,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Hash Table",
+    "size": 1000,
+    "order": "sorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 399,
+          "rehashes": 7,
+          "rehashedNodes": 1531,
+          "chainVisits": 498
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 1201
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 425
+        }
+      },
+      "deletion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 1082
+        }
+      }
+    }
+  },
+  {
+    "structure": "AVL Tree",
+    "size": 1000,
+    "order": "partiallySorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 1309,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 323,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Splay Tree",
+    "size": 1000,
+    "order": "partiallySorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 1683,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 13206,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 6166,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 13882,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Hash Table",
+    "size": 1000,
+    "order": "partiallySorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 399,
+          "rehashes": 7,
+          "rehashedNodes": 1531,
+          "chainVisits": 507
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 1201
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 425
+        }
+      },
+      "deletion": {
+        "operationCount": 1000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 1084
+        }
+      }
+    }
+  },
+  {
+    "structure": "AVL Tree",
+    "size": 10000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 6852,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 3737,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Splay Tree",
+    "size": 10000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 192974,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 176466,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 73333,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 206853,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Hash Table",
+    "size": 10000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 3870,
+          "rehashes": 10,
+          "rehashedNodes": 12286,
+          "chainVisits": 4906
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 12456
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 5557
+        }
+      },
+      "deletion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 11229
+        }
+      }
+    }
+  },
+  {
+    "structure": "AVL Tree",
+    "size": 10000,
+    "order": "sorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 9986,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 2561,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Splay Tree",
+    "size": 10000,
+    "order": "sorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 191142,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 89018,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 221374,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Hash Table",
+    "size": 10000,
+    "order": "sorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 3941,
+          "rehashes": 10,
+          "rehashedNodes": 12286,
+          "chainVisits": 4797
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 12456
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 5557
+        }
+      },
+      "deletion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 11221
+        }
+      }
+    }
+  },
+  {
+    "structure": "AVL Tree",
+    "size": 10000,
+    "order": "partiallySorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 12368,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 3414,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Splay Tree",
+    "size": 10000,
+    "order": "partiallySorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 26453,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 175638,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 73516,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 205711,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Hash Table",
+    "size": 10000,
+    "order": "partiallySorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 3899,
+          "rehashes": 10,
+          "rehashedNodes": 12286,
+          "chainVisits": 4855
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 12456
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 5557
+        }
+      },
+      "deletion": {
+        "operationCount": 10000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 11229
+        }
+      }
+    }
+  },
+  {
+    "structure": "AVL Tree",
+    "size": 50000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 35035,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 18684,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Splay Tree",
+    "size": 50000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 1197573,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 1050374,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 421202,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 1283806,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Hash Table",
+    "size": 50000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 20242,
+          "rehashes": 13,
+          "rehashedNodes": 98305,
+          "chainVisits": 25575
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 57207
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 14917
+        }
+      },
+      "deletion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 53606
+        }
+      }
+    }
+  },
+  {
+    "structure": "AVL Tree",
+    "size": 50000,
+    "order": "sorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 49984,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 13002,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Splay Tree",
+    "size": 50000,
+    "order": "sorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 1131696,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 504530,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 1361045,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Hash Table",
+    "size": 50000,
+    "order": "sorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 20579,
+          "rehashes": 13,
+          "rehashedNodes": 98305,
+          "chainVisits": 25508
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 57207
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 14917
+        }
+      },
+      "deletion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 53618
+        }
+      }
+    }
+  },
+  {
+    "structure": "AVL Tree",
+    "size": 50000,
+    "order": "partiallySorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 68405,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 17366,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Splay Tree",
+    "size": 50000,
+    "order": "partiallySorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 150478,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 1041404,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 414541,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 1273391,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Hash Table",
+    "size": 50000,
+    "order": "partiallySorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 20078,
+          "rehashes": 13,
+          "rehashedNodes": 98305,
+          "chainVisits": 25160
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 57207
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 14917
+        }
+      },
+      "deletion": {
+        "operationCount": 50000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 53603
+        }
+      }
+    }
+  },
+  {
+    "structure": "AVL Tree",
+    "size": 100000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 69819,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 37367,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Splay Tree",
+    "size": 100000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 2596742,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 2245147,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 890084,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 2782807,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Hash Table",
+    "size": 100000,
+    "order": "random",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 40537,
+          "rehashes": 14,
+          "rehashedNodes": 196610,
+          "chainVisits": 51132
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 114333
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 29784
+        }
+      },
+      "deletion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 107102
+        }
+      }
+    }
+  },
+  {
+    "structure": "AVL Tree",
+    "size": 100000,
+    "order": "sorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 99983,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 26095,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Splay Tree",
+    "size": 100000,
+    "order": "sorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 2406578,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 1059251,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 2942759,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Hash Table",
+    "size": 100000,
+    "order": "sorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 41248,
+          "rehashes": 14,
+          "rehashedNodes": 196610,
+          "chainVisits": 51113
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 114333
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 29784
+        }
+      },
+      "deletion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 107103
+        }
+      }
+    }
+  },
+  {
+    "structure": "AVL Tree",
+    "size": 100000,
+    "order": "partiallySorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 139666,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 35467,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Splay Tree",
+    "size": 100000,
+    "order": "partiallySorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 308313,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 2223724,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 874965,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      },
+      "deletion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 2760153,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 0
+        }
+      }
+    }
+  },
+  {
+    "structure": "Hash Table",
+    "size": 100000,
+    "order": "partiallySorted",
+    "distribution": "sparseRandom",
+    "unsuccessfulSearchScenario": "mixed",
+    "seed": 2026,
+    "operations": {
+      "insertion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 40761,
+          "rehashes": 14,
+          "rehashedNodes": 196610,
+          "chainVisits": 51663
+        }
+      },
+      "successfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 114333
+        }
+      },
+      "unsuccessfulSearch": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 29784
+        }
+      },
+      "deletion": {
+        "operationCount": 100000,
+        "metrics": {
+          "rotations": 0,
+          "collisions": 0,
+          "rehashes": 0,
+          "rehashedNodes": 0,
+          "chainVisits": 107245
+        }
+      }
+    }
+  }
+]

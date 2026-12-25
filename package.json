@@ -12,6 +12,8 @@
     "benchmark:extended": "tsx src/benchmarks/runExtended.ts",
     "benchmark:search-scenarios": "tsx src/benchmarks/runSearchScenarios.ts",
     "benchmark:memory": "node --expose-gc --import tsx src/benchmarks/runMemory.ts",
+    "benchmark:locality": "tsx src/benchmarks/runLocality.ts",
+    "benchmark:metrics": "tsx src/benchmarks/runMetrics.ts",
     "visualize:trees": "tsx src/visualization/runTreeExamples.ts"
   },
   "keywords": [],

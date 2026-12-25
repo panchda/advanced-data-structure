@@ -8,7 +8,7 @@ export class SplayTree implements DataStructure {
     return this.root;
   }
 
-  private rotateRight(node: SplayNode): SplayNode {
+  protected rotateRight(node: SplayNode): SplayNode {
     const newRoot = node.left!;
 
     node.left = newRoot.right;
@@ -17,7 +17,7 @@ export class SplayTree implements DataStructure {
     return newRoot;
   }
 
-  private rotateLeft(node: SplayNode): SplayNode {
+  protected rotateLeft(node: SplayNode): SplayNode {
     const newRoot = node.right!;
 
     node.right = newRoot.left;

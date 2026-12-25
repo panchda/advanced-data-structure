@@ -22,6 +22,8 @@ Projekt obejmuje:
 - Analizę statystyczną wyników pomiarów.
 - Eksport wyników do plików JSON i CSV.
 - Interaktywną wizualizację działania drzew AVL i Splay Tree.
+- Analizę wpływu lokalności odwołań na wydajność drzew AVL i Splay Tree.
+- Analizę kosztów reorganizacji struktur danych na podstawie liczby rotacji, kolizji, operacji rehashowania oraz odwiedzin węzłów łańcuchów.
 
 ## Wymagania
 
@@ -62,7 +64,7 @@ Aby skompilować projekt:
 npm run build
 ```
 
-Na zakończenie trzeciego etapu projektu wszystkie 419 testów automatycznych, znajdujących się w 19 plikach testowych, zakończyło się pomyślnie.
+Na zakończenie czwartego etapu projektu wszystkie 506 testów automatycznych, znajdujących się w 27 plikach testowych, zakończyło się pomyślnie.
 
 ## Wstępne pomiary wydajności
 
@@ -164,6 +166,56 @@ Wyniki wyrażane są w bajtach i stanowią oszacowanie zużycia pamięci przez p
 
 Łącznie eksperyment obejmuje 36 konfiguracji pomiarowych.
 
+## Eksperyment lokalności odwołań
+
+Aby uruchomić eksperyment:
+
+```bash
+npm run benchmark:locality
+```
+
+Celem eksperymentu jest analiza wpływu wielokrotnego wyszukiwania tych samych kluczy na wydajność drzew AVL i Splay Tree.
+
+| Parametr                     | Wartość                 |
+| ---------------------------- | ----------------------- |
+| Rozmiary zbiorów danych      | 10 000, 50 000, 100 000 |
+| Kolejność wstawiania         | Losowa                  |
+| Rozkład kluczy               | `sparseRandom`          |
+| Liczba wyszukiwań w rundzie  | 1000                    |
+| Liczba rund                  | 10                      |
+| Liczba powtórzeń pomiarowych | 10                      |
+| Liczba prób rozgrzewających  | 1                       |
+| Ziarno generatora            | 2026                    |
+| Jednostka pomiaru            | ms                      |
+
+Porównywane są dwa scenariusze: wielokrotne wyszukiwanie tej samej grupy kluczy oraz wyszukiwanie różnych grup kluczy w kolejnych rundach.
+
+Eksperyment obejmuje 6 konfiguracji struktur i rozmiarów danych, a dla każdej z nich wykonywane są oba scenariusze wyszukiwania.
+
+## Pomiary metryk strukturalnych
+
+Aby uruchomić eksperyment:
+
+```bash
+npm run benchmark:metrics
+```
+
+Celem eksperymentu jest analiza kosztów utrzymywania i reorganizacji badanych struktur danych.
+
+Rejestrowane są następujące metryki:
+
+- `rotations` – liczba pojedynczych rotacji w drzewach AVL i Splay Tree.
+- `collisions` – liczba wstawień nowych kluczy do niepustych kubełków tablicy mieszającej.
+- `rehashes` – liczba operacji rehashowania.
+- `rehashedNodes` – łączna liczba elementów przenoszonych podczas rehashowania.
+- `chainVisits` – liczba odwiedzin węzłów łańcuchów tablicy mieszającej podczas wyszukiwania kluczy w ramach badanych operacji.
+
+Pomiary wykonywane są dla tych samych rozmiarów zbiorów, kolejności danych, rozkładu kluczy oraz ziarna generatora, które wykorzystano w rozszerzonych pomiarach wydajności.
+
+Do zbierania metryk wykorzystano odrębne klasy rozszerzające podstawowe implementacje struktur danych. Liczniki nie są wykorzystywane podczas pomiarów czasu wykonania operacji, dzięki czemu nie zwiększają narzutu tych pomiarów.
+
+Eksperyment obejmuje 36 konfiguracji oraz 144 zestawy metryk odpowiadające czterem rodzajom badanych operacji.
+
 ## Analiza statystyczna
 
 Dla serii pomiarów obliczane są następujące statystyki:
@@ -194,10 +246,17 @@ results/
 │   ├── extended-results.json
 │   ├── extended-runs.csv
 │   └── extended-summary.csv
-└── memory/
-    ├── memory-results.json
-    ├── memory-runs.csv
-    └── memory-summary.csv
+├── memory/
+│   ├── memory-results.json
+│   ├── memory-runs.csv
+│   └── memory-summary.csv
+├── locality/
+│   ├── locality-results.json
+│   ├── locality-runs.csv
+│   └── locality-summary.csv
+└── metrics/
+    ├── metrics-results.json
+    └── metrics-summary.csv
 ```
 
 Poszczególne rodzaje plików zawierają:
@@ -209,6 +268,7 @@ Poszczególne rodzaje plików zawierają:
 Pliki CSV umożliwiają dalszą analizę wyników oraz przygotowanie tabel i wykresów porównawczych.
 
 Ponowne uruchomienie eksperymentu powoduje nadpisanie odpowiednich plików wynikowych.
+W przypadku eksperymentu metryk strukturalnych pliki JSON i CSV zawierają konfiguracje eksperymentów oraz wartości liczników dla poszczególnych operacji. Metryki te mają charakter deterministyczny, dlatego nie wymagają oddzielnych plików z wynikami powtórzeń pomiarowych.
 
 ## Wizualizacja drzew
 
@@ -252,6 +312,8 @@ Wstępne pomiary opisane w drugim raporcie przeprowadzono na komputerze MacBook 
 
 Wykorzystano środowisko Node.js 20.19.4. Rozszerzone pomiary opisane w trzecim raporcie przeprowadzono na tym samym komputerze, w systemie macOS Sequoia 15.8.3, z wykorzystaniem Node.js 20.19.4 oraz npm 10.8.2.
 
+Dodatkowe eksperymenty przeprowadzone w czwartym etapie projektu wykonano w tym samym środowisku co rozszerzone pomiary opisane w trzecim raporcie (macOS Sequoia 15.8.3, Node.js 20.19.4, npm 10.8.2).
+
 ## Etapy realizacji projektu
 
 ### Etap 1 – Podstawy teoretyczne i projekt eksperymentu
@@ -268,6 +330,4 @@ Implementacja tablicy mieszającej, rozszerzenie zestawu testów, dostosowanie i
 
 ### Etap 4 – Analiza porównawcza i wnioski
 
-Porównanie efektywności wszystkich badanych struktur danych, zestawienie wyników eksperymentalnych z analizą teoretyczną, udzielenie odpowiedzi na pytania badawcze oraz sformułowanie wniosków końcowych.
-
-Etap przewidziany do realizacji po zakończeniu trzeciego etapu projektu.
+Przeprowadzenie dodatkowych eksperymentów dotyczących lokalności odwołań oraz kosztów utrzymywania i reorganizacji struktur danych. Porównanie efektywności wszystkich badanych struktur, zestawienie wyników eksperymentalnych z analizą teoretyczną, udzielenie odpowiedzi na pytania badawcze oraz sformułowanie wniosków końcowych.

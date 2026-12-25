@@ -2,7 +2,7 @@ import { HashNode } from "./HashNode";
 import type { DataStructure } from "../DataStructure";
 
 export class HashTable implements DataStructure {
-  private buckets: (HashNode | null)[];
+  protected buckets: (HashNode | null)[];
   private capacity: number;
   private size = 0;
 
@@ -17,11 +17,11 @@ export class HashTable implements DataStructure {
     this.buckets = Array<HashNode | null>(this.capacity).fill(null);
   }
 
-  private hash(key: number): number {
+  protected hash(key: number): number {
     return ((key % this.capacity) + this.capacity) % this.capacity;
   }
 
-  private rehash(): void {
+  protected rehash(): void {
     const oldBuckets = this.buckets;
 
     this.capacity *= 2;

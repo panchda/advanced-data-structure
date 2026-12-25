@@ -21,7 +21,7 @@ export class AVLTree implements DataStructure {
     return this.getHeight(node.left) - this.getHeight(node.right);
   }
 
-  private rotateRight(y: AVLNode): AVLNode {
+  protected rotateRight(y: AVLNode): AVLNode {
     const x = y.left!;
 
     y.left = x.right;
@@ -33,7 +33,7 @@ export class AVLTree implements DataStructure {
     return x;
   }
 
-  private rotateLeft(x: AVLNode): AVLNode {
+  protected rotateLeft(x: AVLNode): AVLNode {
     const y = x.right!;
 
     x.right = y.left;
